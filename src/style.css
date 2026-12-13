@@ -843,6 +843,26 @@ main {
   overflow-wrap: anywhere;
 }
 
+.kv-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 16px;
+}
+
+.kv-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.kv-value {
+  font-size: 0.96875rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
 .cta-card {
   background: var(--primary-soft);
   border: 1px solid var(--border);

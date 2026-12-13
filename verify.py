@@ -14,7 +14,14 @@ ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "interactions.json"
 OUT_DIR = ROOT / "docs"
 LANGS = ("en", "uk", "ru", "es")
-FORBIDDEN = ("80+", "varnico@", "isitaya@", "данные только на телефоне", "дані лише на телефоні")
+FORBIDDEN = (
+    "80+",
+    "varnico@",
+    "isitaya@",
+    "данные только на телефоне",
+    "дані лише на телефоні",
+    "arsytyi.github.io/dose-guide",
+)
 
 
 def main() -> int:
@@ -22,12 +29,14 @@ def main() -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     subs = data["substances"]
     rules = data["rules"]
-    expected_content_pages = len(LANGS) * (1 + len(subs))
+    # 4 landings + 4 contact pages + N*4 substance pages
+    expected_content_pages = len(LANGS) * (2 + len(subs))
+    root_helper_pages = {Path("index.html"), Path("contact/index.html")}
 
     html_files = sorted(OUT_DIR.rglob("*.html"))
-    if len(html_files) != expected_content_pages + 1:
+    if len(html_files) != expected_content_pages + len(root_helper_pages):
         errors.append(
-            f"Expected {expected_content_pages + 1} HTML files, found {len(html_files)}"
+            f"Expected {expected_content_pages + len(root_helper_pages)} HTML files, found {len(html_files)}"
         )
 
     href_re = re.compile(r'\b(?:href|src)="([^"]+)"')
@@ -56,8 +65,8 @@ def main() -> int:
         if hl != {"en", "uk", "ru", "es", "x-default"}:
             errors.append(f"{rel}: incomplete hreflang set {sorted(hl)}")
 
-        # Validate JSON-LD on content pages (all except root selector)
-        if rel != Path("index.html"):
+        # Validate JSON-LD on content pages (all except root helper redirects)
+        if rel not in root_helper_pages:
             m_ld = ld_re.search(text)
             if not m_ld:
                 errors.append(f"{rel}: missing JSON-LD")
@@ -114,6 +123,9 @@ def main() -> int:
         errors.append("Missing robots.txt")
     if not (OUT_DIR / ".nojekyll").exists():
         errors.append("Missing .nojekyll")
+    cname_path = OUT_DIR / "CNAME"
+    if not cname_path.exists() or cname_path.read_text(encoding="utf-8").strip() != "getdoseapp.com":
+        errors.append("Missing or invalid docs/CNAME (expected getdoseapp.com)")
 
     if errors:
         print(f"FAILED with {len(errors)} error(s):")

@@ -1,6 +1,6 @@
 # Dose Compatibility Guide (`arsytyi/dose-guide`)
 
-Static 4-language (`en`, `uk`, `ru`, `es`) landing and supplement/medication compatibility guide for **Dose** (`app.dose.reminder`), hosted on GitHub Pages at `https://arsytyi.github.io/dose-guide/`.
+Static 4-language (`en`, `uk`, `ru`, `es`) official website, organization contact pages, and supplement/medication compatibility guide for **Dose** (`app.dose.reminder`), hosted on GitHub Pages at `https://getdoseapp.com/`.
 
 ## Structure
 - `data/interactions.json` — verbatim catalog copied from `arsytyi/Dose` (`assets/interactions.json`).

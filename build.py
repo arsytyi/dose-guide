@@ -23,9 +23,11 @@ DATA_PATH = ROOT / "data" / "interactions.json"
 SRC_DIR = ROOT / "src"
 OUT_DIR = ROOT / "docs"
 
-BASE_URL = "https://arsytyi.github.io/dose-guide"
+CUSTOM_DOMAIN = "getdoseapp.com"
+BASE_URL = f"https://{CUSTOM_DOMAIN}"
 PRIVACY_URL = "https://arsytyi.github.io/dose-privacy/"
 SUPPORT_EMAIL = "arsytyisupport@gmail.com"
+ORG_EMAIL = "contact@getdoseapp.com"
 PLAY_BASE = "https://play.google.com/store/apps/details?id=app.dose.reminder"
 
 LANGS = ("en", "uk", "ru", "es")
@@ -141,9 +143,26 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Dose warns you of conflicts as soon as you set intake times and sends exact offline reminders without accounts or subscriptions. 14-day full free trial, then a one-time $3.99 unlock.",
             "disclaimer": "Medical disclaimer: Dose and this guide do not replace a doctor's or pharmacist's consultation. This reference is for personal organization and informational purposes only, not medical advice and not a medical device. Always consult a qualified clinician before starting, stopping, or changing medications or supplements.",
             "footer_privacy": "Privacy Policy",
+            "footer_contact": "About & Contact",
             "footer_play": "Google Play",
             "footer_support": "Support",
             "footer_meta": f"Catalog reviewed {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
+            "nav_contact": "Contact",
+            "contact_title": "About & Contact — Dose (getdoseapp.com)",
+            "contact_desc": "Official organization website, business contact, user support, and privacy policy for Dose (app.dose.reminder).",
+            "contact_h1": "About Dose & Organization Contacts",
+            "contact_lead": "Official website of Dose (app.dose.reminder) — an independent Android software publisher in Ukraine focused on offline medication, vitamin, and supplement reminder tools.",
+            "contact_org_kicker": "Publisher & Contacts",
+            "contact_lbl_app": "Application",
+            "contact_val_app": "Dose — Offline Pill & Supplement Reminder (Android, package app.dose.reminder)",
+            "contact_lbl_site": "Official website",
+            "contact_lbl_org_email": "Organization & business inquiries",
+            "contact_lbl_sup_email": "User support (Google Play)",
+            "contact_lbl_privacy": "Privacy Policy",
+            "contact_lbl_country": "Country",
+            "contact_val_country": "Ukraine (independent software publisher)",
+            "contact_sources_kicker": "Data Policy & Sources",
+            "contact_sources_body": f"The Google Play build of Dose does not declare the INTERNET permission; user data stays locally on the phone (Android Auto Backup may include it in the user's Google backup if enabled). Compatibility entries ({total} entries, {rules} rules, reviewed {reviewed}) cite NIH ODS, MedlinePlus, NCCIH, and DailyMed/FDA.",
         },
         "uk": {
             "skip": "Перейти до основного вмісту",
@@ -195,9 +214,26 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Застосунок Dose попередить про можливий конфлікт просто під час налаштування часу прийому й нагадає вчасно без інтернету й підписок. 14 днів безкоштовно, далі 99 грн назавжди.",
             "disclaimer": "Медичний дисклеймер: довідник і застосунок Dose не замінюють консультацію лікаря або фармацевта. Матеріали призначені лише для особистого обліку й довідки та не є медичною порадою чи медичним виробом. Перед початком або зміною схеми прийому ліків і БАДів проконсультуйтеся з лікарем.",
             "footer_privacy": "Політика конфіденційності",
+            "footer_contact": "Про нас і контакти",
             "footer_play": "Google Play",
             "footer_support": "Підтримка",
             "footer_meta": f"Каталог звірено {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
+            "nav_contact": "Контакти",
+            "contact_title": "Про нас і контакти організації — Dose (getdoseapp.com)",
+            "contact_desc": "Офіційний сайт організації, ділові контакти, підтримка користувачів і політика конфіденційності застосунку Dose (app.dose.reminder).",
+            "contact_h1": "Про Dose та контакти організації",
+            "contact_lead": "Офіційний сайт застосунку Dose (app.dose.reminder) — незалежного розробника ПЗ в Україні, що створює офлайн-інструменти для обліку прийому ліків, вітамінів і БАДів.",
+            "contact_org_kicker": "Видавець і контакти",
+            "contact_lbl_app": "Застосунок",
+            "contact_val_app": "Dose — офлайн-нагадування про ліки та БАДи (Android, пакет app.dose.reminder)",
+            "contact_lbl_site": "Офіційний сайт",
+            "contact_lbl_org_email": "Контакти організації та ділові запити",
+            "contact_lbl_sup_email": "Підтримка користувачів (Google Play)",
+            "contact_lbl_privacy": "Політика конфіденційності",
+            "contact_lbl_country": "Країна",
+            "contact_val_country": "Україна (незалежний видавець ПЗ)",
+            "contact_sources_kicker": "Приватність і джерела довідника",
+            "contact_sources_body": f"Збірка Dose для Google Play не запитує дозвіл INTERNET; дані зберігаються на телефоні користувача без наших серверів (Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена). Довідник ({uk_entries}, {uk_rules}, звірено {reviewed}) посилається на NIH ODS, MedlinePlus, NCCIH і DailyMed/FDA.",
         },
         "ru": {
             "skip": "Перейти к основному содержимому",
@@ -249,9 +285,26 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Приложение Dose предупредит о возможном конфликте прямо при настройке времени приёма и напомнит без интернета и подписок. 14 дней бесплатно, далее разовая покупка навсегда.",
             "disclaimer": "Медицинский дисклеймер: справочник и приложение Dose не заменяют консультацию врача или фармацевта. Информация предназначена для личного учёта и справки, не является медицинской рекомендацией или медицинским изделием. Перед началом или изменением схемы приёма проконсультируйтесь с врачом.",
             "footer_privacy": "Политика конфиденциальности",
+            "footer_contact": "О нас и контакты",
             "footer_play": "Google Play",
             "footer_support": "Поддержка",
             "footer_meta": f"Каталог сверен {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
+            "nav_contact": "Контакты",
+            "contact_title": "О нас и контакты организации — Dose (getdoseapp.com)",
+            "contact_desc": "Официальный сайт организации, деловые контакты, поддержка пользователей и политика конфиденциальности приложения Dose (app.dose.reminder).",
+            "contact_h1": "О Dose и контакты организации",
+            "contact_lead": "Официальный сайт приложения Dose (app.dose.reminder) — независимого разработчика ПО в Украине, создающего офлайн-инструменты для учёта приёма лекарств, витаминов и БАДов.",
+            "contact_org_kicker": "Издатель и контакты",
+            "contact_lbl_app": "Приложение",
+            "contact_val_app": "Dose — офлайн-напоминания о лекарствах и БАДах (Android, пакет app.dose.reminder)",
+            "contact_lbl_site": "Официальный сайт",
+            "contact_lbl_org_email": "Контакты организации и деловые запросы",
+            "contact_lbl_sup_email": "Поддержка пользователей (Google Play)",
+            "contact_lbl_privacy": "Политика конфиденциальности",
+            "contact_lbl_country": "Страна",
+            "contact_val_country": "Украина (независимый издатель ПО)",
+            "contact_sources_kicker": "Приватность и источники справочника",
+            "contact_sources_body": f"Сборка Dose для Google Play не запрашивает разрешение INTERNET; данные хранятся на телефоне без наших серверов (Android может сохранить их в вашу резервную копию Google, если она включена). Справочник ({ru_entries}, {ru_rules}, сверен {reviewed}) ссылается на NIH ODS, MedlinePlus, NCCIH и DailyMed/FDA.",
         },
         "es": {
             "skip": "Ir al contenido principal",
@@ -303,9 +356,26 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Dose te avisa de posibles conflictos al configurar tus horarios y envía recordatorios exactos sin internet ni suscripciones. 14 días gratis y luego un solo pago de $3.99 para siempre.",
             "disclaimer": "Aviso médico: Dose y esta guía no sustituyen la consulta médica ni farmacéutica. Es una referencia informativa y de organización personal, no un dispositivo médico ni consejo médico. Consulta siempre a un profesional antes de cambiar tu tratamiento.",
             "footer_privacy": "Política de privacidad",
+            "footer_contact": "Contacto y organización",
             "footer_play": "Google Play",
             "footer_support": "Soporte",
             "footer_meta": f"Catálogo revisado {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
+            "nav_contact": "Contacto",
+            "contact_title": "Contacto y organización — Dose (getdoseapp.com)",
+            "contact_desc": "Sitio web oficial de la organización, contacto profesional, soporte de usuarios y política de privacidad de Dose (app.dose.reminder).",
+            "contact_h1": "Sobre Dose y contacto de la organización",
+            "contact_lead": "Sitio web oficial de Dose (app.dose.reminder), editor independiente de software en Ucrania dedicado a herramientas offline para organizar tomas de medicamentos, vitaminas y suplementos.",
+            "contact_org_kicker": "Editor y contactos",
+            "contact_lbl_app": "Aplicación",
+            "contact_val_app": "Dose — Recordatorio offline de pastillas y suplementos (Android, paquete app.dose.reminder)",
+            "contact_lbl_site": "Sitio web oficial",
+            "contact_lbl_org_email": "Contacto de la organización y asuntos comerciales",
+            "contact_lbl_sup_email": "Soporte de usuarios (Google Play)",
+            "contact_lbl_privacy": "Política de privacidad",
+            "contact_lbl_country": "País",
+            "contact_val_country": "Ucrania (editor independiente de software)",
+            "contact_sources_kicker": "Privacidad y fuentes del catálogo",
+            "contact_sources_body": f"La versión de Google Play de Dose no solicita permiso de INTERNET; los datos permanecen en el teléfono sin servidores nuestros (Android puede incluirlos en tu copia de Google si está activada). El catálogo ({total} fichas, {rules} reglas, revisado {reviewed}) cita NIH ODS, MedlinePlus, NCCIH y DailyMed/FDA.",
         },
     }
 
@@ -346,6 +416,7 @@ def render_header(
     asset_prefix: str,
     home_href: str,
     dir_href: str,
+    contact_href: str,
     lang_hrefs: dict[str, str],
 ) -> str:
     lang_links = "".join(
@@ -365,6 +436,7 @@ def render_header(
     </a>
     <div class="header-actions">
       <a class="nav-link" href="{esc(dir_href)}">{esc(t['nav_dir'])}</a>
+      <a class="nav-link" href="{esc(contact_href)}">{esc(t['nav_contact'])}</a>
       <nav class="lang-switcher" aria-label="{esc(t['lang_nav_label'])}">{lang_links}</nav>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="{esc(t['theme_label'])}" aria-pressed="false">
         {SVG_ICONS['moon']}{SVG_ICONS['sun']}
@@ -374,15 +446,17 @@ def render_header(
 </header>"""
 
 
-def render_footer(lang: str, t: dict[str, Any], page_type: str) -> str:
+def render_footer(lang: str, t: dict[str, Any], page_type: str, contact_href: str) -> str:
     return f"""<footer class="site-footer">
   <div class="container">
     <div class="disclaimer-box" role="note">{esc(t['disclaimer'])}</div>
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="{esc(contact_href)}">{esc(t['footer_contact'])}</a>
         <a href="{esc(play_url(lang, page_type))}" target="_blank" rel="noopener noreferrer">{esc(t['footer_play'])}</a>
         <a href="{esc(PRIVACY_URL)}" target="_blank" rel="noopener noreferrer">{esc(t['footer_privacy'])}</a>
+        <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a>
         <a href="mailto:{SUPPORT_EMAIL}">{esc(t['footer_support'])}: {SUPPORT_EMAIL}</a>
       </div>
       <div>{esc(t['footer_meta'])}</div>
@@ -585,9 +659,9 @@ def build_landing(
         og_image=f"{BASE_URL}/assets/og-{lang}.png",
         json_ld=json_ld,
         asset_prefix="../assets/",
-        header_html=render_header(lang, t, "../assets/", "./", "#directory", lang_hrefs),
+        header_html=render_header(lang, t, "../assets/", "./", "#directory", "contact/", lang_hrefs),
         main_html=main_html,
-        footer_html=render_footer(lang, t, "landing"),
+        footer_html=render_footer(lang, t, "landing", "contact/"),
         skip_label=t["skip"],
     )
 
@@ -806,11 +880,165 @@ def build_substance(
         og_image=f"{BASE_URL}/assets/og-{lang}.png",
         json_ld=json_ld,
         asset_prefix="../../../assets/",
-        header_html=render_header(lang, t, "../../../assets/", "../../", "../../#directory", lang_hrefs),
+        header_html=render_header(lang, t, "../../../assets/", "../../", "../../#directory", "../../contact/", lang_hrefs),
         main_html=main_html,
-        footer_html=render_footer(lang, t, "substance"),
+        footer_html=render_footer(lang, t, "substance", "../../contact/"),
         skip_label=t["skip"],
     )
+
+
+def build_contact(lang: str, t: dict[str, Any], reviewed: str) -> str:
+    play_href = play_url(lang, "contact")
+    main_html = f"""    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">{esc(t['crumb_home'])}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{esc(t['nav_contact'])}</span>
+    </nav>
+
+    <article class="stack-lg">
+      <header class="card stack-sm">
+        <div class="sub-header-meta">
+          <span class="pill pill-primary">{SVG_ICONS['shield']}<span>{esc(CUSTOM_DOMAIN)}</span></span>
+          <span class="pill pill-muted">{esc(t['reviewed_label'])}</span>
+        </div>
+        <h1 class="page-title">{esc(t['contact_h1'])}</h1>
+        <p class="prose" style="color:var(--text-muted)">{esc(t['contact_lead'])}</p>
+      </header>
+
+      <section class="stack-md" aria-labelledby="org-heading">
+        <h2 id="org-heading" class="section-heading">{esc(t['contact_org_kicker'])}</h2>
+        <div class="tile-group">
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_app'])}</span>
+            <span class="kv-value">{esc(t['contact_val_app'])}</span>
+          </div>
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_site'])}</span>
+            <span class="kv-value"><a href="{BASE_URL}/">{esc(BASE_URL)}</a></span>
+          </div>
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_org_email'])}</span>
+            <span class="kv-value"><a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a></span>
+          </div>
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_sup_email'])}</span>
+            <span class="kv-value"><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></span>
+          </div>
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_privacy'])}</span>
+            <span class="kv-value"><a href="{esc(PRIVACY_URL)}" target="_blank" rel="noopener noreferrer">{esc(PRIVACY_URL)}</a></span>
+          </div>
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_country'])}</span>
+            <span class="kv-value">{esc(t['contact_val_country'])}</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="bottom-grid">
+        <section class="card-compact stack-sm" aria-labelledby="policy-heading">
+          <h2 id="policy-heading" class="tile-kicker">{esc(t['contact_sources_kicker'])}</h2>
+          <p class="prose">{esc(t['contact_sources_body'])}</p>
+        </section>
+        <aside class="cta-card">
+          <div class="stack-sm">
+            <h2 class="cta-title">{esc(t['sub_cta_t'])}</h2>
+            <p class="cta-body">{esc(t['sub_cta_b'])}</p>
+          </div>
+          <div>
+            <a class="btn btn-primary" href="{esc(play_href)}" target="_blank" rel="noopener noreferrer">
+              {SVG_ICONS['play']}<span>{esc(t['cta_play'])}</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </article>"""
+
+    rel_paths = {lg: f"{lg}/contact/" for lg in LANGS}
+    lang_hrefs = {lg: f"../../{lg}/contact/" for lg in LANGS}
+    canonical = f"{BASE_URL}/{lang}/contact/"
+    json_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": t["crumb_home"], "item": f"{BASE_URL}/{lang}/"},
+                    {"@type": "ListItem", "position": 2, "name": t["nav_contact"], "item": canonical},
+                ],
+            },
+            {
+                "@type": "Organization",
+                "name": "Dose",
+                "url": f"{BASE_URL}/",
+                "email": ORG_EMAIL,
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "business inquiries",
+                        "email": ORG_EMAIL,
+                        "availableLanguage": list(LANGS),
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "customer support",
+                        "email": SUPPORT_EMAIL,
+                        "availableLanguage": list(LANGS),
+                    },
+                ],
+            },
+            {
+                "@type": "ContactPage",
+                "name": t["contact_title"],
+                "url": canonical,
+                "inLanguage": lang,
+                "dateModified": reviewed,
+            },
+        ],
+    }
+
+    return render_page_shell(
+        lang=lang,
+        title=t["contact_title"],
+        description=t["contact_desc"],
+        canonical=canonical,
+        hreflangs_html=hreflang_links(rel_paths),
+        og_image=f"{BASE_URL}/assets/og-{lang}.png",
+        json_ld=json_ld,
+        asset_prefix="../../assets/",
+        header_html=render_header(lang, t, "../../assets/", "../", "../#directory", "./", lang_hrefs),
+        main_html=main_html,
+        footer_html=render_footer(lang, t, "contact", "./"),
+        skip_label=t["skip"],
+    )
+
+
+def build_contact_root_redirect() -> str:
+    rel_paths = {lg: f"{lg}/contact/" for lg in LANGS}
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; Contact — Dose ({CUSTOM_DOMAIN})</title>
+  <meta name="description" content="Official organization contacts, user support, and privacy policy for Dose (app.dose.reminder)." />
+  <link rel="canonical" href="{BASE_URL}/en/contact/" />
+{hreflang_links(rel_paths)}
+  <meta http-equiv="refresh" content="0; url=../en/contact/" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="card root-wrap stack-sm">
+      <h1 class="page-title">Dose — Organization Contacts</h1>
+      <p class="section-sub">Redirecting to <a href="../en/contact/">English contact page</a> (<a href="../uk/contact/">Українська</a> · <a href="../ru/contact/">Русский</a> · <a href="../es/contact/">Español</a>).</p>
+      <p class="aliases-line">Organization: <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a> · Support: <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> · <a href="{PRIVACY_URL}">Privacy Policy</a></p>
+    </div>
+  </main>
+</body>
+</html>
+"""
 
 
 def build_root_index(total: int, rules: int) -> str:
@@ -860,6 +1088,12 @@ def build_root_index(total: int, rules: int) -> str:
       <h1 class="page-title">Choose your language</h1>
       <p class="section-sub">{total} supplements and medication classes · {rules} rules backed by NIH, MedlinePlus, and FDA sources.</p>
       <div class="root-lang-grid">{cards}</div>
+      <p class="aliases-line" style="padding-top:8px;">
+        <a href="en/contact/">About &amp; Contact</a> ·
+        <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a> ·
+        <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> ·
+        <a href="{PRIVACY_URL}" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+      </p>
     </div>
   </main>
 </body>
@@ -889,6 +1123,7 @@ def build_sitemap(substances: list[dict[str, Any]], lastmod: str) -> str:
             )
 
     add_url_group({lg: f"{lg}/" for lg in LANGS}, "1.0")
+    add_url_group({lg: f"{lg}/contact/" for lg in LANGS}, "0.6")
     for s in sorted(substances, key=lambda x: x["key"]):
         k = s["key"]
         add_url_group({lg: f"{lg}/s/{k}/" for lg in LANGS}, "0.8")
@@ -931,9 +1166,13 @@ def build() -> None:
         if f.is_file():
             shutil.copy2(f, assets_out / f.name)
 
-    # Root language chooser + technical SEO files
+    # Root language chooser + custom domain CNAME + technical SEO files
     (OUT_DIR / ".nojekyll").write_text("", encoding="utf-8")
+    (OUT_DIR / "CNAME").write_text(f"{CUSTOM_DOMAIN}\n", encoding="utf-8")
     (OUT_DIR / "index.html").write_text(build_root_index(total, len(rules)), encoding="utf-8")
+    contact_root = OUT_DIR / "contact"
+    contact_root.mkdir(parents=True, exist_ok=True)
+    (contact_root / "index.html").write_text(build_contact_root_redirect(), encoding="utf-8")
     (OUT_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n",
         encoding="utf-8",
@@ -941,13 +1180,20 @@ def build() -> None:
     lastmod = datetime.date.today().isoformat()
     (OUT_DIR / "sitemap.xml").write_text(build_sitemap(substances, lastmod), encoding="utf-8")
 
-    # 4 landings + N*4 substance pages
+    # 4 landings + 4 contact pages + N*4 substance pages
     page_count = 0
     for lang in LANGS:
         lang_dir = OUT_DIR / lang
         lang_dir.mkdir(parents=True, exist_ok=True)
         (lang_dir / "index.html").write_text(
             build_landing(lang, ui[lang], substances, rules_by_sub, reviewed),
+            encoding="utf-8",
+        )
+        page_count += 1
+        contact_dir = lang_dir / "contact"
+        contact_dir.mkdir(parents=True, exist_ok=True)
+        (contact_dir / "index.html").write_text(
+            build_contact(lang, ui[lang], reviewed),
             encoding="utf-8",
         )
         page_count += 1
@@ -961,7 +1207,7 @@ def build() -> None:
             page_count += 1
 
     print(
-        f"Built {page_count} content pages (+1 root chooser) in {OUT_DIR}: "
+        f"Built {page_count} content pages (+2 root helpers, CNAME={CUSTOM_DOMAIN}) in {OUT_DIR}: "
         f"{total} entries ({supps} supplements + {drugs} drug classes), {len(rules)} rules, reviewed {reviewed}."
     )
 
