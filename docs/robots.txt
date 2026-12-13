@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arsytyi.github.io/dose-guide/sitemap.xml
