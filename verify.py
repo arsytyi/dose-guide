@@ -21,6 +21,10 @@ FORBIDDEN = (
     "данные только на телефоне",
     "дані лише на телефоні",
     "arsytyi.github.io/dose-guide",
+    "good together",
+    "добре поєднуються",
+    "хорошо сочетаются",
+    "compatibles juntos",
 )
 
 

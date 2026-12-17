@@ -29,6 +29,7 @@ PRIVACY_URL = "https://arsytyi.github.io/dose-privacy/"
 SUPPORT_EMAIL = "arsytyisupport@gmail.com"
 ORG_EMAIL = "contact@getdoseapp.com"
 PLAY_BASE = "https://play.google.com/store/apps/details?id=app.dose.reminder"
+GOOGLE_REFUND_URL = "https://support.google.com/googleplay/workflow/9813244"
 
 LANGS = ("en", "uk", "ru", "es")
 OG_LOCALE = {
@@ -61,7 +62,7 @@ SVG_ICONS = {
     "search": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
     "avoid": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>',
     "separate": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
-    "together": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+    "together": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>',
 }
 
 
@@ -103,7 +104,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "landing_desc": f"Offline pill reminder & compatibility guide covering {total} supplements and medication classes ({supps} supplements + {drugs} drug classes) and {rules} cited rules from NIH, MedlinePlus, and FDA.",
             "hero_badge": f"No INTERNET permission · {total} entries · {rules} rules",
             "hero_title": "Supplement & medication compatibility backed by NIH and FDA sources",
-            "hero_lead": f"Check what pairs well, what needs 2–6 hours spacing, and what to avoid without a doctor. All {total} entries are open to read here; the Dose Android app checks your schedule offline.",
+            "hero_lead": f"Check what is often taken together, what needs 2–6 hours spacing, and what to avoid without a doctor. All {total} entries are open to read here; the Dose Android app checks your schedule offline.",
             "cta_play": "Get Dose on Google Play",
             "cta_browse": f"Browse {total} substances",
             "shot_alt": "Dose Android app Today screen with offline medication and supplement reminders",
@@ -133,15 +134,15 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sec_cautions": "Cautions",
             "drug_no_dose": "Medication class cards provide general intake rules and cautions from official labels without dosage recommendations. Always follow your prescription.",
             "sec_rules": "Compatibility & interactions",
-            "no_rules_note": f"No specific pair rules are listed for this entry yet in the current Dose catalog (reviewed {reviewed}). Always check with your doctor or pharmacist before combining supplements and medications.",
+            "no_rules_note": f"No known pair interactions are listed for this entry in the current Dose reference catalog (reviewed {reviewed}). This does not guarantee safety — consult a doctor or pharmacist before combining supplements and medications.",
             "avoid_badge": "Avoid without a doctor",
             "separate_badge": "Keep at least {h} h apart",
-            "together_badge": "Good together",
+            "together_badge": "Often taken together",
             "source_label": "Source:",
             "sec_sources": "Reference sources",
             "sub_cta_t": "Automatic offline schedule checks",
             "sub_cta_b": "Dose warns you of conflicts as soon as you set intake times and sends exact offline reminders without accounts or subscriptions. 14-day full free trial, then a one-time $3.99 unlock.",
-            "disclaimer": "Medical disclaimer: Dose and this guide do not replace a doctor's or pharmacist's consultation. This reference is for personal organization and informational purposes only, not medical advice and not a medical device. Always consult a qualified clinician before starting, stopping, or changing medications or supplements.",
+            "disclaimer": "Medical disclaimer: Dose and this guide do not replace a doctor's or pharmacist's consultation. Dose is a personal tracking and organizational tool — not a medical device — and does not diagnose, treat, cure, or prevent any medical condition. Reference notes do not account for your individual dosages, pregnancy, age, or health conditions.",
             "footer_privacy": "Privacy Policy",
             "footer_contact": "About & Contact",
             "footer_play": "Google Play",
@@ -162,7 +163,10 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "contact_lbl_country": "Country",
             "contact_val_country": "Ukraine (independent software publisher)",
             "contact_sources_kicker": "Data Policy & Sources",
-            "contact_sources_body": f"The Google Play build of Dose does not declare the INTERNET permission; user data stays locally on the phone (Android Auto Backup may include it in the user's Google backup if enabled). Compatibility entries ({total} entries, {rules} rules, reviewed {reviewed}) cite NIH ODS, MedlinePlus, NCCIH, and DailyMed/FDA.",
+            "contact_sources_body": f"The Google Play build of Dose does not declare the INTERNET permission; user data stays locally on the phone (Android Auto Backup may include it in the user's Google backup if enabled). Compatibility entries ({total} entries, {rules} rules, reviewed {reviewed}) cite NIH ODS, MedlinePlus, NCCIH, and DailyMed/FDA (plus secondary herb/nutrient references LPI and MSKCC where no primary monograph exists).",
+            "refund_kicker": "Purchases & Refunds (Google Play)",
+            "refund_body": "The optional one-time Dose Pro unlock (no subscription) is processed and managed by Google Play. You can request a refund directly through the official Google Play refund workflow, or contact user support if you need help restoring a purchase.",
+            "refund_link_label": "Request a refund on Google Play",
         },
         "uk": {
             "skip": "Перейти до основного вмісту",
@@ -174,7 +178,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "landing_desc": f"Офлайн-нагадування про ліки й довідник сумісності: {uk_entries} ({uk_supps} + {uk_drugs}) і {uk_rules} із джерелами NIH, MedlinePlus і FDA.",
             "hero_badge": f"Без дозволу INTERNET · {uk_entries} · {uk_rules}",
             "hero_title": "Сумісність вітамінів, БАДів і ліків — на основі джерел NIH і FDA",
-            "hero_lead": f"Перевіряйте, що добре поєднується разом, що варто рознести на 2–6 годин, а чого уникати без лікаря. Усі {total} карток відкрито тут, а застосунок Dose перевіряє ваш розклад офлайн.",
+            "hero_lead": f"Перевіряйте, які речовини часто приймають разом, що варто рознести на 2–6 годин, а чого уникати без лікаря. Усі {total} карток відкрито тут, а застосунок Dose перевіряє ваш розклад офлайн.",
             "cta_play": "Завантажити Dose в Google Play",
             "cta_browse": f"Перейти до {total} речовин",
             "shot_alt": "Екран Сьогодні у застосунку Dose з офлайн-нагадуваннями про прийом ліків і вітамінів",
@@ -204,15 +208,15 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sec_cautions": "Застереження",
             "drug_no_dose": "Для груп ліків наводяться лише загальні правила прийому та застереження з офіційних інструкцій — без рекомендацій щодо доз. Дотримуйтеся призначення лікаря.",
             "sec_rules": "Сумісність і взаємодії",
-            "no_rules_note": f"Для цієї речовини поки немає окремих парних правил у поточній версії каталогу Dose (звірено {reviewed}). Завжди уточнюйте сумісність із лікарем або фармацевтом.",
+            "no_rules_note": f"У поточній версії довідника Dose (звірено {reviewed}) для цієї речовини не знайдено відомих парних взаємодій. Це не гарантує безпеки — проконсультуйтеся з лікарем або фармацевтом.",
             "avoid_badge": "Не поєднувати без лікаря",
             "separate_badge": "Рознести щонайменше на {h} год",
-            "together_badge": "Добре поєднуються",
+            "together_badge": "Часто приймають разом",
             "source_label": "Джерело:",
             "sec_sources": "Джерела",
             "sub_cta_t": "Автоматична перевірка розкладу офлайн",
             "sub_cta_b": "Застосунок Dose попередить про можливий конфлікт просто під час налаштування часу прийому й нагадає вчасно без інтернету й підписок. 14 днів безкоштовно, далі 99 грн назавжди.",
-            "disclaimer": "Медичний дисклеймер: довідник і застосунок Dose не замінюють консультацію лікаря або фармацевта. Матеріали призначені лише для особистого обліку й довідки та не є медичною порадою чи медичним виробом. Перед початком або зміною схеми прийому ліків і БАДів проконсультуйтеся з лікарем.",
+            "disclaimer": "Медичний дисклеймер: довідник і застосунок Dose не замінюють консультацію лікаря або фармацевта. Dose призначений лише для особистого обліку та нагадувань, не є медичним виробом і не діагностує, не лікує, не виліковує та не запобігає жодним захворюванням. Довідка не враховує ваші індивідуальні дозування, вагітність, вік і супутні діагнози.",
             "footer_privacy": "Політика конфіденційності",
             "footer_contact": "Про нас і контакти",
             "footer_play": "Google Play",
@@ -233,7 +237,10 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "contact_lbl_country": "Країна",
             "contact_val_country": "Україна (незалежний видавець ПЗ)",
             "contact_sources_kicker": "Приватність і джерела довідника",
-            "contact_sources_body": f"Збірка Dose для Google Play не запитує дозвіл INTERNET; дані зберігаються на телефоні користувача без наших серверів (Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена). Довідник ({uk_entries}, {uk_rules}, звірено {reviewed}) посилається на NIH ODS, MedlinePlus, NCCIH і DailyMed/FDA.",
+            "contact_sources_body": f"Збірка Dose для Google Play не запитує дозвіл INTERNET; дані зберігаються на телефоні користувача без наших серверів (Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена). Довідник ({uk_entries}, {uk_rules}, звірено {reviewed}) посилається на NIH ODS, MedlinePlus, NCCIH і DailyMed/FDA (та вторинні джерела LPI й MSKCC для окремих трав і нутрієнтів).",
+            "refund_kicker": "Покупки й повернення коштів (Google Play Refund)",
+            "refund_body": "Разова покупка повної версії Dose Pro (без підписки) обробляється платформою Google Play. Повернення коштів можна оформити безпосередньо через офіційну форму Google Play, а з питань відновлення покупки звертайтеся в підтримку.",
+            "refund_link_label": "Оформити повернення в Google Play",
         },
         "ru": {
             "skip": "Перейти к основному содержимому",
@@ -245,7 +252,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "landing_desc": f"Офлайн-напоминания о лекарствах и справочник совместимости: {ru_entries} ({ru_supps} + {ru_drugs}) и {ru_rules} с источниками NIH, MedlinePlus и FDA.",
             "hero_badge": f"Без разрешения INTERNET · {ru_entries} · {ru_rules}",
             "hero_title": "Совместимость витаминов, БАДов и лекарств по источникам NIH и FDA",
-            "hero_lead": f"Проверяйте, что хорошо сочетается вместе, что нужно разнести на 2–6 часов, а чего избегать без врача. Все {total} карточек открыты здесь, а приложение Dose проверяет расписание офлайн.",
+            "hero_lead": f"Проверяйте, какие вещества часто принимают вместе, что нужно разнести на 2–6 часов, а чего избегать без врача. Все {total} карточек открыты здесь, а приложение Dose проверяет расписание офлайн.",
             "cta_play": "Скачать Dose в Google Play",
             "cta_browse": f"Перейти к {total} веществам",
             "shot_alt": "Экран Сегодня в приложении Dose с офлайн-напоминаниями о приёме лекарств и витаминов",
@@ -275,15 +282,15 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sec_cautions": "Предостережения",
             "drug_no_dose": "Для групп лекарств приводятся общие правила приёма и предостережения из официальных инструкций — без рекомендаций по дозам. Следуйте назначению врача.",
             "sec_rules": "Совместимость и взаимодействия",
-            "no_rules_note": f"Для этого вещества пока нет отдельных парных правил в текущей версии каталога Dose (сверено {reviewed}). Всегда уточняйте совместимость у врача или фармацевта.",
+            "no_rules_note": f"В текущей версии справочника Dose (сверено {reviewed}) для этого вещества не найдено известных парных взаимодействий. Это не гарантирует безопасности — проконсультируйтесь с врачом или фармацевтом.",
             "avoid_badge": "Не сочетать без врача",
             "separate_badge": "Разнести минимум на {h} ч",
-            "together_badge": "Хорошо сочетаются",
+            "together_badge": "Часто принимают вместе",
             "source_label": "Источник:",
             "sec_sources": "Источники",
             "sub_cta_t": "Автоматическая проверка расписания офлайн",
             "sub_cta_b": "Приложение Dose предупредит о возможном конфликте прямо при настройке времени приёма и напомнит без интернета и подписок. 14 дней бесплатно, далее разовая покупка навсегда.",
-            "disclaimer": "Медицинский дисклеймер: справочник и приложение Dose не заменяют консультацию врача или фармацевта. Информация предназначена для личного учёта и справки, не является медицинской рекомендацией или медицинским изделием. Перед началом или изменением схемы приёма проконсультируйтесь с врачом.",
+            "disclaimer": "Медицинский дисклеймер: справочник и приложение Dose не заменяют консультацию врача или фармацевта. Dose предназначено для личного учёта и напоминаний, не является медицинским изделием и не диагностирует, не лечит, не излечивает и не предотвращает какие-либо заболевания. Справка не учитывает ваши индивидуальные дозировки, беременность, возраст и диагнозы.",
             "footer_privacy": "Политика конфиденциальности",
             "footer_contact": "О нас и контакты",
             "footer_play": "Google Play",
@@ -304,7 +311,10 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "contact_lbl_country": "Страна",
             "contact_val_country": "Украина (независимый издатель ПО)",
             "contact_sources_kicker": "Приватность и источники справочника",
-            "contact_sources_body": f"Сборка Dose для Google Play не запрашивает разрешение INTERNET; данные хранятся на телефоне без наших серверов (Android может сохранить их в вашу резервную копию Google, если она включена). Справочник ({ru_entries}, {ru_rules}, сверен {reviewed}) ссылается на NIH ODS, MedlinePlus, NCCIH и DailyMed/FDA.",
+            "contact_sources_body": f"Сборка Dose для Google Play не запрашивает разрешение INTERNET; данные хранятся на телефоне без наших серверов (Android может сохранить их в вашу резервную копию Google, если она включена). Справочник ({ru_entries}, {ru_rules}, сверен {reviewed}) ссылается на NIH ODS, MedlinePlus, NCCIH и DailyMed/FDA (а также вторичные источники LPI и MSKCC для отдельных трав и нутриентов).",
+            "refund_kicker": "Покупки и возврат средств (Google Play Refund)",
+            "refund_body": "Разовая покупка полной версии Dose Pro (без подписки) обрабатывается платформой Google Play. Запросить возврат средств можно напрямую через официальную форму Google Play, а по вопросам восстановления покупки пишите в поддержку.",
+            "refund_link_label": "Запросить возврат в Google Play",
         },
         "es": {
             "skip": "Ir al contenido principal",
@@ -316,7 +326,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "landing_desc": f"Recordatorio offline de pastillas y guía de compatibilidad con {total} fichas ({supps} suplementos + {drugs} grupos de fármacos) y {rules} reglas con fuentes NIH, MedlinePlus y FDA.",
             "hero_badge": f"Sin permiso de INTERNET · {total} fichas · {rules} reglas",
             "hero_title": "Compatibilidad de suplementos y medicamentos con fuentes NIH y FDA",
-            "hero_lead": f"Consulta qué combina bien, qué conviene separar 2–6 horas y qué evitar sin médico. Las {total} fichas son abiertas aquí; la app Dose revisa tu horario sin conexión.",
+            "hero_lead": f"Consulta qué sustancias suelen tomarse juntas, cuáles conviene separar 2–6 horas y cuáles evitar sin médico. Las {total} fichas son abiertas aquí; la app Dose revisa tu horario sin conexión.",
             "cta_play": "Descargar Dose en Google Play",
             "cta_browse": f"Ver las {total} sustancias",
             "shot_alt": "Pantalla Hoy de la app Dose con recordatorios offline de pastillas y suplementos",
@@ -346,15 +356,15 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sec_cautions": "Precauciones",
             "drug_no_dose": "Las fichas de grupos de medicamentos ofrecen pautas generales y precauciones de fuentes oficiales, sin recomendaciones de dosis. Sigue siempre la pauta de tu médico.",
             "sec_rules": "Compatibilidad e interacciones",
-            "no_rules_note": f"Todavía no hay reglas de pares específicas registradas para esta ficha en el catálogo actual de Dose (revisado {reviewed}). Consulta siempre con tu médico o farmacéutico.",
+            "no_rules_note": f"No se han encontrado interacciones de pares conocidas para esta ficha en el catálogo de referencia actual de Dose (revisado {reviewed}). Esto no garantiza seguridad — consulta siempre con tu médico o farmacéutico.",
             "avoid_badge": "No combinar sin médico",
             "separate_badge": "Separar al menos {h} h",
-            "together_badge": "Compatibles juntos",
+            "together_badge": "Se suelen tomar juntos",
             "source_label": "Fuente:",
             "sec_sources": "Fuentes de referencia",
             "sub_cta_t": "Avisos automáticos en tu horario sin conexión",
             "sub_cta_b": "Dose te avisa de posibles conflictos al configurar tus horarios y envía recordatorios exactos sin internet ni suscripciones. 14 días gratis y luego un solo pago de $3.99 para siempre.",
-            "disclaimer": "Aviso médico: Dose y esta guía no sustituyen la consulta médica ni farmacéutica. Es una referencia informativa y de organización personal, no un dispositivo médico ni consejo médico. Consulta siempre a un profesional antes de cambiar tu tratamiento.",
+            "disclaimer": "Aviso médico: Dose y esta guía no sustituyen la consulta médica ni farmacéutica. Dose es una herramienta personal de organización y recordatorio, no es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna enfermedad. La referencia no tiene en cuenta tus dosis individuales, embarazo, edad ni diagnósticos.",
             "footer_privacy": "Política de privacidad",
             "footer_contact": "Contacto y organización",
             "footer_play": "Google Play",
@@ -375,7 +385,10 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "contact_lbl_country": "País",
             "contact_val_country": "Ucrania (editor independiente de software)",
             "contact_sources_kicker": "Privacidad y fuentes del catálogo",
-            "contact_sources_body": f"La versión de Google Play de Dose no solicita permiso de INTERNET; los datos permanecen en el teléfono sin servidores nuestros (Android puede incluirlos en tu copia de Google si está activada). El catálogo ({total} fichas, {rules} reglas, revisado {reviewed}) cita NIH ODS, MedlinePlus, NCCIH y DailyMed/FDA.",
+            "contact_sources_body": f"La versión de Google Play de Dose no solicita permiso de INTERNET; los datos permanecen en el teléfono sin servidores nuestros (Android puede incluirlos en tu copia de Google si está activada). El catálogo ({total} fichas, {rules} reglas, revisado {reviewed}) cita NIH ODS, MedlinePlus, NCCIH y DailyMed/FDA (además de fuentes secundarias LPI y MSKCC para hierbas y nutrientes sin monografía primaria).",
+            "refund_kicker": "Compras y reembolsos (Google Play)",
+            "refund_body": "El pago único de Dose Pro (sin suscripción) se gestiona mediante Google Play. Puedes solicitar un reembolso directamente a través del formulario oficial de Google Play o escribir a soporte si necesitas ayuda para restaurar tu compra.",
+            "refund_link_label": "Solicitar reembolso en Google Play",
         },
     }
 
@@ -707,7 +720,7 @@ def build_substance(
         )
     if tog_n:
         summary_pills.append(
-            f'<span class="pill pill-good">{SVG_ICONS["together"]}<span>{tog_n} · {esc(t["together_badge"])}</span></span>'
+            f'<span class="pill pill-muted">{SVG_ICONS["together"]}<span>{tog_n} · {esc(t["together_badge"])}</span></span>'
         )
     if not summary_pills:
         summary_pills.append(
@@ -746,7 +759,7 @@ def build_substance(
                     t["separate_badge"].format(h=r.get("hours", 2)),
                 )
             else:
-                b_cls, b_icon, b_lbl = "pill-good", SVG_ICONS["together"], t["together_badge"]
+                b_cls, b_icon, b_lbl = "pill-muted", SVG_ICONS["together"], t["together_badge"]
             rule_tiles.append(
                 f'<div class="tile">'
                 f'<div class="rule-head">'
@@ -820,6 +833,15 @@ def build_substance(
       <section class="stack-md" aria-labelledby="rules-heading">
         <h2 id="rules-heading" class="section-heading">{esc(t['sec_rules'])} ({len(sorted_rules)})</h2>
         {rules_block}
+      </section>
+
+      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
+        <h2 id="refund-heading" class="tile-kicker">{esc(t['refund_kicker'])}</h2>
+        <p class="prose">{esc(t['refund_body'])}</p>
+        <div class="btn-row" style="padding-top:4px;">
+          <a class="btn btn-tonal" href="{esc(GOOGLE_REFUND_URL)}" target="_blank" rel="noopener noreferrer">{esc(t['refund_link_label'])}</a>
+          <a class="nav-link" href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>
+        </div>
       </section>
 
       <div class="bottom-grid">
@@ -932,6 +954,15 @@ def build_contact(lang: str, t: dict[str, Any], reviewed: str) -> str:
             <span class="kv-label">{esc(t['contact_lbl_country'])}</span>
             <span class="kv-value">{esc(t['contact_val_country'])}</span>
           </div>
+        </div>
+      </section>
+
+      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
+        <h2 id="refund-heading" class="tile-kicker">{esc(t['refund_kicker'])}</h2>
+        <p class="prose">{esc(t['refund_body'])}</p>
+        <div class="btn-row" style="padding-top:4px;">
+          <a class="btn btn-tonal" href="{esc(GOOGLE_REFUND_URL)}" target="_blank" rel="noopener noreferrer">{esc(t['refund_link_label'])}</a>
+          <a class="nav-link" href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>
         </div>
       </section>
 
