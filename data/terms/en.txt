@@ -1,0 +1,63 @@
+> Version: terms_v1 · Effective: 2026-12-17
+
+## 1. Who we are
+
+Dose (app.dose.reminder) is an app for medication and supplement reminders with a reference guide on their compatibility. Developer and seller: Artem Sytyi. Contact: support arsytyisupport@gmail.com, organization contact@getdoseapp.com, website https://getdoseapp.com/.
+
+By installing or using Dose you agree to these Terms. If you do not agree, do not use the app.
+
+Dose is intended for users aged 18 and over. For children and teenagers, the app is used by parents or guardians.
+
+## 2. Not medical advice, not a medical device
+
+This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not give medical advice or determine doses.
+
+Your doctor decides your regimen, doses, and when to start or stop treatment. Consult a doctor or pharmacist for medical advice. Do not change or stop prescribed treatment based on information in Dose.
+
+In an emergency, call your local emergency number (112 in the EU and Ukraine, 911 in the US).
+
+## 3. Reference data limitations
+
+The guide describes substances, general intake rules (e.g. with food or apart), and known interactions, based on public official sources (NIH ODS, NCCIH, MedlinePlus, DailyMed/FDA, EMA, NHS and others cited under each rule). The date the sources were last checked is shown in the app.
+
+The guide is not complete. It does not account for your doses, pregnancy or breastfeeding, age, weight, diagnoses, allergies, or medicines outside the guide. "No known interactions" only means none are listed in the guide; it is not a guarantee of safety. Medicines not in the guide are not checked for compatibility.
+
+## 4. Notification reliability
+
+Reminders run on your phone and depend on Android, permissions (notifications, exact alarms), manufacturer battery-saving modes, battery level, time settings, and device state. We work hard to deliver reminders on time but cannot guarantee it on every device.
+
+Do not rely on your phone alone for critical medication. Keep a backup: an alarm clock, a note, or help from someone close.
+
+## 5. Your data
+
+Dose has no accounts and no servers of ours. The Google Play version works offline without internet access. Your data stays on your phone. Android may include it in your Google backup if enabled. Details: Privacy Policy https://arsytyi.github.io/dose-privacy/.
+
+## 6. Trial and purchase
+
+The full version is available for 14 days from first launch. After that, a single one-time purchase "Dose Pro — full version" (no subscription) unlocks it. Google Play shows the price before payment. Without the purchase, reminders and intake check-offs keep working for medications already added.
+
+Payment and billing are handled by Google Play under Google Play's terms. The purchase is tied to your Google account and is restored after reinstalling ("Restore purchase").
+
+## 7. Refunds
+
+Within 48 hours of purchase you can request a refund directly from Google Play: https://support.google.com/googleplay/answer/2479637. After that, email arsytyisupport@gmail.com and we will review your request. After a refund, Pro features are disabled.
+
+These Terms do not limit your statutory consumer and digital content rights (e.g. EU Directive 2019/770; in Ukraine, Laws No. 3321-IX and No. 1023-XII).
+
+## 8. License
+
+We grant you a personal, non-exclusive, non-transferable license to use Dose on your devices for non-commercial purposes. You may not sell, redistribute, or modify the app or the guide, except as expressly permitted by law.
+
+## 9. Limitation of liability
+
+Dose is provided "as is". To the extent permitted by law, we are not liable for health decisions made based on the app, for missed or delayed reminders due to the causes in section 4, or for indirect damages. Our total liability is limited to the amount you paid for Dose.
+
+Nothing in these Terms limits liability that cannot be limited by law (including for death or personal injury caused intentionally or by gross negligence) or removes your mandatory consumer rights.
+
+## 10. Governing law and disputes
+
+These Terms are governed by the law of Ukraine. If you are a consumer in another country, you keep the protection of the mandatory laws of your country of residence. Please contact us first; most issues can be solved by email. Otherwise, disputes are resolved by the competent court under applicable law.
+
+## 11. Changes
+
+We may update these Terms. A new version gets a new number and date on this page and in the app. We will notify you in the app about material changes before they take effect.

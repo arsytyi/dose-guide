@@ -12,8 +12,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "interactions.json"
+TERMS_DIR = ROOT / "data" / "terms"
 OUT_DIR = ROOT / "docs"
 LANGS = ("en", "uk", "ru", "es")
+FORBIDDEN_HEADINGS = (
+    "how to take",
+    "як приймати",
+    "как принимать",
+    "cómo tomar",
+)
 FORBIDDEN = (
     "80+",
     "varnico@",
@@ -33,9 +40,9 @@ def main() -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     subs = data["substances"]
     rules = data["rules"]
-    # 4 landings + 4 contact pages + N*4 substance pages
-    expected_content_pages = len(LANGS) * (2 + len(subs))
-    root_helper_pages = {Path("index.html"), Path("contact/index.html")}
+    # 4 landings + 4 contact pages + 4 terms pages + N*4 substance pages
+    expected_content_pages = len(LANGS) * (3 + len(subs))
+    root_helper_pages = {Path("index.html"), Path("contact/index.html"), Path("terms/index.html")}
 
     html_files = sorted(OUT_DIR.rglob("*.html"))
     if len(html_files) != expected_content_pages + len(root_helper_pages):
@@ -46,6 +53,7 @@ def main() -> int:
     href_re = re.compile(r'\b(?:href|src)="([^"]+)"')
     ld_re = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
     title_re = re.compile(r"<title>(.*?)</title>", re.DOTALL)
+    h2_re = re.compile(r"<h2\b[^>]*>(.*?)</h2>", re.DOTALL)
     desc_re = re.compile(r'<meta name="description" content="([^"]+)"')
     canon_re = re.compile(r'<link rel="canonical" href="([^"]+)"')
     hreflang_re = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"')
@@ -58,8 +66,19 @@ def main() -> int:
             if bad in low:
                 errors.append(f"{rel}: contains forbidden string {bad!r}")
 
-        if not title_re.search(text):
+        m_title = title_re.search(text)
+        if not m_title:
             errors.append(f"{rel}: missing <title>")
+        else:
+            t_low = html.unescape(m_title.group(1)).lower()
+            for bad_h in FORBIDDEN_HEADINGS:
+                if bad_h in t_low:
+                    errors.append(f"{rel}: <title> contains D-32 forbidden phrase {bad_h!r}")
+        for m_h2 in h2_re.finditer(text):
+            h2_low = html.unescape(re.sub(r"<[^>]+>", "", m_h2.group(1))).lower()
+            for bad_h in FORBIDDEN_HEADINGS:
+                if bad_h in h2_low:
+                    errors.append(f"{rel}: <h2> contains D-32 forbidden phrase {bad_h!r}")
         if not desc_re.search(text):
             errors.append(f"{rel}: missing meta description")
         if not canon_re.search(text):
@@ -112,6 +131,25 @@ def main() -> int:
                     expected_r = html.escape(r[lang], quote=True)
                     if expected_r not in txt:
                         errors.append(f"{lang}/s/{key}: verbatim rule {r['a']}-{r['b']} missing")
+
+    # Verify verbatim Terms of Use on all 4 language pages
+    tag_re = re.compile(r"<[^>]+>")
+    for lang in LANGS:
+        tp = OUT_DIR / lang / "terms" / "index.html"
+        if not tp.exists():
+            errors.append(f"Missing terms page {tp}")
+            continue
+        plain = html.unescape(tag_re.sub("", tp.read_text(encoding="utf-8")))
+        for ln in (TERMS_DIR / f"{lang}.txt").read_text(encoding="utf-8").splitlines():
+            s = ln.strip()
+            if not s:
+                continue
+            if s.startswith("> "):
+                s = s[2:].strip()
+            elif s.startswith("## "):
+                s = s[3:].strip()
+            if s not in plain:
+                errors.append(f"{lang}/terms: verbatim line missing: {s[:60]!r}")
 
     # Verify sitemap.xml
     sm_path = OUT_DIR / "sitemap.xml"

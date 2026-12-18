@@ -1,0 +1,63 @@
+> Versión: terms_v1 · Fecha de entrada en vigor: 2026-12-17
+
+## 1. Quiénes somos y sobre estos Términos
+
+Dose (app.dose.reminder) es una aplicación para recordatorios de medicamentos y suplementos con una guía de referencia sobre su compatibilidad. Desarrollador y vendedor: Artem Sytyi. Contacto: soporte arsytyisupport@gmail.com, organización contact@getdoseapp.com, sitio web https://getdoseapp.com/.
+
+Al instalar o usar Dose, acepta estos Términos. Si no está de acuerdo, no utilice la aplicación.
+
+Dose está destinado a usuarios mayores de 18 años. En el caso de niños y adolescentes, la aplicación debe ser utilizada por padres o tutores.
+
+## 2. No es consejo médico ni un dispositivo médico
+
+Esta aplicación no es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna afección médica. No ofrece consejos médicos ni determina dosis.
+
+Su médico decide su pauta, las dosis y cuándo iniciar o suspender un tratamiento. Consulte a un médico o farmacéutico para obtener orientación médica. No cambie ni interrumpa un tratamiento recetado basándose en la información de Dose.
+
+En caso de emergencia, llame al 112 en la UE y Ucrania, al 911 en EE. UU. o al número local de emergencias.
+
+## 3. Limitaciones de la guía de referencia
+
+La guía describe sustancias, reglas generales de toma (por ejemplo, con comida o por separado) e interacciones conocidas a partir de fuentes públicas oficiales (NIH ODS, NCCIH, MedlinePlus, DailyMed/FDA, EMA, NHS y otras citadas bajo cada regla). La fecha de la última revisión de fuentes se muestra en la aplicación.
+
+La guía no es exhaustiva. No tiene en cuenta sus dosis, embarazo o lactancia, edad, peso, diagnósticos, alergias ni medicamentos fuera de la guía. «No se encontraron interacciones conocidas» solo significa que no figuran en la guía; no garantiza seguridad. Los medicamentos que no están en la guía no se comprueban.
+
+## 4. Fiabilidad de los recordatorios
+
+Los recordatorios funcionan en su teléfono y dependen de Android, los permisos (notificaciones, alarmas exactas), los modos de ahorro de batería del fabricante, el nivel de batería, la configuración de hora y el estado del dispositivo. Nos esforzamos por entregar los recordatorios a tiempo, pero no podemos garantizarlo en todos los dispositivos.
+
+Para medicamentos vitales, no dependa únicamente de su teléfono. Mantenga un respaldo: un despertador, una nota o ayuda de una persona cercana.
+
+## 5. Sus datos
+
+Dose funciona sin cuentas de usuario y sin servidores nuestros. La versión de Google Play funciona sin conexión a internet. Sus datos permanecen en su teléfono. Android puede incluirlos en su copia de seguridad de Google si está activada. Más detalles: Política de privacidad https://arsytyi.github.io/dose-privacy/.
+
+## 6. Período de prueba y compra
+
+La versión completa está disponible durante 14 días desde el primer inicio. Después, una compra única «Dose Pro — versión completa» (sin suscripción) desbloquea todas las funciones. Google Play muestra el precio antes del pago. Sin la compra, siguen funcionando los recordatorios y el registro de tomas para los productos ya añadidos.
+
+Los pagos y la facturación se gestionan a través de Google Play bajo sus términos. La compra queda vinculada a su cuenta de Google y se restaura tras reinstalar («Restaurar compra»).
+
+## 7. Reembolsos
+
+Dentro de las 48 horas posteriores a la compra puede solicitar un reembolso directamente en Google Play: https://support.google.com/googleplay/answer/2479637. Pasado ese plazo, escriba a arsytyisupport@gmail.com y revisaremos su solicitud. Tras un reembolso, las funciones Pro se desactivan.
+
+Estos Términos no limitan los derechos legales que le corresponden en materia de protección al consumidor y contenido digital (por ejemplo, la Directiva UE 2019/770; en Ucrania, las Leyes n.º 3321-IX y n.º 1023-XII).
+
+## 8. Licencia
+
+Le otorgamos una licencia personal, no exclusiva e intransferible para usar Dose en sus dispositivos con fines no comerciales. No puede vender, redistribuir ni modificar la aplicación ni la guía, salvo en los casos expresamente permitidos por la ley.
+
+## 9. Limitación de responsabilidad
+
+Dose se proporciona «tal cual». En la medida permitida por la ley, no somos responsables de las decisiones de salud tomadas en base a la aplicación, de los recordatorios perdidos o retrasados por las causas de la sección 4, ni de los daños indirectos. Nuestra responsabilidad total se limita al importe que haya pagado por Dose.
+
+Nada en estos Términos limita la responsabilidad que por ley no pueda limitarse (incluida la muerte o lesiones personales causadas intencionalmente o por negligencia grave) ni elimina sus derechos imperativos como consumidor.
+
+## 10. Legislación aplicable y disputas
+
+Estos Términos se rigen por la legislación de Ucrania. Si es consumidor en otro país, conserva la protección de las normas imperativas de su país de residencia. Escríbanos primero por correo electrónico; la mayoría de los asuntos se resuelven así. De lo contrario, el conflicto lo resolverá el tribunal competente conforme a la ley.
+
+## 11. Cambios
+
+Podemos actualizar estos Términos. Cada nueva versión recibe un nuevo número y fecha en esta página y en la aplicación. Le informaremos en la aplicación sobre cambios sustanciales antes de que entren en vigor.

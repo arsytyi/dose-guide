@@ -14,12 +14,14 @@ from __future__ import annotations
 import datetime
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "interactions.json"
+TERMS_DIR = ROOT / "data" / "terms"
 SRC_DIR = ROOT / "src"
 OUT_DIR = ROOT / "docs"
 
@@ -107,7 +109,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "hero_lead": f"Check what is often taken together, what needs 2–6 hours spacing, and what to avoid without a doctor. All {total} entries are open to read here; the Dose Android app checks your schedule offline.",
             "cta_play": "Get Dose on Google Play",
             "cta_browse": f"Browse {total} substances",
-            "shot_alt": "Dose Android app Today screen with offline medication and supplement reminders",
+            "shot_alt": "Dose Android app Doses screen with offline medication and supplement reminders",
             "trust1_t": "Offline, no accounts, no ads",
             "trust1_b": "The Google Play build does not declare the INTERNET permission. Your data stays on your phone with no accounts and no servers of ours (Android may include it in your Google backup if enabled).",
             "trust2_t": f"{total} entries · {rules} cited rules",
@@ -126,11 +128,11 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "kind_supp": "Supplement",
             "kind_drug": "Medication class",
             "crumb_home": "Home",
-            "sub_title": "{name}: How to Take, Cautions & Compatibility — Dose Guide",
+            "sub_title": "{name}: Description, Cautions & Compatibility — Dose Guide",
             "reviewed_label": f"Catalog reviewed: {reviewed}",
             "aliases_label": "Also searched as:",
             "sec_about": "What it is",
-            "sec_intake": "How to take",
+            "sec_intake": "Label directions",
             "sec_cautions": "Cautions",
             "drug_no_dose": "Medication class cards provide general intake rules and cautions from official labels without dosage recommendations. Always follow your prescription.",
             "sec_rules": "Compatibility & interactions",
@@ -144,11 +146,16 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Dose warns you of conflicts as soon as you set intake times and sends exact offline reminders without accounts or subscriptions. 14-day full free trial, then a one-time $3.99 unlock.",
             "disclaimer": "Medical disclaimer: Dose and this guide do not replace a doctor's or pharmacist's consultation. Dose is a personal tracking and organizational tool — not a medical device — and does not diagnose, treat, cure, or prevent any medical condition. Reference notes do not account for your individual dosages, pregnancy, age, or health conditions.",
             "footer_privacy": "Privacy Policy",
+            "footer_terms": "Terms of Use",
             "footer_contact": "About & Contact",
             "footer_play": "Google Play",
             "footer_support": "Support",
             "footer_meta": f"Catalog reviewed {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
             "nav_contact": "Contact",
+            "terms_title": "Terms of Use — Dose (getdoseapp.com)",
+            "terms_desc": "Official Terms of Use for Dose (app.dose.reminder): offline architecture, 14-day trial, one-time purchase, refunds, and reference limitations.",
+            "terms_h1": "Dose Terms of Use",
+            "contact_lbl_terms": "Terms of Use",
             "contact_title": "About & Contact — Dose (getdoseapp.com)",
             "contact_desc": "Official organization website, business contact, user support, and privacy policy for Dose (app.dose.reminder).",
             "contact_h1": "About Dose & Organization Contacts",
@@ -181,7 +188,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "hero_lead": f"Перевіряйте, які речовини часто приймають разом, що варто рознести на 2–6 годин, а чого уникати без лікаря. Усі {total} карток відкрито тут, а застосунок Dose перевіряє ваш розклад офлайн.",
             "cta_play": "Завантажити Dose в Google Play",
             "cta_browse": f"Перейти до {total} речовин",
-            "shot_alt": "Екран Сьогодні у застосунку Dose з офлайн-нагадуваннями про прийом ліків і вітамінів",
+            "shot_alt": "Екран Прийоми у застосунку Dose з офлайн-нагадуваннями про прийом ліків і вітамінів",
             "trust1_t": "Без інтернету, акаунтів і реклами",
             "trust1_b": "Версія для Google Play не запитує дозвіл INTERNET. Дані зберігаються на телефоні, без акаунтів і без наших серверів (Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена).",
             "trust2_t": f"{uk_entries} · {uk_rules} із джерелами",
@@ -200,11 +207,11 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "kind_supp": "Добавка",
             "kind_drug": "Група ліків",
             "crumb_home": "Головна",
-            "sub_title": "{name}: як приймати, застереження та сумісність — Довідник Dose",
+            "sub_title": "{name}: опис, застереження та сумісність — Довідник Dose",
             "reviewed_label": f"Каталог звірено: {reviewed}",
             "aliases_label": "Також шукають як:",
             "sec_about": "Що це",
-            "sec_intake": "Як приймати",
+            "sec_intake": "Правила з інструкції",
             "sec_cautions": "Застереження",
             "drug_no_dose": "Для груп ліків наводяться лише загальні правила прийому та застереження з офіційних інструкцій — без рекомендацій щодо доз. Дотримуйтеся призначення лікаря.",
             "sec_rules": "Сумісність і взаємодії",
@@ -218,11 +225,16 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Застосунок Dose попередить про можливий конфлікт просто під час налаштування часу прийому й нагадає вчасно без інтернету й підписок. 14 днів безкоштовно, далі 99 грн назавжди.",
             "disclaimer": "Медичний дисклеймер: довідник і застосунок Dose не замінюють консультацію лікаря або фармацевта. Dose призначений лише для особистого обліку та нагадувань, не є медичним виробом і не діагностує, не лікує, не виліковує та не запобігає жодним захворюванням. Довідка не враховує ваші індивідуальні дозування, вагітність, вік і супутні діагнози.",
             "footer_privacy": "Політика конфіденційності",
+            "footer_terms": "Умови використання",
             "footer_contact": "Про нас і контакти",
             "footer_play": "Google Play",
             "footer_support": "Підтримка",
             "footer_meta": f"Каталог звірено {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
             "nav_contact": "Контакти",
+            "terms_title": "Умови використання — Dose (getdoseapp.com)",
+            "terms_desc": "Офіційні Умови використання застосунку Dose (app.dose.reminder): офлайн-робота, 14-денний пробний період, разова покупка, повернення коштів і обмеження довідника.",
+            "terms_h1": "Умови використання Dose",
+            "contact_lbl_terms": "Умови використання",
             "contact_title": "Про нас і контакти організації — Dose (getdoseapp.com)",
             "contact_desc": "Офіційний сайт організації, ділові контакти, підтримка користувачів і політика конфіденційності застосунку Dose (app.dose.reminder).",
             "contact_h1": "Про Dose та контакти організації",
@@ -255,7 +267,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "hero_lead": f"Проверяйте, какие вещества часто принимают вместе, что нужно разнести на 2–6 часов, а чего избегать без врача. Все {total} карточек открыты здесь, а приложение Dose проверяет расписание офлайн.",
             "cta_play": "Скачать Dose в Google Play",
             "cta_browse": f"Перейти к {total} веществам",
-            "shot_alt": "Экран Сегодня в приложении Dose с офлайн-напоминаниями о приёме лекарств и витаминов",
+            "shot_alt": "Экран Приёмы в приложении Dose с офлайн-напоминаниями о приёме лекарств и витаминов",
             "trust1_t": "Офлайн, без аккаунтов и рекламы",
             "trust1_b": "Версия для Google Play не запрашивает разрешение INTERNET. Данные хранятся на телефоне, без аккаунтов и без наших серверов (Android может сохранить их в вашу резервную копию Google, если она включена).",
             "trust2_t": f"{ru_entries} · {ru_rules} со ссылками",
@@ -274,11 +286,11 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "kind_supp": "Добавка",
             "kind_drug": "Группа лекарств",
             "crumb_home": "Главная",
-            "sub_title": "{name}: как принимать, предостережения и совместимость — Справочник Dose",
+            "sub_title": "{name}: описание, предостережения и совместимость — Справочник Dose",
             "reviewed_label": f"Каталог сверен: {reviewed}",
             "aliases_label": "Также ищут как:",
             "sec_about": "Что это",
-            "sec_intake": "Как принимать",
+            "sec_intake": "Правила из инструкции",
             "sec_cautions": "Предостережения",
             "drug_no_dose": "Для групп лекарств приводятся общие правила приёма и предостережения из официальных инструкций — без рекомендаций по дозам. Следуйте назначению врача.",
             "sec_rules": "Совместимость и взаимодействия",
@@ -292,11 +304,16 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Приложение Dose предупредит о возможном конфликте прямо при настройке времени приёма и напомнит без интернета и подписок. 14 дней бесплатно, далее разовая покупка навсегда.",
             "disclaimer": "Медицинский дисклеймер: справочник и приложение Dose не заменяют консультацию врача или фармацевта. Dose предназначено для личного учёта и напоминаний, не является медицинским изделием и не диагностирует, не лечит, не излечивает и не предотвращает какие-либо заболевания. Справка не учитывает ваши индивидуальные дозировки, беременность, возраст и диагнозы.",
             "footer_privacy": "Политика конфиденциальности",
+            "footer_terms": "Условия использования",
             "footer_contact": "О нас и контакты",
             "footer_play": "Google Play",
             "footer_support": "Поддержка",
             "footer_meta": f"Каталог сверен {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
             "nav_contact": "Контакты",
+            "terms_title": "Условия использования — Dose (getdoseapp.com)",
+            "terms_desc": "Официальные Условия использования приложения Dose (app.dose.reminder): офлайн-архитектура, 14-дневный пробный период, разовая покупка, возврат средств и ограничения справочника.",
+            "terms_h1": "Условия использования Dose",
+            "contact_lbl_terms": "Условия использования",
             "contact_title": "О нас и контакты организации — Dose (getdoseapp.com)",
             "contact_desc": "Официальный сайт организации, деловые контакты, поддержка пользователей и политика конфиденциальности приложения Dose (app.dose.reminder).",
             "contact_h1": "О Dose и контакты организации",
@@ -329,7 +346,7 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "hero_lead": f"Consulta qué sustancias suelen tomarse juntas, cuáles conviene separar 2–6 horas y cuáles evitar sin médico. Las {total} fichas son abiertas aquí; la app Dose revisa tu horario sin conexión.",
             "cta_play": "Descargar Dose en Google Play",
             "cta_browse": f"Ver las {total} sustancias",
-            "shot_alt": "Pantalla Hoy de la app Dose con recordatorios offline de pastillas y suplementos",
+            "shot_alt": "Pantalla Tomas de la app Dose con recordatorios offline de pastillas y suplementos",
             "trust1_t": "Sin conexión, sin cuentas ni anuncios",
             "trust1_b": "La versión de Google Play no solicita permiso de INTERNET. Tus datos se guardan en tu teléfono sin cuentas ni servidores nuestros (Android puede incluirlos en tu copia de seguridad de Google si la tienes activada).",
             "trust2_t": f"{total} fichas · {rules} reglas con fuentes",
@@ -348,11 +365,11 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "kind_supp": "Suplemento",
             "kind_drug": "Grupo de fármacos",
             "crumb_home": "Inicio",
-            "sub_title": "{name}: cómo tomarlo, precauciones y compatibilidad — Guía Dose",
+            "sub_title": "{name}: descripción, precauciones y compatibilidad — Guía Dose",
             "reviewed_label": f"Catálogo revisado: {reviewed}",
             "aliases_label": "También buscado como:",
             "sec_about": "Qué es",
-            "sec_intake": "Cómo tomarlo",
+            "sec_intake": "Indicaciones del prospecto",
             "sec_cautions": "Precauciones",
             "drug_no_dose": "Las fichas de grupos de medicamentos ofrecen pautas generales y precauciones de fuentes oficiales, sin recomendaciones de dosis. Sigue siempre la pauta de tu médico.",
             "sec_rules": "Compatibilidad e interacciones",
@@ -366,11 +383,16 @@ def ui_strings(total: int, supps: int, drugs: int, rules: int, reviewed: str) ->
             "sub_cta_b": "Dose te avisa de posibles conflictos al configurar tus horarios y envía recordatorios exactos sin internet ni suscripciones. 14 días gratis y luego un solo pago de $3.99 para siempre.",
             "disclaimer": "Aviso médico: Dose y esta guía no sustituyen la consulta médica ni farmacéutica. Dose es una herramienta personal de organización y recordatorio, no es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna enfermedad. La referencia no tiene en cuenta tus dosis individuales, embarazo, edad ni diagnósticos.",
             "footer_privacy": "Política de privacidad",
+            "footer_terms": "Términos de uso",
             "footer_contact": "Contacto y organización",
             "footer_play": "Google Play",
             "footer_support": "Soporte",
             "footer_meta": f"Catálogo revisado {reviewed} · NIH ODS / MedlinePlus / NCCIH / FDA",
             "nav_contact": "Contacto",
+            "terms_title": "Términos de uso — Dose (getdoseapp.com)",
+            "terms_desc": "Términos de uso oficiales de Dose (app.dose.reminder): arquitectura offline, prueba de 14 días, pago único, reembolsos y limitaciones de la guía.",
+            "terms_h1": "Términos de uso de Dose",
+            "contact_lbl_terms": "Términos de uso",
             "contact_title": "Contacto y organización — Dose (getdoseapp.com)",
             "contact_desc": "Sitio web oficial de la organización, contacto profesional, soporte de usuarios y política de privacidad de Dose (app.dose.reminder).",
             "contact_h1": "Sobre Dose y contacto de la organización",
@@ -459,7 +481,7 @@ def render_header(
 </header>"""
 
 
-def render_footer(lang: str, t: dict[str, Any], page_type: str, contact_href: str) -> str:
+def render_footer(lang: str, t: dict[str, Any], page_type: str, contact_href: str, terms_href: str) -> str:
     return f"""<footer class="site-footer">
   <div class="container">
     <div class="disclaimer-box" role="note">{esc(t['disclaimer'])}</div>
@@ -469,6 +491,7 @@ def render_footer(lang: str, t: dict[str, Any], page_type: str, contact_href: st
         <a href="{esc(contact_href)}">{esc(t['footer_contact'])}</a>
         <a href="{esc(play_url(lang, page_type))}" target="_blank" rel="noopener noreferrer">{esc(t['footer_play'])}</a>
         <a href="{esc(PRIVACY_URL)}" target="_blank" rel="noopener noreferrer">{esc(t['footer_privacy'])}</a>
+        <a href="{esc(terms_href)}">{esc(t['footer_terms'])}</a>
         <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a>
         <a href="mailto:{SUPPORT_EMAIL}">{esc(t['footer_support'])}: {SUPPORT_EMAIL}</a>
       </div>
@@ -674,7 +697,7 @@ def build_landing(
         asset_prefix="../assets/",
         header_html=render_header(lang, t, "../assets/", "./", "#directory", "contact/", lang_hrefs),
         main_html=main_html,
-        footer_html=render_footer(lang, t, "landing", "contact/"),
+        footer_html=render_footer(lang, t, "landing", "contact/", "terms/"),
         skip_label=t["skip"],
     )
 
@@ -904,7 +927,7 @@ def build_substance(
         asset_prefix="../../../assets/",
         header_html=render_header(lang, t, "../../../assets/", "../../", "../../#directory", "../../contact/", lang_hrefs),
         main_html=main_html,
-        footer_html=render_footer(lang, t, "substance", "../../contact/"),
+        footer_html=render_footer(lang, t, "substance", "../../contact/", "../../terms/"),
         skip_label=t["skip"],
     )
 
@@ -949,6 +972,10 @@ def build_contact(lang: str, t: dict[str, Any], reviewed: str) -> str:
           <div class="tile kv-row">
             <span class="kv-label">{esc(t['contact_lbl_privacy'])}</span>
             <span class="kv-value"><a href="{esc(PRIVACY_URL)}" target="_blank" rel="noopener noreferrer">{esc(PRIVACY_URL)}</a></span>
+          </div>
+          <div class="tile kv-row">
+            <span class="kv-label">{esc(t['contact_lbl_terms'])}</span>
+            <span class="kv-value"><a href="../terms/">{esc(BASE_URL + "/" + lang + "/terms/")}</a></span>
           </div>
           <div class="tile kv-row">
             <span class="kv-label">{esc(t['contact_lbl_country'])}</span>
@@ -1039,9 +1066,152 @@ def build_contact(lang: str, t: dict[str, Any], reviewed: str) -> str:
         asset_prefix="../../assets/",
         header_html=render_header(lang, t, "../../assets/", "../", "../#directory", "./", lang_hrefs),
         main_html=main_html,
-        footer_html=render_footer(lang, t, "contact", "./"),
+        footer_html=render_footer(lang, t, "contact", "./", "../terms/"),
         skip_label=t["skip"],
     )
+
+
+_LINK_TOKEN_RE = re.compile(r"(https?://[^\s<>()]+|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})")
+
+
+def linkify_terms_text(text: str) -> str:
+    parts: list[str] = []
+    last = 0
+    for m in _LINK_TOKEN_RE.finditer(text):
+        start, end = m.span()
+        parts.append(esc(text[last:start]))
+        token = m.group(0)
+        stripped = token.rstrip(".,;:)")
+        trail = token[len(stripped):]
+        if stripped.startswith(("http://", "https://")):
+            parts.append(
+                f'<a href="{esc(stripped)}" target="_blank" rel="noopener noreferrer">{esc(stripped)}</a>'
+            )
+        else:
+            parts.append(f'<a href="mailto:{esc(stripped)}">{esc(stripped)}</a>')
+        parts.append(esc(trail))
+        last = end
+    parts.append(esc(text[last:]))
+    return "".join(parts)
+
+
+def build_terms(lang: str, t: dict[str, Any], terms_text: str, reviewed: str) -> str:
+    lines = [ln.rstrip() for ln in terms_text.splitlines()]
+    meta_line = ""
+    sections: list[tuple[str, list[str]]] = []
+    cur_heading: str | None = None
+    cur_paras: list[str] = []
+    for ln in lines:
+        if not ln.strip():
+            continue
+        if ln.startswith("> ") and not meta_line and cur_heading is None:
+            meta_line = ln[2:].strip()
+        elif ln.startswith("## "):
+            if cur_heading is not None:
+                sections.append((cur_heading, cur_paras))
+            cur_heading = ln[3:].strip()
+            cur_paras = []
+        else:
+            cur_paras.append(ln.strip())
+    if cur_heading is not None:
+        sections.append((cur_heading, cur_paras))
+
+    section_tiles = []
+    for heading, paras in sections:
+        paras_html = "".join(f'<p class="prose">{linkify_terms_text(p)}</p>' for p in paras)
+        section_tiles.append(
+            f'<section class="tile stack-sm">'
+            f'<h2 class="tile-kicker">{esc(heading)}</h2>'
+            f'{paras_html}'
+            f'</section>'
+        )
+
+    meta_pill = f'<span class="pill pill-muted">{esc(meta_line)}</span>' if meta_line else ""
+    main_html = f"""    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">{esc(t['crumb_home'])}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{esc(t['footer_terms'])}</span>
+    </nav>
+
+    <article class="stack-lg">
+      <header class="card stack-sm">
+        <div class="sub-header-meta">
+          <span class="pill pill-primary">{SVG_ICONS['shield']}<span>{esc(CUSTOM_DOMAIN)}</span></span>
+          {meta_pill}
+        </div>
+        <h1 class="page-title">{esc(t['terms_h1'])}</h1>
+      </header>
+
+      <div class="tile-group">
+        {"".join(section_tiles)}
+      </div>
+    </article>"""
+
+    rel_paths = {lg: f"{lg}/terms/" for lg in LANGS}
+    lang_hrefs = {lg: f"../../{lg}/terms/" for lg in LANGS}
+    canonical = f"{BASE_URL}/{lang}/terms/"
+    json_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": t["crumb_home"], "item": f"{BASE_URL}/{lang}/"},
+                    {"@type": "ListItem", "position": 2, "name": t["footer_terms"], "item": canonical},
+                ],
+            },
+            {
+                "@type": "WebPage",
+                "name": t["terms_title"],
+                "url": canonical,
+                "inLanguage": lang,
+                "dateModified": reviewed,
+            },
+        ],
+    }
+
+    return render_page_shell(
+        lang=lang,
+        title=t["terms_title"],
+        description=t["terms_desc"],
+        canonical=canonical,
+        hreflangs_html=hreflang_links(rel_paths),
+        og_image=f"{BASE_URL}/assets/og-{lang}.png",
+        json_ld=json_ld,
+        asset_prefix="../../assets/",
+        header_html=render_header(lang, t, "../../assets/", "../", "../#directory", "../contact/", lang_hrefs),
+        main_html=main_html,
+        footer_html=render_footer(lang, t, "terms", "../contact/", "./"),
+        skip_label=t["skip"],
+    )
+
+
+def build_terms_root_redirect() -> str:
+    rel_paths = {lg: f"{lg}/terms/" for lg in LANGS}
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use — Dose ({CUSTOM_DOMAIN})</title>
+  <meta name="description" content="Official Terms of Use for Dose (app.dose.reminder)." />
+  <link rel="canonical" href="{BASE_URL}/en/terms/" />
+{hreflang_links(rel_paths)}
+  <meta http-equiv="refresh" content="0; url=../en/terms/" />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="card root-wrap stack-sm">
+      <h1 class="page-title">Dose — Terms of Use</h1>
+      <p class="section-sub">Redirecting to <a href="../en/terms/">English Terms of Use</a> (<a href="../uk/terms/">Українська</a> · <a href="../ru/terms/">Русский</a> · <a href="../es/terms/">Español</a>).</p>
+      <p class="aliases-line">Organization: <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a> · Support: <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> · <a href="{PRIVACY_URL}">Privacy Policy</a></p>
+    </div>
+  </main>
+</body>
+</html>
+"""
 
 
 def build_contact_root_redirect() -> str:
@@ -1123,7 +1293,8 @@ def build_root_index(total: int, rules: int) -> str:
         <a href="en/contact/">About &amp; Contact</a> ·
         <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a> ·
         <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> ·
-        <a href="{PRIVACY_URL}" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="{PRIVACY_URL}" target="_blank" rel="noopener noreferrer">Privacy Policy</a> ·
+        <a href="en/terms/">Terms of Use</a>
       </p>
     </div>
   </main>
@@ -1155,6 +1326,7 @@ def build_sitemap(substances: list[dict[str, Any]], lastmod: str) -> str:
 
     add_url_group({lg: f"{lg}/" for lg in LANGS}, "1.0")
     add_url_group({lg: f"{lg}/contact/" for lg in LANGS}, "0.6")
+    add_url_group({lg: f"{lg}/terms/" for lg in LANGS}, "0.5")
     for s in sorted(substances, key=lambda x: x["key"]):
         k = s["key"]
         add_url_group({lg: f"{lg}/s/{k}/" for lg in LANGS}, "0.8")
@@ -1204,6 +1376,9 @@ def build() -> None:
     contact_root = OUT_DIR / "contact"
     contact_root.mkdir(parents=True, exist_ok=True)
     (contact_root / "index.html").write_text(build_contact_root_redirect(), encoding="utf-8")
+    terms_root = OUT_DIR / "terms"
+    terms_root.mkdir(parents=True, exist_ok=True)
+    (terms_root / "index.html").write_text(build_terms_root_redirect(), encoding="utf-8")
     (OUT_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n",
         encoding="utf-8",
@@ -1225,6 +1400,14 @@ def build() -> None:
         contact_dir.mkdir(parents=True, exist_ok=True)
         (contact_dir / "index.html").write_text(
             build_contact(lang, ui[lang], reviewed),
+            encoding="utf-8",
+        )
+        page_count += 1
+        terms_dir = lang_dir / "terms"
+        terms_dir.mkdir(parents=True, exist_ok=True)
+        terms_text = (TERMS_DIR / f"{lang}.txt").read_text(encoding="utf-8")
+        (terms_dir / "index.html").write_text(
+            build_terms(lang, ui[lang], terms_text, reviewed),
             encoding="utf-8",
         )
         page_count += 1
