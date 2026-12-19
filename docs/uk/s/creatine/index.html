@@ -26,9 +26,9 @@
   <meta name="twitter:image" content="https://getdoseapp.com/assets/og-uk.png" />
   <link rel="icon" type="image/png" href="../../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../../assets/icon-192.png" />
-  <script>(function(){try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="../../../assets/style.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://getdoseapp.com/uk/"},{"@type":"ListItem","position":2,"name":"Довідник речовин","item":"https://getdoseapp.com/uk/#directory"},{"@type":"ListItem","position":3,"name":"Креатин","item":"https://getdoseapp.com/uk/s/creatine/"}]},{"@type":"MedicalWebPage","name":"Креатин: опис, застереження та сумісність — Довідник Dose","url":"https://getdoseapp.com/uk/s/creatine/","inLanguage":"uk","lastReviewed":"2026-12","description":"Речовина, яку м'язи використовують для коротких потужних зусиль. Одна з найкраще вивчених спортивних добавок: допомагає силі й інтенсивним тренуванням.","citation":["https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"],"isPartOf":{"@type":"WebSite","name":"Dose Compatibility Guide","url":"https://getdoseapp.com/"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://getdoseapp.com/uk/"},{"@type":"ListItem","position":2,"name":"Довідник","item":"https://getdoseapp.com/uk/guide/"},{"@type":"ListItem","position":3,"name":"Креатин","item":"https://getdoseapp.com/uk/s/creatine/"}]},{"@type":"MedicalWebPage","name":"Креатин: опис, застереження та сумісність — Довідник Dose","url":"https://getdoseapp.com/uk/s/creatine/","inLanguage":"uk","lastReviewed":"2026-12","description":"Речовина, яку м'язи використовують для коротких потужних зусиль. Одна з найкраще вивчених спортивних добавок: допомагає силі й інтенсивним тренуванням.","citation":["https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"],"isPartOf":{"@type":"WebSite","name":"Dose","url":"https://getdoseapp.com/"}}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
@@ -38,87 +38,100 @@
       <img class="brand-icon" src="../../../assets/icon-192.png" alt="Dose" width="36" height="36" />
       <span class="brand-text">
         <span class="brand-name">Dose</span>
-        <span class="brand-sub">Довідник сумісності</span>
+        <span class="brand-sub">Вітаміни, добавки і ліки</span>
       </span>
     </a>
-    <div class="header-actions">
-      <a class="nav-link" href="../../#directory">Довідник (80)</a>
+    <nav class="header-desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="../../#how-it-works">Як працює</a>
+      <a class="nav-link" href="../../guide/" aria-current="page">Довідник</a>
       <a class="nav-link" href="../../contact/">Контакти</a>
+    </nav>
+    <div class="header-controls">
       <nav class="lang-switcher" aria-label="Мова"><a class="lang-pill" href="../../../en/s/creatine/" hreflang="en" aria-label="English">EN</a><a class="lang-pill" href="../../../uk/s/creatine/" hreflang="uk" aria-current="page" aria-label="Українська">UK</a><a class="lang-pill" href="../../../ru/s/creatine/" hreflang="ru" aria-label="Русский">RU</a><a class="lang-pill" href="../../../es/s/creatine/" hreflang="es" aria-label="Español">ES</a></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Перемкнути тему оформлення" aria-pressed="false">
+      <details class="lang-dropdown">
+        <summary aria-label="Мова"><span>UK</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="lang-dropdown-menu"><a class="lang-dropdown-item" href="../../../en/s/creatine/" hreflang="en"><span>English</span><span>EN</span></a><a class="lang-dropdown-item" href="../../../uk/s/creatine/" hreflang="uk" aria-current="page"><span>Українська</span><span>UK</span></a><a class="lang-dropdown-item" href="../../../ru/s/creatine/" hreflang="ru"><span>Русский</span><span>RU</span></a><a class="lang-dropdown-item" href="../../../es/s/creatine/" hreflang="es"><span>Español</span><span>ES</span></a></div>
+      </details>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Перемкнути тему оформлення" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
     </div>
   </div>
-</header>
-  <main id="main" class="container stack-lg">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">Головна</a>
-      <span aria-hidden="true">/</span>
-      <a href="../../#directory">Довідник речовин</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Креатин</span>
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a class="mobile-drawer-link" href="../../#how-it-works"><span>Як працює</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../guide/" aria-current="page"><span>Довідник</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../contact/"><span>Контакти</span><span aria-hidden="true">→</span></a>
     </nav>
+  </div>
+</header>
+  <main id="main">
+    <div class="page-main">
+      <div class="container stack-lg">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Головна</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../guide/">Довідник</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Креатин</span>
+        </nav>
 
-    <article class="stack-lg">
-      <header class="card stack-sm">
-        <div class="sub-header-meta">
-          <span class="pill pill-primary">Добавка</span>
-          <span class="pill pill-muted">Каталог звірено: 2026-12</span>
-        </div>
-        <h1 class="page-title">Креатин</h1>
-        <p class="aliases-line"><strong>Також шукають як:</strong> creatine · creapure · creatina</p>
-        <div class="summary-pills"><span class="pill pill-muted"><span>0 правил</span></span></div>
-      </header>
+        <article class="stack-lg">
+          <header class="card stack-sm">
+            <div class="sub-header-meta">
+              <span class="pill pill-primary">Добавка</span>
+              <span class="pill pill-muted">Каталог звірено: 2026-12</span>
+            </div>
+            <h1 class="page-title">Креатин</h1>
+            <div class="summary-pills"><span class="pill pill-muted"><span>0 правил</span></span></div>
+            <details class="aliases-details"><summary><span>Також шукають як (3)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary><p class="aliases-line">creatine · creapure · creatina</p></details>
+          </header>
 
-      <section class="tile-group" aria-label="Креатин">
-        <div class="tile">
-          <h2 class="tile-kicker">Що це</h2>
-          <p class="prose">Речовина, яку м&#x27;язи використовують для коротких потужних зусиль. Одна з найкраще вивчених спортивних добавок: допомагає силі й інтенсивним тренуванням.</p>
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker">Правила з інструкції</h2>
-          <p class="prose">Щодня, у будь-який час, краще з їжею. Пийте достатньо води.</p>
-          
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker tile-kicker-warn">Застереження</h2>
-          <p class="prose">Добре вивчений і зазвичай безпечний. Може трохи збільшити вагу через воду в м&#x27;язах. При хворобі нирок — лише за порадою лікаря.</p>
-        </div>
-      </section>
+          <section class="tile-group" aria-label="Креатин">
+            <div class="tile">
+              <h2 class="tile-kicker">Що це</h2>
+              <p class="prose">Речовина, яку м&#x27;язи використовують для коротких потужних зусиль. Одна з найкраще вивчених спортивних добавок: допомагає силі й інтенсивним тренуванням.</p>
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker">Правила з інструкції</h2>
+              <p class="prose">Щодня, у будь-який час, краще з їжею. Пийте достатньо води.</p>
+              
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker tile-kicker-warn">Застереження</h2>
+              <p class="prose">Добре вивчений і зазвичай безпечний. Може трохи збільшити вагу через воду в м&#x27;язах. При хворобі нирок — лише за порадою лікаря.</p>
+            </div>
+          </section>
 
-      <section class="stack-md" aria-labelledby="rules-heading">
-        <h2 id="rules-heading" class="section-heading">Сумісність і взаємодії (0)</h2>
-        <div class="card-compact"><p class="prose" style="color:var(--text-muted)">У поточній версії довідника Dose (звірено 2026-12) для цієї речовини не знайдено відомих парних взаємодій. Це не гарантує безпеки — проконсультуйтеся з лікарем або фармацевтом.</p></div>
-      </section>
+          <section class="stack-md" aria-labelledby="rules-heading">
+            <h2 id="rules-heading" class="section-heading">Сумісність і взаємодії (0)</h2>
+            
+            <div class="card-compact"><p class="prose" style="color:var(--text-muted)">У поточній версії довідника Dose (звірено 2026-12) для цієї речовини не знайдено відомих парних взаємодій. Це не гарантує безпеки — проконсультуйтеся з лікарем або фармацевтом.</p></div>
+          </section>
 
-      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
-        <h2 id="refund-heading" class="tile-kicker">Покупки й повернення коштів (Google Play Refund)</h2>
-        <p class="prose">Разова покупка повної версії Dose Pro (без підписки) обробляється платформою Google Play. Повернення коштів можна оформити безпосередньо через офіційну форму Google Play, а з питань відновлення покупки звертайтеся в підтримку.</p>
-        <div class="btn-row" style="padding-top:4px;">
-          <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Оформити повернення в Google Play</a>
-          <a class="nav-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
-        </div>
-      </section>
-
-      <div class="bottom-grid">
-        <section class="card-compact" aria-labelledby="sources-heading">
-          <h2 id="sources-heading" class="tile-kicker">Джерела</h2>
-          <ul class="sources-list"><li><a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: Supplements for exercise and athletic performance</a></li></ul>
-        </section>
-        <aside class="cta-card">
-          <div class="stack-sm">
-            <h2 class="cta-title">Автоматична перевірка розкладу офлайн</h2>
-            <p class="cta-body">Застосунок Dose попередить про можливий конфлікт просто під час налаштування часу прийому й нагадає вчасно без інтернету й підписок. 14 днів безкоштовно, далі 99 грн назавжди.</p>
+          <div class="bottom-grid">
+            <section class="card-compact" aria-labelledby="sources-heading">
+              <h2 id="sources-heading" class="tile-kicker">Джерела</h2>
+              <ul class="sources-list"><li><a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: Supplements for exercise and athletic performance</a></li></ul>
+            </section>
+            <aside class="cta-card">
+              <div class="stack-sm">
+                <h2 class="cta-title">Не тримайте інтервали в голові</h2>
+                <p class="cta-body">Dose автоматично перевірить «Креатин» у вашому розкладі й нагадає вчасно без інтернету та підписок. 14 днів безкоштовно, далі одна покупка назавжди.</p>
+              </div>
+              <div>
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Duk_substance" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Завантажити Dose в Google Play</span>
+                </a>
+              </div>
+            </aside>
           </div>
-          <div>
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Duk_substance" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Завантажити Dose в Google Play</span>
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 <footer class="site-footer">
   <div class="container">
@@ -126,6 +139,7 @@
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="../../guide/">Довідник</a>
         <a href="../../contact/">Про нас і контакти</a>
         <a href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Duk_substance" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a>

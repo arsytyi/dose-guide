@@ -26,9 +26,9 @@
   <meta name="twitter:image" content="https://getdoseapp.com/assets/og-es.png" />
   <link rel="icon" type="image/png" href="../../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../../assets/icon-192.png" />
-  <script>(function(){try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="../../../assets/style.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://getdoseapp.com/es/"},{"@type":"ListItem","position":2,"name":"Directorio de sustancias","item":"https://getdoseapp.com/es/#directory"},{"@type":"ListItem","position":3,"name":"Glucosamina y condroitina","item":"https://getdoseapp.com/es/s/glucosamine/"}]},{"@type":"MedicalWebPage","name":"Glucosamina y condroitina: descripción, precauciones y compatibilidad — Guía Dose","url":"https://getdoseapp.com/es/s/glucosamine/","inLanguage":"es","lastReviewed":"2026-12","description":"Sustancia presente en el cartílago de las articulaciones que se toma para la artrosis de rodilla y cadera. Los resultados de los estudios son…","citation":["https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know"],"isPartOf":{"@type":"WebSite","name":"Dose Compatibility Guide","url":"https://getdoseapp.com/"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://getdoseapp.com/es/"},{"@type":"ListItem","position":2,"name":"Guía","item":"https://getdoseapp.com/es/guide/"},{"@type":"ListItem","position":3,"name":"Glucosamina y condroitina","item":"https://getdoseapp.com/es/s/glucosamine/"}]},{"@type":"MedicalWebPage","name":"Glucosamina y condroitina: descripción, precauciones y compatibilidad — Guía Dose","url":"https://getdoseapp.com/es/s/glucosamine/","inLanguage":"es","lastReviewed":"2026-12","description":"Sustancia presente en el cartílago de las articulaciones que se toma para la artrosis de rodilla y cadera. Los resultados de los estudios son…","citation":["https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know"],"isPartOf":{"@type":"WebSite","name":"Dose","url":"https://getdoseapp.com/"}}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Ir al contenido principal</a>
@@ -38,87 +38,100 @@
       <img class="brand-icon" src="../../../assets/icon-192.png" alt="Dose" width="36" height="36" />
       <span class="brand-text">
         <span class="brand-name">Dose</span>
-        <span class="brand-sub">Guía de compatibilidad</span>
+        <span class="brand-sub">Vitaminas, suplementos y fármacos</span>
       </span>
     </a>
-    <div class="header-actions">
-      <a class="nav-link" href="../../#directory">Directorio (80)</a>
+    <nav class="header-desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="../../#how-it-works">Cómo funciona</a>
+      <a class="nav-link" href="../../guide/" aria-current="page">Guía</a>
       <a class="nav-link" href="../../contact/">Contacto</a>
+    </nav>
+    <div class="header-controls">
       <nav class="lang-switcher" aria-label="Idioma"><a class="lang-pill" href="../../../en/s/glucosamine/" hreflang="en" aria-label="English">EN</a><a class="lang-pill" href="../../../uk/s/glucosamine/" hreflang="uk" aria-label="Українська">UK</a><a class="lang-pill" href="../../../ru/s/glucosamine/" hreflang="ru" aria-label="Русский">RU</a><a class="lang-pill" href="../../../es/s/glucosamine/" hreflang="es" aria-current="page" aria-label="Español">ES</a></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar tema de color" aria-pressed="false">
+      <details class="lang-dropdown">
+        <summary aria-label="Idioma"><span>ES</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="lang-dropdown-menu"><a class="lang-dropdown-item" href="../../../en/s/glucosamine/" hreflang="en"><span>English</span><span>EN</span></a><a class="lang-dropdown-item" href="../../../uk/s/glucosamine/" hreflang="uk"><span>Українська</span><span>UK</span></a><a class="lang-dropdown-item" href="../../../ru/s/glucosamine/" hreflang="ru"><span>Русский</span><span>RU</span></a><a class="lang-dropdown-item" href="../../../es/s/glucosamine/" hreflang="es" aria-current="page"><span>Español</span><span>ES</span></a></div>
+      </details>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema de color" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
     </div>
   </div>
-</header>
-  <main id="main" class="container stack-lg">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">Inicio</a>
-      <span aria-hidden="true">/</span>
-      <a href="../../#directory">Directorio de sustancias</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Glucosamina y condroitina</span>
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a class="mobile-drawer-link" href="../../#how-it-works"><span>Cómo funciona</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../guide/" aria-current="page"><span>Guía</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../contact/"><span>Contacto</span><span aria-hidden="true">→</span></a>
     </nav>
+  </div>
+</header>
+  <main id="main">
+    <div class="page-main">
+      <div class="container stack-lg">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../guide/">Guía</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Glucosamina y condroitina</span>
+        </nav>
 
-    <article class="stack-lg">
-      <header class="card stack-sm">
-        <div class="sub-header-meta">
-          <span class="pill pill-primary">Suplemento</span>
-          <span class="pill pill-muted">Catálogo revisado: 2026-12</span>
-        </div>
-        <h1 class="page-title">Glucosamina y condroitina</h1>
-        <p class="aliases-line"><strong>También buscado como:</strong> глюкозамін · глюкозамин · glucosamine · хондроїтин · хондроитин · chondroitin · структум · терафлекс · дона · артра · glucosamina · condroitina</p>
-        <div class="summary-pills"><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>1 · No combinar sin médico</span></span></div>
-      </header>
+        <article class="stack-lg">
+          <header class="card stack-sm">
+            <div class="sub-header-meta">
+              <span class="pill pill-primary">Suplemento</span>
+              <span class="pill pill-muted">Catálogo revisado: 2026-12</span>
+            </div>
+            <h1 class="page-title">Glucosamina y condroitina</h1>
+            <div class="summary-pills"><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>1 · No combinar sin médico</span></span></div>
+            <details class="aliases-details"><summary><span>También buscado como (12)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary><p class="aliases-line">глюкозамін · глюкозамин · glucosamine · хондроїтин · хондроитин · chondroitin · структум · терафлекс · дона · артра · glucosamina · condroitina</p></details>
+          </header>
 
-      <section class="tile-group" aria-label="Glucosamina y condroitina">
-        <div class="tile">
-          <h2 class="tile-kicker">Qué es</h2>
-          <p class="prose">Sustancia presente en el cartílago de las articulaciones que se toma para la artrosis de rodilla y cadera. Los resultados de los estudios son contradictorios, y la guía de 2019 del Colegio Americano de Reumatología desaconseja su uso.</p>
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker">Indicaciones del prospecto</h2>
-          <p class="prose">Con comida. Si hay efecto, se nota solo tras varias semanas.</p>
-          
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker tile-kicker-warn">Precauciones</h2>
-          <p class="prose">Puede potenciar el efecto de la warfarina (riesgo de sangrado). Cuidado con la glucosamina si es alérgico al marisco.</p>
-        </div>
-      </section>
+          <section class="tile-group" aria-label="Glucosamina y condroitina">
+            <div class="tile">
+              <h2 class="tile-kicker">Qué es</h2>
+              <p class="prose">Sustancia presente en el cartílago de las articulaciones que se toma para la artrosis de rodilla y cadera. Los resultados de los estudios son contradictorios, y la guía de 2019 del Colegio Americano de Reumatología desaconseja su uso.</p>
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker">Indicaciones del prospecto</h2>
+              <p class="prose">Con comida. Si hay efecto, se nota solo tras varias semanas.</p>
+              
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker tile-kicker-warn">Precauciones</h2>
+              <p class="prose">Puede potenciar el efecto de la warfarina (riesgo de sangrado). Cuidado con la glucosamina si es alérgico al marisco.</p>
+            </div>
+          </section>
 
-      <section class="stack-md" aria-labelledby="rules-heading">
-        <h2 id="rules-heading" class="section-heading">Compatibilidad e interacciones (1)</h2>
-        <div class="tile-group"><div class="tile"><div class="rule-head"><a class="rule-partner" href="../warfarin/">Warfarina&nbsp;→</a><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>No combinar sin médico</span></span></div><p class="rule-text">La glucosamina puede potenciar el efecto de la warfarina (riesgo de sangrado).</p><p class="rule-source">Fuente: <a href="https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know" target="_blank" rel="noopener noreferrer">NCCIH, Glucosamine and chondroitin</a></p></div></div>
-      </section>
+          <section class="stack-md" aria-labelledby="rules-heading">
+            <h2 id="rules-heading" class="section-heading">Compatibilidad e interacciones (1)</h2>
+            
+            <div class="tile-group"><div class="tile rule-tile rule-tile-avoid" data-rule-type="avoid"><div class="rule-head"><a class="rule-partner" href="../warfarin/">Warfarina&nbsp;→</a><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>No combinar sin médico</span></span></div><p class="rule-text">La glucosamina puede potenciar el efecto de la warfarina (riesgo de sangrado).</p><p class="rule-source">Fuente: <a href="https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know" target="_blank" rel="noopener noreferrer">NCCIH, Glucosamine and chondroitin</a></p></div></div>
+          </section>
 
-      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
-        <h2 id="refund-heading" class="tile-kicker">Compras y reembolsos (Google Play)</h2>
-        <p class="prose">El pago único de Dose Pro (sin suscripción) se gestiona mediante Google Play. Puedes solicitar un reembolso directamente a través del formulario oficial de Google Play o escribir a soporte si necesitas ayuda para restaurar tu compra.</p>
-        <div class="btn-row" style="padding-top:4px;">
-          <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Solicitar reembolso en Google Play</a>
-          <a class="nav-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
-        </div>
-      </section>
-
-      <div class="bottom-grid">
-        <section class="card-compact" aria-labelledby="sources-heading">
-          <h2 id="sources-heading" class="tile-kicker">Fuentes de referencia</h2>
-          <ul class="sources-list"><li><a href="https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know" target="_blank" rel="noopener noreferrer">NCCIH: Glucosamine and chondroitin</a></li></ul>
-        </section>
-        <aside class="cta-card">
-          <div class="stack-sm">
-            <h2 class="cta-title">Avisos automáticos en tu horario sin conexión</h2>
-            <p class="cta-body">Dose te avisa de posibles conflictos al configurar tus horarios y envía recordatorios exactos sin internet ni suscripciones. 14 días gratis y luego un solo pago de $3.99 para siempre.</p>
+          <div class="bottom-grid">
+            <section class="card-compact" aria-labelledby="sources-heading">
+              <h2 id="sources-heading" class="tile-kicker">Fuentes de referencia</h2>
+              <ul class="sources-list"><li><a href="https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know" target="_blank" rel="noopener noreferrer">NCCIH: Glucosamine and chondroitin</a></li></ul>
+            </section>
+            <aside class="cta-card">
+              <div class="stack-sm">
+                <h2 class="cta-title">Deja de memorizar intervalos</h2>
+                <p class="cta-body">Dose comprueba Glucosamina y condroitina en tu horario automáticamente y avisa sin conexión ni suscripciones. 14 días gratis y luego un solo pago para siempre.</p>
+              </div>
+              <div>
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Des_substance" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Descargar Dose en Google Play</span>
+                </a>
+              </div>
+            </aside>
           </div>
-          <div>
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Des_substance" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Descargar Dose en Google Play</span>
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 <footer class="site-footer">
   <div class="container">
@@ -126,6 +139,7 @@
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="../../guide/">Guía</a>
         <a href="../../contact/">Contacto y organización</a>
         <a href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Des_substance" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">Política de privacidad</a>

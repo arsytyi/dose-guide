@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automated SEO, internal-link, JSON-LD, verbatim-content, and anti-PII audit for dose-guide."""
+"""Automated SEO, internal-link, JSON-LD, verbatim-content, guardrail, and anti-PII audit for dose-guide."""
 
 from __future__ import annotations
 
@@ -23,6 +23,7 @@ FORBIDDEN_HEADINGS = (
 )
 FORBIDDEN = (
     "80+",
+    "tier-1",
     "varnico@",
     "isitaya@",
     "данные только на телефоне",
@@ -40,9 +41,14 @@ def main() -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     subs = data["substances"]
     rules = data["rules"]
-    # 4 landings + 4 contact pages + 4 terms pages + N*4 substance pages
-    expected_content_pages = len(LANGS) * (3 + len(subs))
-    root_helper_pages = {Path("index.html"), Path("contact/index.html"), Path("terms/index.html")}
+    # 4 landings + 4 guide pages + 4 contact pages + 4 terms pages + N*4 substance pages
+    expected_content_pages = len(LANGS) * (4 + len(subs))
+    root_helper_pages = {
+        Path("index.html"),
+        Path("guide/index.html"),
+        Path("contact/index.html"),
+        Path("terms/index.html"),
+    }
 
     html_files = sorted(OUT_DIR.rglob("*.html"))
     if len(html_files) != expected_content_pages + len(root_helper_pages):
@@ -66,6 +72,10 @@ def main() -> int:
             if bad in low:
                 errors.append(f"{rel}: contains forbidden string {bad!r}")
 
+        # Refund block must live ONLY on contact pages (never landing/guide/substance)
+        if 'id="refund-heading"' in text and rel.parts[-2:] != ("contact", "index.html"):
+            errors.append(f"{rel}: contains unexpected refund-heading block")
+
         m_title = title_re.search(text)
         if not m_title:
             errors.append(f"{rel}: missing <title>")
@@ -88,7 +98,6 @@ def main() -> int:
         if hl != {"en", "uk", "ru", "es", "x-default"}:
             errors.append(f"{rel}: incomplete hreflang set {sorted(hl)}")
 
-        # Validate JSON-LD on content pages (all except root helper redirects)
         if rel not in root_helper_pages:
             m_ld = ld_re.search(text)
             if not m_ld:
@@ -99,7 +108,6 @@ def main() -> int:
                 except json.JSONDecodeError as e:
                     errors.append(f"{rel}: invalid JSON-LD: {e}")
 
-        # Validate every relative internal link/asset
         for m in href_re.finditer(text):
             url = m.group(1)
             if url.startswith(("http://", "https://", "mailto:", "#")):
@@ -151,7 +159,6 @@ def main() -> int:
             if s not in plain:
                 errors.append(f"{lang}/terms: verbatim line missing: {s[:60]!r}")
 
-    # Verify sitemap.xml
     sm_path = OUT_DIR / "sitemap.xml"
     if not sm_path.exists():
         errors.append("Missing sitemap.xml")

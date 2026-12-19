@@ -26,9 +26,9 @@
   <meta name="twitter:image" content="https://getdoseapp.com/assets/og-en.png" />
   <link rel="icon" type="image/png" href="../../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../../assets/icon-192.png" />
-  <script>(function(){try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="../../../assets/style.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getdoseapp.com/en/"},{"@type":"ListItem","position":2,"name":"Substance directory","item":"https://getdoseapp.com/en/#directory"},{"@type":"ListItem","position":3,"name":"Vitamin B2 (riboflavin)","item":"https://getdoseapp.com/en/s/riboflavin/"}]},{"@type":"MedicalWebPage","name":"Vitamin B2 (riboflavin): Description, Cautions & Compatibility — Dose Guide","url":"https://getdoseapp.com/en/s/riboflavin/","inLanguage":"en","lastReviewed":"2026-12","description":"Vitamin B2. It helps the body make energy and use other B vitamins. Deficiency is very rare. It is studied for preventing migraines, with mixed results.","citation":["https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"],"isPartOf":{"@type":"WebSite","name":"Dose Compatibility Guide","url":"https://getdoseapp.com/"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://getdoseapp.com/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://getdoseapp.com/en/guide/"},{"@type":"ListItem","position":3,"name":"Vitamin B2 (riboflavin)","item":"https://getdoseapp.com/en/s/riboflavin/"}]},{"@type":"MedicalWebPage","name":"Vitamin B2 (riboflavin): Description, Cautions & Compatibility — Dose Guide","url":"https://getdoseapp.com/en/s/riboflavin/","inLanguage":"en","lastReviewed":"2026-12","description":"Vitamin B2. It helps the body make energy and use other B vitamins. Deficiency is very rare. It is studied for preventing migraines, with mixed results.","citation":["https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"],"isPartOf":{"@type":"WebSite","name":"Dose","url":"https://getdoseapp.com/"}}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,87 +38,100 @@
       <img class="brand-icon" src="../../../assets/icon-192.png" alt="Dose" width="36" height="36" />
       <span class="brand-text">
         <span class="brand-name">Dose</span>
-        <span class="brand-sub">Compatibility Guide</span>
+        <span class="brand-sub">Vitamins, supplements &amp; meds</span>
       </span>
     </a>
-    <div class="header-actions">
-      <a class="nav-link" href="../../#directory">Directory (80)</a>
+    <nav class="header-desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="../../#how-it-works">How it works</a>
+      <a class="nav-link" href="../../guide/" aria-current="page">Guide</a>
       <a class="nav-link" href="../../contact/">Contact</a>
+    </nav>
+    <div class="header-controls">
       <nav class="lang-switcher" aria-label="Language"><a class="lang-pill" href="../../../en/s/riboflavin/" hreflang="en" aria-current="page" aria-label="English">EN</a><a class="lang-pill" href="../../../uk/s/riboflavin/" hreflang="uk" aria-label="Українська">UK</a><a class="lang-pill" href="../../../ru/s/riboflavin/" hreflang="ru" aria-label="Русский">RU</a><a class="lang-pill" href="../../../es/s/riboflavin/" hreflang="es" aria-label="Español">ES</a></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+      <details class="lang-dropdown">
+        <summary aria-label="Language"><span>EN</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="lang-dropdown-menu"><a class="lang-dropdown-item" href="../../../en/s/riboflavin/" hreflang="en" aria-current="page"><span>English</span><span>EN</span></a><a class="lang-dropdown-item" href="../../../uk/s/riboflavin/" hreflang="uk"><span>Українська</span><span>UK</span></a><a class="lang-dropdown-item" href="../../../ru/s/riboflavin/" hreflang="ru"><span>Русский</span><span>RU</span></a><a class="lang-dropdown-item" href="../../../es/s/riboflavin/" hreflang="es"><span>Español</span><span>ES</span></a></div>
+      </details>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
     </div>
   </div>
-</header>
-  <main id="main" class="container stack-lg">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">Home</a>
-      <span aria-hidden="true">/</span>
-      <a href="../../#directory">Substance directory</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Vitamin B2 (riboflavin)</span>
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a class="mobile-drawer-link" href="../../#how-it-works"><span>How it works</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../guide/" aria-current="page"><span>Guide</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../contact/"><span>Contact</span><span aria-hidden="true">→</span></a>
     </nav>
+  </div>
+</header>
+  <main id="main">
+    <div class="page-main">
+      <div class="container stack-lg">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../guide/">Guide</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Vitamin B2 (riboflavin)</span>
+        </nav>
 
-    <article class="stack-lg">
-      <header class="card stack-sm">
-        <div class="sub-header-meta">
-          <span class="pill pill-primary">Supplement</span>
-          <span class="pill pill-muted">Catalog reviewed: 2026-12</span>
-        </div>
-        <h1 class="page-title">Vitamin B2 (riboflavin)</h1>
-        <p class="aliases-line"><strong>Also searched as:</strong> рибофлавін · рибофлавин · riboflavin · riboflavina · b2 · в2</p>
-        <div class="summary-pills"><span class="pill pill-muted"><span>0 rules</span></span></div>
-      </header>
+        <article class="stack-lg">
+          <header class="card stack-sm">
+            <div class="sub-header-meta">
+              <span class="pill pill-primary">Supplement</span>
+              <span class="pill pill-muted">Catalog reviewed: 2026-12</span>
+            </div>
+            <h1 class="page-title">Vitamin B2 (riboflavin)</h1>
+            <div class="summary-pills"><span class="pill pill-muted"><span>0 rules</span></span></div>
+            <details class="aliases-details"><summary><span>Also searched as (6)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary><p class="aliases-line">рибофлавін · рибофлавин · riboflavin · riboflavina · b2 · в2</p></details>
+          </header>
 
-      <section class="tile-group" aria-label="Vitamin B2 (riboflavin)">
-        <div class="tile">
-          <h2 class="tile-kicker">What it is</h2>
-          <p class="prose">Vitamin B2. It helps the body make energy and use other B vitamins. Deficiency is very rare. It is studied for preventing migraines, with mixed results.</p>
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker">Label directions</h2>
-          <p class="prose">As the label says. The body absorbs little from a single dose above about 27 mg.</p>
-          
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker tile-kicker-warn">Cautions</h2>
-          <p class="prose">It can turn urine yellow; this is harmless. No upper limit has been set, but very high intakes are best avoided. No important interactions with medicines are known.</p>
-        </div>
-      </section>
+          <section class="tile-group" aria-label="Vitamin B2 (riboflavin)">
+            <div class="tile">
+              <h2 class="tile-kicker">What it is</h2>
+              <p class="prose">Vitamin B2. It helps the body make energy and use other B vitamins. Deficiency is very rare. It is studied for preventing migraines, with mixed results.</p>
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker">Label directions</h2>
+              <p class="prose">As the label says. The body absorbs little from a single dose above about 27 mg.</p>
+              
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker tile-kicker-warn">Cautions</h2>
+              <p class="prose">It can turn urine yellow; this is harmless. No upper limit has been set, but very high intakes are best avoided. No important interactions with medicines are known.</p>
+            </div>
+          </section>
 
-      <section class="stack-md" aria-labelledby="rules-heading">
-        <h2 id="rules-heading" class="section-heading">Compatibility &amp; interactions (0)</h2>
-        <div class="card-compact"><p class="prose" style="color:var(--text-muted)">No known pair interactions are listed for this entry in the current Dose reference catalog (reviewed 2026-12). This does not guarantee safety — consult a doctor or pharmacist before combining supplements and medications.</p></div>
-      </section>
+          <section class="stack-md" aria-labelledby="rules-heading">
+            <h2 id="rules-heading" class="section-heading">Compatibility &amp; interactions (0)</h2>
+            
+            <div class="card-compact"><p class="prose" style="color:var(--text-muted)">No known pair interactions are listed for this entry in the current Dose reference catalog (reviewed 2026-12). This does not guarantee safety — consult a doctor or pharmacist before combining supplements and medications.</p></div>
+          </section>
 
-      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
-        <h2 id="refund-heading" class="tile-kicker">Purchases &amp; Refunds (Google Play)</h2>
-        <p class="prose">The optional one-time Dose Pro unlock (no subscription) is processed and managed by Google Play. You can request a refund directly through the official Google Play refund workflow, or contact user support if you need help restoring a purchase.</p>
-        <div class="btn-row" style="padding-top:4px;">
-          <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Request a refund on Google Play</a>
-          <a class="nav-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
-        </div>
-      </section>
-
-      <div class="bottom-grid">
-        <section class="card-compact" aria-labelledby="sources-heading">
-          <h2 id="sources-heading" class="tile-kicker">Reference sources</h2>
-          <ul class="sources-list"><li><a href="https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: Riboflavin</a></li></ul>
-        </section>
-        <aside class="cta-card">
-          <div class="stack-sm">
-            <h2 class="cta-title">Automatic offline schedule checks</h2>
-            <p class="cta-body">Dose warns you of conflicts as soon as you set intake times and sends exact offline reminders without accounts or subscriptions. 14-day full free trial, then a one-time $3.99 unlock.</p>
+          <div class="bottom-grid">
+            <section class="card-compact" aria-labelledby="sources-heading">
+              <h2 id="sources-heading" class="tile-kicker">Reference sources</h2>
+              <ul class="sources-list"><li><a href="https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: Riboflavin</a></li></ul>
+            </section>
+            <aside class="cta-card">
+              <div class="stack-sm">
+                <h2 class="cta-title">Stop keeping intervals in your head</h2>
+                <p class="cta-body">Dose checks Vitamin B2 (riboflavin) against your schedule automatically and sends exact offline reminders without subscriptions. 14 days free, then a one-time purchase.</p>
+              </div>
+              <div>
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Den_substance" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Get Dose on Google Play</span>
+                </a>
+              </div>
+            </aside>
           </div>
-          <div>
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Den_substance" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Get Dose on Google Play</span>
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 <footer class="site-footer">
   <div class="container">
@@ -126,6 +139,7 @@
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="../../guide/">Guide</a>
         <a href="../../contact/">About &amp; Contact</a>
         <a href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Den_substance" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>

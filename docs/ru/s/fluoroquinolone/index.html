@@ -26,9 +26,9 @@
   <meta name="twitter:image" content="https://getdoseapp.com/assets/og-ru.png" />
   <link rel="icon" type="image/png" href="../../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../../assets/icon-192.png" />
-  <script>(function(){try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="../../../assets/style.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://getdoseapp.com/ru/"},{"@type":"ListItem","position":2,"name":"Справочник веществ","item":"https://getdoseapp.com/ru/#directory"},{"@type":"ListItem","position":3,"name":"Фторхинолоны (ципрофлоксацин и др.)","item":"https://getdoseapp.com/ru/s/fluoroquinolone/"}]},{"@type":"MedicalWebPage","name":"Фторхинолоны (ципрофлоксацин и др.): описание, предостережения и совместимость — Справочник Dose","url":"https://getdoseapp.com/ru/s/fluoroquinolone/","inLanguage":"ru","lastReviewed":"2026-12","description":"Антибиотики-фторхинолоны (ципрофлоксацин, левофлоксацин, моксифлоксацин) для некоторых бактериальных инфекций, например мочевыводящих путей.","citation":["https://medlineplus.gov/druginfo/meds/a688016.html","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"],"isPartOf":{"@type":"WebSite","name":"Dose Compatibility Guide","url":"https://getdoseapp.com/"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://getdoseapp.com/ru/"},{"@type":"ListItem","position":2,"name":"Справочник","item":"https://getdoseapp.com/ru/guide/"},{"@type":"ListItem","position":3,"name":"Фторхинолоны (ципрофлоксацин и др.)","item":"https://getdoseapp.com/ru/s/fluoroquinolone/"}]},{"@type":"MedicalWebPage","name":"Фторхинолоны (ципрофлоксацин и др.): описание, предостережения и совместимость — Справочник Dose","url":"https://getdoseapp.com/ru/s/fluoroquinolone/","inLanguage":"ru","lastReviewed":"2026-12","description":"Антибиотики-фторхинолоны (ципрофлоксацин, левофлоксацин, моксифлоксацин) для некоторых бактериальных инфекций, например мочевыводящих путей.","citation":["https://medlineplus.gov/druginfo/meds/a688016.html","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"],"isPartOf":{"@type":"WebSite","name":"Dose","url":"https://getdoseapp.com/"}}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к основному содержимому</a>
@@ -38,87 +38,100 @@
       <img class="brand-icon" src="../../../assets/icon-192.png" alt="Dose" width="36" height="36" />
       <span class="brand-text">
         <span class="brand-name">Dose</span>
-        <span class="brand-sub">Справочник совместимости</span>
+        <span class="brand-sub">Витамины, добавки и лекарства</span>
       </span>
     </a>
-    <div class="header-actions">
-      <a class="nav-link" href="../../#directory">Справочник (80)</a>
+    <nav class="header-desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="../../#how-it-works">Как работает</a>
+      <a class="nav-link" href="../../guide/" aria-current="page">Справочник</a>
       <a class="nav-link" href="../../contact/">Контакты</a>
+    </nav>
+    <div class="header-controls">
       <nav class="lang-switcher" aria-label="Язык"><a class="lang-pill" href="../../../en/s/fluoroquinolone/" hreflang="en" aria-label="English">EN</a><a class="lang-pill" href="../../../uk/s/fluoroquinolone/" hreflang="uk" aria-label="Українська">UK</a><a class="lang-pill" href="../../../ru/s/fluoroquinolone/" hreflang="ru" aria-current="page" aria-label="Русский">RU</a><a class="lang-pill" href="../../../es/s/fluoroquinolone/" hreflang="es" aria-label="Español">ES</a></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Переключить тему оформления" aria-pressed="false">
+      <details class="lang-dropdown">
+        <summary aria-label="Язык"><span>RU</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="lang-dropdown-menu"><a class="lang-dropdown-item" href="../../../en/s/fluoroquinolone/" hreflang="en"><span>English</span><span>EN</span></a><a class="lang-dropdown-item" href="../../../uk/s/fluoroquinolone/" hreflang="uk"><span>Українська</span><span>UK</span></a><a class="lang-dropdown-item" href="../../../ru/s/fluoroquinolone/" hreflang="ru" aria-current="page"><span>Русский</span><span>RU</span></a><a class="lang-dropdown-item" href="../../../es/s/fluoroquinolone/" hreflang="es"><span>Español</span><span>ES</span></a></div>
+      </details>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Переключить тему оформления" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
     </div>
   </div>
-</header>
-  <main id="main" class="container stack-lg">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">Главная</a>
-      <span aria-hidden="true">/</span>
-      <a href="../../#directory">Справочник веществ</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Фторхинолоны (ципрофлоксацин и др.)</span>
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a class="mobile-drawer-link" href="../../#how-it-works"><span>Как работает</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../guide/" aria-current="page"><span>Справочник</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../contact/"><span>Контакты</span><span aria-hidden="true">→</span></a>
     </nav>
+  </div>
+</header>
+  <main id="main">
+    <div class="page-main">
+      <div class="container stack-lg">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Главная</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../guide/">Справочник</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Фторхинолоны (ципрофлоксацин и др.)</span>
+        </nav>
 
-    <article class="stack-lg">
-      <header class="card stack-sm">
-        <div class="sub-header-meta">
-          <span class="pill pill-drug">Группа лекарств</span>
-          <span class="pill pill-muted">Каталог сверен: 2026-12</span>
-        </div>
-        <h1 class="page-title">Фторхинолоны (ципрофлоксацин и др.)</h1>
-        <p class="aliases-line"><strong>Также ищут как:</strong> ципрофлоксацин · ципролет · левофлоксацин · моксифлоксацин · ciprofloxacin · levofloxacin · moxifloxacin · ципринол · таванік · таваник · лефлок · офлоксацин</p>
-        <div class="summary-pills"><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>1 · Не сочетать без врача</span></span><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>5 правил</span></span></div>
-      </header>
+        <article class="stack-lg">
+          <header class="card stack-sm">
+            <div class="sub-header-meta">
+              <span class="pill pill-drug">Группа лекарств</span>
+              <span class="pill pill-muted">Каталог сверен: 2026-12</span>
+            </div>
+            <h1 class="page-title">Фторхинолоны (ципрофлоксацин и др.)</h1>
+            <div class="summary-pills"><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>1 · Не сочетать без врача</span></span><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>5 · Разнести по времени</span></span></div>
+            <details class="aliases-details"><summary><span>Также ищут как (15)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary><p class="aliases-line">ципрофлоксацин · ципролет · левофлоксацин · моксифлоксацин · ciprofloxacin · levofloxacin · moxifloxacin · ципринол · таванік · таваник · лефлок · офлоксацин · ofloxacin · авелокс · норфлоксацин</p></details>
+          </header>
 
-      <section class="tile-group" aria-label="Фторхинолоны (ципрофлоксацин и др.)">
-        <div class="tile">
-          <h2 class="tile-kicker">Что это</h2>
-          <p class="prose">Антибиотики-фторхинолоны (ципрофлоксацин, левофлоксацин, моксифлоксацин) для некоторых бактериальных инфекций, например мочевыводящих путей.</p>
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker">Правила из инструкции</h2>
-          <p class="prose">Пейте много жидкости. Не принимайте ципрофлоксацин только с молочными продуктами или соком с кальцием; еда, в составе которой они есть, — можно. Минералы и антациды — минимум за 6 часов до или через 2 часа после ципрофлоксацина. Пройдите курс до конца, если не появились серьёзные побочные эффекты.</p>
-          <p class="note-box">Для групп лекарств приводятся общие правила приёма и предостережения из официальных инструкций — без рекомендаций по дозам. Следуйте назначению врача.</p>
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker tile-kicker-warn">Предостережения</h2>
-          <p class="prose">Может повреждать сухожилия, нервы и мозг, и последствия могут сохраняться после отмены. Если сухожилие «щёлкнуло» или вы не можете опереться на конечность — прекратите приём и вызовите неотложную помощь; при боли в сухожилиях, онемении, спутанности сознания или изменениях настроения обратитесь к врачу. Избегайте долгого солнца и солярия. Опасен при миастении.</p>
-        </div>
-      </section>
+          <section class="tile-group" aria-label="Фторхинолоны (ципрофлоксацин и др.)">
+            <div class="tile">
+              <h2 class="tile-kicker">Что это</h2>
+              <p class="prose">Антибиотики-фторхинолоны (ципрофлоксацин, левофлоксацин, моксифлоксацин) для некоторых бактериальных инфекций, например мочевыводящих путей.</p>
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker">Правила из инструкции</h2>
+              <p class="prose">Пейте много жидкости. Не принимайте ципрофлоксацин только с молочными продуктами или соком с кальцием; еда, в составе которой они есть, — можно. Минералы и антациды — минимум за 6 часов до или через 2 часа после ципрофлоксацина. Пройдите курс до конца, если не появились серьёзные побочные эффекты.</p>
+              <p class="note-box">Для групп лекарств приводятся общие правила приёма и предостережения из официальных инструкций — без рекомендаций по дозам. Следуйте назначению врача.</p>
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker tile-kicker-warn">Предостережения</h2>
+              <p class="prose">Может повреждать сухожилия, нервы и мозг, и последствия могут сохраняться после отмены. Если сухожилие «щёлкнуло» или вы не можете опереться на конечность — прекратите приём и вызовите неотложную помощь; при боли в сухожилиях, онемении, спутанности сознания или изменениях настроения обратитесь к врачу. Избегайте долгого солнца и солярия. Опасен при миастении.</p>
+            </div>
+          </section>
 
-      <section class="stack-md" aria-labelledby="rules-heading">
-        <h2 id="rules-heading" class="section-heading">Совместимость и взаимодействия (6)</h2>
-        <div class="tile-group"><div class="tile"><div class="rule-head"><a class="rule-partner" href="../caffeine/">Кофеин&nbsp;→</a><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>Не сочетать без врача</span></span></div><p class="rule-text">Ципрофлоксацин может усиливать действие кофеина (нервозность, плохой сон, сильное сердцебиение). Во время лечения избегайте большого количества кофе, чая, энергетиков или колы.</p><p class="rule-source">Источник: <a href="https://medlineplus.gov/druginfo/meds/a688016.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Ciprofloxacin</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../iron/">Железо&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после железа.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../calcium/">Кальций&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после кальция.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../magnesium/">Магний&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после магния.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../multivitamin/">Мультивитамины&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте ципрофлоксацин минимум за 2 часа до или через 6 часов после мультивитаминов с железом, цинком, кальцием или магнием.</p><p class="rule-source">Источник: <a href="https://medlineplus.gov/druginfo/meds/a688016.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Ciprofloxacin</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../zinc/">Цинк&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после цинка.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div></div>
-      </section>
+          <section class="stack-md" aria-labelledby="rules-heading">
+            <h2 id="rules-heading" class="section-heading">Совместимость и взаимодействия (6)</h2>
+            <div class="chip-row"><button type="button" class="chip-btn" data-rule-filter="all" aria-pressed="true">Все (6)</button><button type="button" class="chip-btn" data-rule-filter="avoid" aria-pressed="false">Не сочетать (1)</button><button type="button" class="chip-btn" data-rule-filter="separate" aria-pressed="false">Разнести по времени (5)</button></div>
+            <div class="tile-group"><div class="tile rule-tile rule-tile-avoid" data-rule-type="avoid"><div class="rule-head"><a class="rule-partner" href="../caffeine/">Кофеин&nbsp;→</a><span class="pill pill-bad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>Не сочетать без врача</span></span></div><p class="rule-text">Ципрофлоксацин может усиливать действие кофеина (нервозность, плохой сон, сильное сердцебиение). Во время лечения избегайте большого количества кофе, чая, энергетиков или колы.</p><p class="rule-source">Источник: <a href="https://medlineplus.gov/druginfo/meds/a688016.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Ciprofloxacin</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../iron/">Железо&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после железа.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../calcium/">Кальций&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после кальция.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../magnesium/">Магний&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после магния.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../multivitamin/">Мультивитамины&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте ципрофлоксацин минимум за 2 часа до или через 6 часов после мультивитаминов с железом, цинком, кальцием или магнием.</p><p class="rule-source">Источник: <a href="https://medlineplus.gov/druginfo/meds/a688016.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Ciprofloxacin</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../zinc/">Цинк&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после цинка.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div></div>
+          </section>
 
-      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
-        <h2 id="refund-heading" class="tile-kicker">Покупки и возврат средств (Google Play Refund)</h2>
-        <p class="prose">Разовая покупка полной версии Dose Pro (без подписки) обрабатывается платформой Google Play. Запросить возврат средств можно напрямую через официальную форму Google Play, а по вопросам восстановления покупки пишите в поддержку.</p>
-        <div class="btn-row" style="padding-top:4px;">
-          <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Запросить возврат в Google Play</a>
-          <a class="nav-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
-        </div>
-      </section>
-
-      <div class="bottom-grid">
-        <section class="card-compact" aria-labelledby="sources-heading">
-          <h2 id="sources-heading" class="tile-kicker">Источники</h2>
-          <ul class="sources-list"><li><a href="https://medlineplus.gov/druginfo/meds/a688016.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Ciprofloxacin</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Cipro prescribing information, DailyMed</a></li></ul>
-        </section>
-        <aside class="cta-card">
-          <div class="stack-sm">
-            <h2 class="cta-title">Автоматическая проверка расписания офлайн</h2>
-            <p class="cta-body">Приложение Dose предупредит о возможном конфликте прямо при настройке времени приёма и напомнит без интернета и подписок. 14 дней бесплатно, далее разовая покупка навсегда.</p>
+          <div class="bottom-grid">
+            <section class="card-compact" aria-labelledby="sources-heading">
+              <h2 id="sources-heading" class="tile-kicker">Источники</h2>
+              <ul class="sources-list"><li><a href="https://medlineplus.gov/druginfo/meds/a688016.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Ciprofloxacin</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Cipro prescribing information, DailyMed</a></li></ul>
+            </section>
+            <aside class="cta-card">
+              <div class="stack-sm">
+                <h2 class="cta-title">Не держите интервалы в голове</h2>
+                <p class="cta-body">Dose сам предупредит о конфликте «Фторхинолоны (ципрофлоксацин и др.)» при настройке расписания и напомнит вовремя без интернета и подписок. 14 дней бесплатно, затем одна покупка навсегда.</p>
+              </div>
+              <div>
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Dru_substance" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Скачать Dose в Google Play</span>
+                </a>
+              </div>
+            </aside>
           </div>
-          <div>
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Dru_substance" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Скачать Dose в Google Play</span>
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 <footer class="site-footer">
   <div class="container">
@@ -126,6 +139,7 @@
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="../../guide/">Справочник</a>
         <a href="../../contact/">О нас и контакты</a>
         <a href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Dru_substance" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a>

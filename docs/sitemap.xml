@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://getdoseapp.com/en/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/" />
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/" />
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/" />
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/" />
@@ -42,8 +42,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getdoseapp.com/en/" />
   </url>
   <url>
+    <loc>https://getdoseapp.com/en/guide/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/guide/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/guide/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdoseapp.com/ru/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdoseapp.com/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdoseapp.com/en/guide/" />
+  </url>
+  <url>
+    <loc>https://getdoseapp.com/uk/guide/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/guide/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/guide/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdoseapp.com/ru/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdoseapp.com/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdoseapp.com/en/guide/" />
+  </url>
+  <url>
+    <loc>https://getdoseapp.com/ru/guide/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/guide/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/guide/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdoseapp.com/ru/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdoseapp.com/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdoseapp.com/en/guide/" />
+  </url>
+  <url>
+    <loc>https://getdoseapp.com/es/guide/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/guide/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/guide/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getdoseapp.com/ru/guide/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://getdoseapp.com/es/guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getdoseapp.com/en/guide/" />
+  </url>
+  <url>
     <loc>https://getdoseapp.com/en/contact/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/contact/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/contact/" />
@@ -53,7 +93,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/contact/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/contact/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/contact/" />
@@ -63,7 +103,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/contact/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/contact/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/contact/" />
@@ -73,7 +113,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/contact/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/contact/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/contact/" />
@@ -83,7 +123,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/terms/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/terms/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/terms/" />
@@ -93,7 +133,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/terms/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/terms/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/terms/" />
@@ -103,7 +143,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/terms/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/terms/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/terms/" />
@@ -113,7 +153,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/terms/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/terms/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/terms/" />
@@ -123,7 +163,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/ace_inhibitor/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ace_inhibitor/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ace_inhibitor/" />
@@ -133,7 +173,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/ace_inhibitor/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ace_inhibitor/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ace_inhibitor/" />
@@ -143,7 +183,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/ace_inhibitor/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ace_inhibitor/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ace_inhibitor/" />
@@ -153,7 +193,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/ace_inhibitor/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ace_inhibitor/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ace_inhibitor/" />
@@ -163,7 +203,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/alpha_lipoic_acid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/alpha_lipoic_acid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/alpha_lipoic_acid/" />
@@ -173,7 +213,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/alpha_lipoic_acid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/alpha_lipoic_acid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/alpha_lipoic_acid/" />
@@ -183,7 +223,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/alpha_lipoic_acid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/alpha_lipoic_acid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/alpha_lipoic_acid/" />
@@ -193,7 +233,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/alpha_lipoic_acid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/alpha_lipoic_acid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/alpha_lipoic_acid/" />
@@ -203,7 +243,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/antiplatelet/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/antiplatelet/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/antiplatelet/" />
@@ -213,7 +253,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/antiplatelet/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/antiplatelet/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/antiplatelet/" />
@@ -223,7 +263,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/antiplatelet/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/antiplatelet/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/antiplatelet/" />
@@ -233,7 +273,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/antiplatelet/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/antiplatelet/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/antiplatelet/" />
@@ -243,7 +283,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/arb/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arb/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arb/" />
@@ -253,7 +293,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/arb/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arb/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arb/" />
@@ -263,7 +303,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/arb/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arb/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arb/" />
@@ -273,7 +313,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/arb/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arb/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arb/" />
@@ -283,7 +323,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/arginine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arginine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arginine/" />
@@ -293,7 +333,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/arginine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arginine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arginine/" />
@@ -303,7 +343,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/arginine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arginine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arginine/" />
@@ -313,7 +353,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/arginine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/arginine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/arginine/" />
@@ -323,7 +363,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/ashwagandha/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ashwagandha/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ashwagandha/" />
@@ -333,7 +373,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/ashwagandha/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ashwagandha/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ashwagandha/" />
@@ -343,7 +383,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/ashwagandha/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ashwagandha/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ashwagandha/" />
@@ -353,7 +393,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/ashwagandha/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ashwagandha/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ashwagandha/" />
@@ -363,7 +403,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/aspirin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/aspirin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/aspirin/" />
@@ -373,7 +413,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/aspirin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/aspirin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/aspirin/" />
@@ -383,7 +423,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/aspirin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/aspirin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/aspirin/" />
@@ -393,7 +433,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/aspirin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/aspirin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/aspirin/" />
@@ -403,7 +443,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/b_complex/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/b_complex/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/b_complex/" />
@@ -413,7 +453,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/b_complex/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/b_complex/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/b_complex/" />
@@ -423,7 +463,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/b_complex/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/b_complex/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/b_complex/" />
@@ -433,7 +473,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/b_complex/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/b_complex/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/b_complex/" />
@@ -443,7 +483,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/berberine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/berberine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/berberine/" />
@@ -453,7 +493,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/berberine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/berberine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/berberine/" />
@@ -463,7 +503,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/berberine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/berberine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/berberine/" />
@@ -473,7 +513,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/berberine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/berberine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/berberine/" />
@@ -483,7 +523,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/beta_alanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/beta_alanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/beta_alanine/" />
@@ -493,7 +533,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/beta_alanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/beta_alanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/beta_alanine/" />
@@ -503,7 +543,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/beta_alanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/beta_alanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/beta_alanine/" />
@@ -513,7 +553,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/beta_alanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/beta_alanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/beta_alanine/" />
@@ -523,7 +563,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/biotin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/biotin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/biotin/" />
@@ -533,7 +573,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/biotin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/biotin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/biotin/" />
@@ -543,7 +583,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/biotin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/biotin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/biotin/" />
@@ -553,7 +593,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/biotin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/biotin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/biotin/" />
@@ -563,7 +603,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/bisphosphonate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/bisphosphonate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/bisphosphonate/" />
@@ -573,7 +613,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/bisphosphonate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/bisphosphonate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/bisphosphonate/" />
@@ -583,7 +623,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/bisphosphonate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/bisphosphonate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/bisphosphonate/" />
@@ -593,7 +633,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/bisphosphonate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/bisphosphonate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/bisphosphonate/" />
@@ -603,7 +643,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/boron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/boron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/boron/" />
@@ -613,7 +653,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/boron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/boron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/boron/" />
@@ -623,7 +663,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/boron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/boron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/boron/" />
@@ -633,7 +673,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/boron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/boron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/boron/" />
@@ -643,7 +683,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/caffeine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/caffeine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/caffeine/" />
@@ -653,7 +693,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/caffeine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/caffeine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/caffeine/" />
@@ -663,7 +703,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/caffeine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/caffeine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/caffeine/" />
@@ -673,7 +713,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/caffeine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/caffeine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/caffeine/" />
@@ -683,7 +723,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/calcium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/calcium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/calcium/" />
@@ -693,7 +733,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/calcium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/calcium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/calcium/" />
@@ -703,7 +743,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/calcium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/calcium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/calcium/" />
@@ -713,7 +753,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/calcium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/calcium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/calcium/" />
@@ -723,7 +763,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/carnitine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/carnitine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/carnitine/" />
@@ -733,7 +773,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/carnitine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/carnitine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/carnitine/" />
@@ -743,7 +783,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/carnitine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/carnitine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/carnitine/" />
@@ -753,7 +793,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/carnitine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/carnitine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/carnitine/" />
@@ -763,7 +803,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/choline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/choline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/choline/" />
@@ -773,7 +813,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/choline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/choline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/choline/" />
@@ -783,7 +823,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/choline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/choline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/choline/" />
@@ -793,7 +833,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/choline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/choline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/choline/" />
@@ -803,7 +843,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/chromium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/chromium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/chromium/" />
@@ -813,7 +853,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/chromium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/chromium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/chromium/" />
@@ -823,7 +863,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/chromium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/chromium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/chromium/" />
@@ -833,7 +873,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/chromium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/chromium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/chromium/" />
@@ -843,7 +883,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/collagen/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/collagen/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/collagen/" />
@@ -853,7 +893,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/collagen/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/collagen/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/collagen/" />
@@ -863,7 +903,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/collagen/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/collagen/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/collagen/" />
@@ -873,7 +913,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/collagen/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/collagen/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/collagen/" />
@@ -883,7 +923,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/copper/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/copper/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/copper/" />
@@ -893,7 +933,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/copper/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/copper/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/copper/" />
@@ -903,7 +943,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/copper/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/copper/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/copper/" />
@@ -913,7 +953,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/copper/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/copper/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/copper/" />
@@ -923,7 +963,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/coq10/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/coq10/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/coq10/" />
@@ -933,7 +973,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/coq10/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/coq10/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/coq10/" />
@@ -943,7 +983,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/coq10/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/coq10/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/coq10/" />
@@ -953,7 +993,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/coq10/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/coq10/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/coq10/" />
@@ -963,7 +1003,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/cranberry/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/cranberry/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/cranberry/" />
@@ -973,7 +1013,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/cranberry/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/cranberry/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/cranberry/" />
@@ -983,7 +1023,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/cranberry/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/cranberry/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/cranberry/" />
@@ -993,7 +1033,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/cranberry/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/cranberry/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/cranberry/" />
@@ -1003,7 +1043,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/creatine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/creatine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/creatine/" />
@@ -1013,7 +1053,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/creatine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/creatine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/creatine/" />
@@ -1023,7 +1063,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/creatine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/creatine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/creatine/" />
@@ -1033,7 +1073,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/creatine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/creatine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/creatine/" />
@@ -1043,7 +1083,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/curcumin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/curcumin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/curcumin/" />
@@ -1053,7 +1093,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/curcumin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/curcumin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/curcumin/" />
@@ -1063,7 +1103,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/curcumin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/curcumin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/curcumin/" />
@@ -1073,7 +1113,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/curcumin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/curcumin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/curcumin/" />
@@ -1083,7 +1123,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/doac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/doac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/doac/" />
@@ -1093,7 +1133,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/doac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/doac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/doac/" />
@@ -1103,7 +1143,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/doac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/doac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/doac/" />
@@ -1113,7 +1153,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/doac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/doac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/doac/" />
@@ -1123,7 +1163,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/echinacea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/echinacea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/echinacea/" />
@@ -1133,7 +1173,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/echinacea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/echinacea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/echinacea/" />
@@ -1143,7 +1183,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/echinacea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/echinacea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/echinacea/" />
@@ -1153,7 +1193,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/echinacea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/echinacea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/echinacea/" />
@@ -1163,7 +1203,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/enterosorbent/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/enterosorbent/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/enterosorbent/" />
@@ -1173,7 +1213,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/enterosorbent/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/enterosorbent/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/enterosorbent/" />
@@ -1183,7 +1223,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/enterosorbent/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/enterosorbent/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/enterosorbent/" />
@@ -1193,7 +1233,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/enterosorbent/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/enterosorbent/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/enterosorbent/" />
@@ -1203,7 +1243,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/five_htp/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/five_htp/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/five_htp/" />
@@ -1213,7 +1253,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/five_htp/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/five_htp/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/five_htp/" />
@@ -1223,7 +1263,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/five_htp/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/five_htp/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/five_htp/" />
@@ -1233,7 +1273,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/five_htp/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/five_htp/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/five_htp/" />
@@ -1243,7 +1283,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/fluoroquinolone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/fluoroquinolone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/fluoroquinolone/" />
@@ -1253,7 +1293,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/fluoroquinolone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/fluoroquinolone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/fluoroquinolone/" />
@@ -1263,7 +1303,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/fluoroquinolone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/fluoroquinolone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/fluoroquinolone/" />
@@ -1273,7 +1313,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/fluoroquinolone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/fluoroquinolone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/fluoroquinolone/" />
@@ -1283,7 +1323,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/folate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/folate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/folate/" />
@@ -1293,7 +1333,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/folate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/folate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/folate/" />
@@ -1303,7 +1343,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/folate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/folate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/folate/" />
@@ -1313,7 +1353,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/folate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/folate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/folate/" />
@@ -1323,7 +1363,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/ginkgo/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ginkgo/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ginkgo/" />
@@ -1333,7 +1373,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/ginkgo/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ginkgo/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ginkgo/" />
@@ -1343,7 +1383,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/ginkgo/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ginkgo/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ginkgo/" />
@@ -1353,7 +1393,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/ginkgo/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ginkgo/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ginkgo/" />
@@ -1363,7 +1403,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/glucosamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glucosamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glucosamine/" />
@@ -1373,7 +1413,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/glucosamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glucosamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glucosamine/" />
@@ -1383,7 +1423,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/glucosamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glucosamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glucosamine/" />
@@ -1393,7 +1433,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/glucosamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glucosamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glucosamine/" />
@@ -1403,7 +1443,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/glutamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glutamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glutamine/" />
@@ -1413,7 +1453,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/glutamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glutamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glutamine/" />
@@ -1423,7 +1463,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/glutamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glutamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glutamine/" />
@@ -1433,7 +1473,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/glutamine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/glutamine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/glutamine/" />
@@ -1443,7 +1483,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/green_tea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/green_tea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/green_tea/" />
@@ -1453,7 +1493,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/green_tea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/green_tea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/green_tea/" />
@@ -1463,7 +1503,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/green_tea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/green_tea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/green_tea/" />
@@ -1473,7 +1513,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/green_tea/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/green_tea/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/green_tea/" />
@@ -1483,7 +1523,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/hormonal_contraceptive/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/hormonal_contraceptive/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/hormonal_contraceptive/" />
@@ -1493,7 +1533,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/hormonal_contraceptive/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/hormonal_contraceptive/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/hormonal_contraceptive/" />
@@ -1503,7 +1543,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/hormonal_contraceptive/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/hormonal_contraceptive/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/hormonal_contraceptive/" />
@@ -1513,7 +1553,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/hormonal_contraceptive/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/hormonal_contraceptive/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/hormonal_contraceptive/" />
@@ -1523,7 +1563,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/iodine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iodine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iodine/" />
@@ -1533,7 +1573,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/iodine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iodine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iodine/" />
@@ -1543,7 +1583,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/iodine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iodine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iodine/" />
@@ -1553,7 +1593,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/iodine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iodine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iodine/" />
@@ -1563,7 +1603,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/iron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iron/" />
@@ -1573,7 +1613,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/iron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iron/" />
@@ -1583,7 +1623,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/iron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iron/" />
@@ -1593,7 +1633,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/iron/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/iron/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/iron/" />
@@ -1603,7 +1643,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/levothyroxine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/levothyroxine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/levothyroxine/" />
@@ -1613,7 +1653,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/levothyroxine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/levothyroxine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/levothyroxine/" />
@@ -1623,7 +1663,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/levothyroxine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/levothyroxine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/levothyroxine/" />
@@ -1633,7 +1673,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/levothyroxine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/levothyroxine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/levothyroxine/" />
@@ -1643,7 +1683,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/lutein/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/lutein/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/lutein/" />
@@ -1653,7 +1693,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/lutein/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/lutein/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/lutein/" />
@@ -1663,7 +1703,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/lutein/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/lutein/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/lutein/" />
@@ -1673,7 +1713,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/lutein/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/lutein/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/lutein/" />
@@ -1683,7 +1723,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/magnesium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/magnesium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/magnesium/" />
@@ -1693,7 +1733,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/magnesium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/magnesium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/magnesium/" />
@@ -1703,7 +1743,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/magnesium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/magnesium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/magnesium/" />
@@ -1713,7 +1753,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/magnesium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/magnesium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/magnesium/" />
@@ -1723,7 +1763,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/melatonin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/melatonin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/melatonin/" />
@@ -1733,7 +1773,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/melatonin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/melatonin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/melatonin/" />
@@ -1743,7 +1783,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/melatonin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/melatonin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/melatonin/" />
@@ -1753,7 +1793,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/melatonin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/melatonin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/melatonin/" />
@@ -1763,7 +1803,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/methotrexate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/methotrexate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/methotrexate/" />
@@ -1773,7 +1813,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/methotrexate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/methotrexate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/methotrexate/" />
@@ -1783,7 +1823,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/methotrexate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/methotrexate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/methotrexate/" />
@@ -1793,7 +1833,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/methotrexate/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/methotrexate/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/methotrexate/" />
@@ -1803,7 +1843,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/milk_thistle/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/milk_thistle/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/milk_thistle/" />
@@ -1813,7 +1853,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/milk_thistle/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/milk_thistle/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/milk_thistle/" />
@@ -1823,7 +1863,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/milk_thistle/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/milk_thistle/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/milk_thistle/" />
@@ -1833,7 +1873,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/milk_thistle/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/milk_thistle/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/milk_thistle/" />
@@ -1843,7 +1883,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/msm/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/msm/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/msm/" />
@@ -1853,7 +1893,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/msm/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/msm/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/msm/" />
@@ -1863,7 +1903,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/msm/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/msm/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/msm/" />
@@ -1873,7 +1913,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/msm/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/msm/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/msm/" />
@@ -1883,7 +1923,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/multivitamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/multivitamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/multivitamin/" />
@@ -1893,7 +1933,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/multivitamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/multivitamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/multivitamin/" />
@@ -1903,7 +1943,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/multivitamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/multivitamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/multivitamin/" />
@@ -1913,7 +1953,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/multivitamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/multivitamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/multivitamin/" />
@@ -1923,7 +1963,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/nac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nac/" />
@@ -1933,7 +1973,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/nac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nac/" />
@@ -1943,7 +1983,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/nac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nac/" />
@@ -1953,7 +1993,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/nac/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nac/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nac/" />
@@ -1963,7 +2003,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/niacin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/niacin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/niacin/" />
@@ -1973,7 +2013,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/niacin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/niacin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/niacin/" />
@@ -1983,7 +2023,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/niacin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/niacin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/niacin/" />
@@ -1993,7 +2033,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/niacin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/niacin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/niacin/" />
@@ -2003,7 +2043,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/nsaid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nsaid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nsaid/" />
@@ -2013,7 +2053,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/nsaid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nsaid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nsaid/" />
@@ -2023,7 +2063,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/nsaid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nsaid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nsaid/" />
@@ -2033,7 +2073,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/nsaid/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/nsaid/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/nsaid/" />
@@ -2043,7 +2083,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/omega3/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/omega3/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/omega3/" />
@@ -2053,7 +2093,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/omega3/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/omega3/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/omega3/" />
@@ -2063,7 +2103,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/omega3/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/omega3/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/omega3/" />
@@ -2073,7 +2113,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/omega3/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/omega3/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/omega3/" />
@@ -2083,7 +2123,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/paracetamol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/paracetamol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/paracetamol/" />
@@ -2093,7 +2133,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/paracetamol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/paracetamol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/paracetamol/" />
@@ -2103,7 +2143,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/paracetamol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/paracetamol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/paracetamol/" />
@@ -2113,7 +2153,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/paracetamol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/paracetamol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/paracetamol/" />
@@ -2123,7 +2163,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/piperine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/piperine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/piperine/" />
@@ -2133,7 +2173,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/piperine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/piperine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/piperine/" />
@@ -2143,7 +2183,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/piperine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/piperine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/piperine/" />
@@ -2153,7 +2193,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/piperine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/piperine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/piperine/" />
@@ -2163,7 +2203,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/potassium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium/" />
@@ -2173,7 +2213,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/potassium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium/" />
@@ -2183,7 +2223,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/potassium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium/" />
@@ -2193,7 +2233,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/potassium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium/" />
@@ -2203,7 +2243,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/potassium_sparing/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium_sparing/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium_sparing/" />
@@ -2213,7 +2253,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/potassium_sparing/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium_sparing/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium_sparing/" />
@@ -2223,7 +2263,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/potassium_sparing/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium_sparing/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium_sparing/" />
@@ -2233,7 +2273,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/potassium_sparing/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/potassium_sparing/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/potassium_sparing/" />
@@ -2243,7 +2283,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/probiotics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/probiotics/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/probiotics/" />
@@ -2253,7 +2293,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/probiotics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/probiotics/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/probiotics/" />
@@ -2263,7 +2303,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/probiotics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/probiotics/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/probiotics/" />
@@ -2273,7 +2313,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/probiotics/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/probiotics/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/probiotics/" />
@@ -2283,7 +2323,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/psyllium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/psyllium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/psyllium/" />
@@ -2293,7 +2333,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/psyllium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/psyllium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/psyllium/" />
@@ -2303,7 +2343,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/psyllium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/psyllium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/psyllium/" />
@@ -2313,7 +2353,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/psyllium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/psyllium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/psyllium/" />
@@ -2323,7 +2363,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/quercetin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/quercetin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/quercetin/" />
@@ -2333,7 +2373,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/quercetin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/quercetin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/quercetin/" />
@@ -2343,7 +2383,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/quercetin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/quercetin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/quercetin/" />
@@ -2353,7 +2393,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/quercetin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/quercetin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/quercetin/" />
@@ -2363,7 +2403,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/red_yeast_rice/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/red_yeast_rice/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/red_yeast_rice/" />
@@ -2373,7 +2413,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/red_yeast_rice/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/red_yeast_rice/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/red_yeast_rice/" />
@@ -2383,7 +2423,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/red_yeast_rice/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/red_yeast_rice/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/red_yeast_rice/" />
@@ -2393,7 +2433,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/red_yeast_rice/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/red_yeast_rice/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/red_yeast_rice/" />
@@ -2403,7 +2443,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/rhodiola/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/rhodiola/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/rhodiola/" />
@@ -2413,7 +2453,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/rhodiola/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/rhodiola/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/rhodiola/" />
@@ -2423,7 +2463,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/rhodiola/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/rhodiola/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/rhodiola/" />
@@ -2433,7 +2473,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/rhodiola/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/rhodiola/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/rhodiola/" />
@@ -2443,7 +2483,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/riboflavin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/riboflavin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/riboflavin/" />
@@ -2453,7 +2493,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/riboflavin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/riboflavin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/riboflavin/" />
@@ -2463,7 +2503,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/riboflavin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/riboflavin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/riboflavin/" />
@@ -2473,7 +2513,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/riboflavin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/riboflavin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/riboflavin/" />
@@ -2483,7 +2523,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/selenium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/selenium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/selenium/" />
@@ -2493,7 +2533,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/selenium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/selenium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/selenium/" />
@@ -2503,7 +2543,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/selenium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/selenium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/selenium/" />
@@ -2513,7 +2553,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/selenium/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/selenium/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/selenium/" />
@@ -2523,7 +2563,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/snri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/snri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/snri/" />
@@ -2533,7 +2573,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/snri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/snri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/snri/" />
@@ -2543,7 +2583,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/snri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/snri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/snri/" />
@@ -2553,7 +2593,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/snri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/snri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/snri/" />
@@ -2563,7 +2603,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/ssri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ssri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ssri/" />
@@ -2573,7 +2613,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/ssri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ssri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ssri/" />
@@ -2583,7 +2623,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/ssri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ssri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ssri/" />
@@ -2593,7 +2633,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/ssri/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/ssri/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/ssri/" />
@@ -2603,7 +2643,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/st_johns_wort/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/st_johns_wort/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/st_johns_wort/" />
@@ -2613,7 +2653,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/st_johns_wort/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/st_johns_wort/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/st_johns_wort/" />
@@ -2623,7 +2663,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/st_johns_wort/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/st_johns_wort/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/st_johns_wort/" />
@@ -2633,7 +2673,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/st_johns_wort/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/st_johns_wort/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/st_johns_wort/" />
@@ -2643,7 +2683,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/statin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/statin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/statin/" />
@@ -2653,7 +2693,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/statin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/statin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/statin/" />
@@ -2663,7 +2703,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/statin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/statin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/statin/" />
@@ -2673,7 +2713,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/statin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/statin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/statin/" />
@@ -2683,7 +2723,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/taurine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/taurine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/taurine/" />
@@ -2693,7 +2733,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/taurine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/taurine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/taurine/" />
@@ -2703,7 +2743,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/taurine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/taurine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/taurine/" />
@@ -2713,7 +2753,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/taurine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/taurine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/taurine/" />
@@ -2723,7 +2763,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/tetracycline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tetracycline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tetracycline/" />
@@ -2733,7 +2773,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/tetracycline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tetracycline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tetracycline/" />
@@ -2743,7 +2783,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/tetracycline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tetracycline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tetracycline/" />
@@ -2753,7 +2793,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/tetracycline/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tetracycline/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tetracycline/" />
@@ -2763,7 +2803,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/theanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/theanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/theanine/" />
@@ -2773,7 +2813,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/theanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/theanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/theanine/" />
@@ -2783,7 +2823,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/theanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/theanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/theanine/" />
@@ -2793,7 +2833,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/theanine/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/theanine/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/theanine/" />
@@ -2803,7 +2843,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/thiamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiamin/" />
@@ -2813,7 +2853,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/thiamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiamin/" />
@@ -2823,7 +2863,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/thiamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiamin/" />
@@ -2833,7 +2873,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/thiamin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiamin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiamin/" />
@@ -2843,7 +2883,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/thiazide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiazide/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiazide/" />
@@ -2853,7 +2893,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/thiazide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiazide/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiazide/" />
@@ -2863,7 +2903,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/thiazide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiazide/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiazide/" />
@@ -2873,7 +2913,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/thiazide/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/thiazide/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/thiazide/" />
@@ -2883,7 +2923,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/tramadol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tramadol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tramadol/" />
@@ -2893,7 +2933,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/tramadol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tramadol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tramadol/" />
@@ -2903,7 +2943,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/tramadol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tramadol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tramadol/" />
@@ -2913,7 +2953,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/tramadol/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/tramadol/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/tramadol/" />
@@ -2923,7 +2963,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/trazodone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/trazodone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/trazodone/" />
@@ -2933,7 +2973,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/trazodone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/trazodone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/trazodone/" />
@@ -2943,7 +2983,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/trazodone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/trazodone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/trazodone/" />
@@ -2953,7 +2993,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/trazodone/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/trazodone/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/trazodone/" />
@@ -2963,7 +3003,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_a/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_a/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_a/" />
@@ -2973,7 +3013,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_a/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_a/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_a/" />
@@ -2983,7 +3023,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_a/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_a/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_a/" />
@@ -2993,7 +3033,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_a/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_a/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_a/" />
@@ -3003,7 +3043,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_b12/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b12/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b12/" />
@@ -3013,7 +3053,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_b12/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b12/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b12/" />
@@ -3023,7 +3063,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_b12/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b12/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b12/" />
@@ -3033,7 +3073,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_b12/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b12/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b12/" />
@@ -3043,7 +3083,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_b6/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b6/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b6/" />
@@ -3053,7 +3093,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_b6/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b6/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b6/" />
@@ -3063,7 +3103,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_b6/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b6/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b6/" />
@@ -3073,7 +3113,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_b6/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_b6/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_b6/" />
@@ -3083,7 +3123,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_c/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_c/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_c/" />
@@ -3093,7 +3133,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_c/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_c/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_c/" />
@@ -3103,7 +3143,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_c/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_c/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_c/" />
@@ -3113,7 +3153,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_c/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_c/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_c/" />
@@ -3123,7 +3163,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_d/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_d/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_d/" />
@@ -3133,7 +3173,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_d/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_d/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_d/" />
@@ -3143,7 +3183,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_d/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_d/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_d/" />
@@ -3153,7 +3193,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_d/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_d/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_d/" />
@@ -3163,7 +3203,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_e/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_e/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_e/" />
@@ -3173,7 +3213,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_e/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_e/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_e/" />
@@ -3183,7 +3223,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_e/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_e/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_e/" />
@@ -3193,7 +3233,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_e/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_e/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_e/" />
@@ -3203,7 +3243,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/vitamin_k/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_k/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_k/" />
@@ -3213,7 +3253,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/vitamin_k/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_k/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_k/" />
@@ -3223,7 +3263,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/vitamin_k/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_k/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_k/" />
@@ -3233,7 +3273,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/vitamin_k/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/vitamin_k/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/vitamin_k/" />
@@ -3243,7 +3283,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/warfarin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/warfarin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/warfarin/" />
@@ -3253,7 +3293,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/warfarin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/warfarin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/warfarin/" />
@@ -3263,7 +3303,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/warfarin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/warfarin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/warfarin/" />
@@ -3273,7 +3313,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/warfarin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/warfarin/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/warfarin/" />
@@ -3283,7 +3323,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/en/s/zinc/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/zinc/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/zinc/" />
@@ -3293,7 +3333,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/uk/s/zinc/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/zinc/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/zinc/" />
@@ -3303,7 +3343,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/ru/s/zinc/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/zinc/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/zinc/" />
@@ -3313,7 +3353,7 @@
   </url>
   <url>
     <loc>https://getdoseapp.com/es/s/zinc/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getdoseapp.com/en/s/zinc/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://getdoseapp.com/uk/s/zinc/" />

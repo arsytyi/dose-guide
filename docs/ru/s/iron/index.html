@@ -26,9 +26,9 @@
   <meta name="twitter:image" content="https://getdoseapp.com/assets/og-ru.png" />
   <link rel="icon" type="image/png" href="../../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../../assets/icon-192.png" />
-  <script>(function(){try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="../../../assets/style.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://getdoseapp.com/ru/"},{"@type":"ListItem","position":2,"name":"Справочник веществ","item":"https://getdoseapp.com/ru/#directory"},{"@type":"ListItem","position":3,"name":"Железо","item":"https://getdoseapp.com/ru/s/iron/"}]},{"@type":"MedicalWebPage","name":"Железо: описание, предостережения и совместимость — Справочник Dose","url":"https://getdoseapp.com/ru/s/iron/","inLanguage":"ru","lastReviewed":"2026-12","description":"Минерал, из которого организм делает гемоглобин, переносящий кислород в крови. Добавки принимают для профилактики и лечения дефицита железа и анемии.","citation":["https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174","https://medlineplus.gov/druginfo/natural/866.html","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56","https://pubmed.ncbi.nlm.nih.gov/29594477/","https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/curcumin"],"isPartOf":{"@type":"WebSite","name":"Dose Compatibility Guide","url":"https://getdoseapp.com/"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://getdoseapp.com/ru/"},{"@type":"ListItem","position":2,"name":"Справочник","item":"https://getdoseapp.com/ru/guide/"},{"@type":"ListItem","position":3,"name":"Железо","item":"https://getdoseapp.com/ru/s/iron/"}]},{"@type":"MedicalWebPage","name":"Железо: описание, предостережения и совместимость — Справочник Dose","url":"https://getdoseapp.com/ru/s/iron/","inLanguage":"ru","lastReviewed":"2026-12","description":"Минерал, из которого организм делает гемоглобин, переносящий кислород в крови. Добавки принимают для профилактики и лечения дефицита железа и анемии.","citation":["https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174","https://medlineplus.gov/druginfo/natural/866.html","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4","https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56","https://pubmed.ncbi.nlm.nih.gov/29594477/","https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/curcumin"],"isPartOf":{"@type":"WebSite","name":"Dose","url":"https://getdoseapp.com/"}}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к основному содержимому</a>
@@ -38,87 +38,100 @@
       <img class="brand-icon" src="../../../assets/icon-192.png" alt="Dose" width="36" height="36" />
       <span class="brand-text">
         <span class="brand-name">Dose</span>
-        <span class="brand-sub">Справочник совместимости</span>
+        <span class="brand-sub">Витамины, добавки и лекарства</span>
       </span>
     </a>
-    <div class="header-actions">
-      <a class="nav-link" href="../../#directory">Справочник (80)</a>
+    <nav class="header-desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="../../#how-it-works">Как работает</a>
+      <a class="nav-link" href="../../guide/" aria-current="page">Справочник</a>
       <a class="nav-link" href="../../contact/">Контакты</a>
+    </nav>
+    <div class="header-controls">
       <nav class="lang-switcher" aria-label="Язык"><a class="lang-pill" href="../../../en/s/iron/" hreflang="en" aria-label="English">EN</a><a class="lang-pill" href="../../../uk/s/iron/" hreflang="uk" aria-label="Українська">UK</a><a class="lang-pill" href="../../../ru/s/iron/" hreflang="ru" aria-current="page" aria-label="Русский">RU</a><a class="lang-pill" href="../../../es/s/iron/" hreflang="es" aria-label="Español">ES</a></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Переключить тему оформления" aria-pressed="false">
+      <details class="lang-dropdown">
+        <summary aria-label="Язык"><span>RU</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="lang-dropdown-menu"><a class="lang-dropdown-item" href="../../../en/s/iron/" hreflang="en"><span>English</span><span>EN</span></a><a class="lang-dropdown-item" href="../../../uk/s/iron/" hreflang="uk"><span>Українська</span><span>UK</span></a><a class="lang-dropdown-item" href="../../../ru/s/iron/" hreflang="ru" aria-current="page"><span>Русский</span><span>RU</span></a><a class="lang-dropdown-item" href="../../../es/s/iron/" hreflang="es"><span>Español</span><span>ES</span></a></div>
+      </details>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Переключить тему оформления" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
     </div>
   </div>
-</header>
-  <main id="main" class="container stack-lg">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../../">Главная</a>
-      <span aria-hidden="true">/</span>
-      <a href="../../#directory">Справочник веществ</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Железо</span>
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a class="mobile-drawer-link" href="../../#how-it-works"><span>Как работает</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../guide/" aria-current="page"><span>Справочник</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../../contact/"><span>Контакты</span><span aria-hidden="true">→</span></a>
     </nav>
+  </div>
+</header>
+  <main id="main">
+    <div class="page-main">
+      <div class="container stack-lg">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Главная</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../guide/">Справочник</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Железо</span>
+        </nav>
 
-    <article class="stack-lg">
-      <header class="card stack-sm">
-        <div class="sub-header-meta">
-          <span class="pill pill-primary">Добавка</span>
-          <span class="pill pill-muted">Каталог сверен: 2026-12</span>
-        </div>
-        <h1 class="page-title">Железо</h1>
-        <p class="aliases-line"><strong>Также ищут как:</strong> залізо · заліза · iron · ferrum · феррум · ферум · сорбіфер · сорбифер · тардиферон · мальтофер · fe · hierro</p>
-        <div class="summary-pills"><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>9 правил</span></span><span class="pill pill-muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>1 · Часто принимают вместе</span></span></div>
-      </header>
+        <article class="stack-lg">
+          <header class="card stack-sm">
+            <div class="sub-header-meta">
+              <span class="pill pill-primary">Добавка</span>
+              <span class="pill pill-muted">Каталог сверен: 2026-12</span>
+            </div>
+            <h1 class="page-title">Железо</h1>
+            <div class="summary-pills"><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>9 · Разнести по времени</span></span><span class="pill pill-muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>1 · Часто принимают вместе</span></span></div>
+            <details class="aliases-details"><summary><span>Также ищут как (15)</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary><p class="aliases-line">залізо · заліза · iron · ferrum · феррум · ферум · сорбіфер · сорбифер · тардиферон · мальтофер · fe · hierro · фероплекс · актиферин · тотема</p></details>
+          </header>
 
-      <section class="tile-group" aria-label="Железо">
-        <div class="tile">
-          <h2 class="tile-kicker">Что это</h2>
-          <p class="prose">Минерал, из которого организм делает гемоглобин, переносящий кислород в крови. Добавки принимают для профилактики и лечения дефицита железа и анемии.</p>
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker">Правила из инструкции</h2>
-          <p class="prose">Лучше усваивается натощак, но если болит желудок — во время еды. Витамин C вместе помогает усвоению. Чай, кофе, молочное и кальций — отдельно (см. правила).</p>
-          
-        </div>
-        <div class="tile">
-          <h2 class="tile-kicker tile-kicker-warn">Предостережения</h2>
-          <p class="prose">Не превышайте 45 мг железа в день без врача: избыток вредит печени и желудку. Храните подальше от детей — передозировка железа для них опасна. Возможны тёмный стул и запор.</p>
-        </div>
-      </section>
+          <section class="tile-group" aria-label="Железо">
+            <div class="tile">
+              <h2 class="tile-kicker">Что это</h2>
+              <p class="prose">Минерал, из которого организм делает гемоглобин, переносящий кислород в крови. Добавки принимают для профилактики и лечения дефицита железа и анемии.</p>
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker">Правила из инструкции</h2>
+              <p class="prose">Лучше усваивается натощак, но если болит желудок — во время еды. Витамин C вместе помогает усвоению. Чай, кофе, молочное и кальций — отдельно (см. правила).</p>
+              
+            </div>
+            <div class="tile">
+              <h2 class="tile-kicker tile-kicker-warn">Предостережения</h2>
+              <p class="prose">Не превышайте 45 мг железа в день без врача: избыток вредит печени и желудку. Храните подальше от детей — передозировка железа для них опасна. Возможны тёмный стул и запор.</p>
+            </div>
+          </section>
 
-      <section class="stack-md" aria-labelledby="rules-heading">
-        <h2 id="rules-heading" class="section-heading">Совместимость и взаимодействия (10)</h2>
-        <div class="tile-group"><div class="tile"><div class="rule-head"><a class="rule-partner" href="../fluoroquinolone/">Фторхинолоны (ципрофлоксацин и др.)&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после железа.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../levothyroxine/">Левотироксин&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 4 ч</span></span></div><p class="rule-text">Железо мешает усвоению левотироксина.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174" target="_blank" rel="noopener noreferrer">Levothyroxine (Levoxyl) prescribing information, FDA</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../psyllium/">Псиллиум&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 4 ч</span></span></div><p class="rule-text">Псиллиум уменьшает усвоение железа. Принимайте железо за 1 час до или через 4 часа после псиллиума.</p><p class="rule-source">Источник: <a href="https://medlineplus.gov/druginfo/natural/866.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Blond psyllium</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../tetracycline/">Тетрациклины (доксициклин и др.)&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 4 ч</span></span></div><p class="rule-text">Железо связывает антибиотик и ослабляет его. Принимайте антибиотик за 2 ч до или через 4–6 ч после.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4" target="_blank" rel="noopener noreferrer">Doxycycline prescribing information, FDA; spacing: NIH ODS, Magnesium and Zinc fact sheets</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../bisphosphonate/">Бисфосфонаты (алендронат и др.)&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Бисфосфонат принимают натощак отдельно от минералов: они блокируют его усвоение.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56" target="_blank" rel="noopener noreferrer">Alendronate (Fosamax) prescribing information, FDA; 2-hour gap: NIH ODS, Magnesium fact sheet</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../calcium/">Кальций&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Кальций может снижать усвоение железа, поэтому лучше принимать их в разное время.</p><p class="rule-source">Источник: <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH Office of Dietary Supplements, Iron fact sheet</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../quercetin/">Кверцетин&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Кверцетин связывает железо и снижает его усвоение.</p><p class="rule-source">Источник: <a href="https://pubmed.ncbi.nlm.nih.gov/29594477/" target="_blank" rel="noopener noreferrer">Lesjak et al., Eur J Nutr 2019 (PubMed 29594477)</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../curcumin/">Куркумин&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Куркумин связывает железо и может снижать его усвоение.</p><p class="rule-source">Источник: <a href="https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/curcumin" target="_blank" rel="noopener noreferrer">Linus Pauling Institute, Curcumin</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../zinc/">Цинк&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Железо от 25 мг снижает усвоение цинка.</p><p class="rule-source">Источник: <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH Office of Dietary Supplements, Iron fact sheet</a></p></div><div class="tile"><div class="rule-head"><a class="rule-partner" href="../vitamin_c/">Витамин C&nbsp;→</a><span class="pill pill-muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Часто принимают вместе</span></span></div><p class="rule-text">Витамин C улучшает усвоение железа.</p><p class="rule-source">Источник: <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH Office of Dietary Supplements, Iron fact sheet</a></p></div></div>
-      </section>
+          <section class="stack-md" aria-labelledby="rules-heading">
+            <h2 id="rules-heading" class="section-heading">Совместимость и взаимодействия (10)</h2>
+            <div class="chip-row"><button type="button" class="chip-btn" data-rule-filter="all" aria-pressed="true">Все (10)</button><button type="button" class="chip-btn" data-rule-filter="separate" aria-pressed="false">Разнести по времени (9)</button><button type="button" class="chip-btn" data-rule-filter="together" aria-pressed="false">Часто вместе (1)</button></div>
+            <div class="tile-group"><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../fluoroquinolone/">Фторхинолоны (ципрофлоксацин и др.)&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 6 ч</span></span></div><p class="rule-text">Принимайте антибиотик минимум за 2 ч до или через 6 ч после железа.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../levothyroxine/">Левотироксин&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 4 ч</span></span></div><p class="rule-text">Железо мешает усвоению левотироксина.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174" target="_blank" rel="noopener noreferrer">Levothyroxine (Levoxyl) prescribing information, FDA</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../psyllium/">Псиллиум&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 4 ч</span></span></div><p class="rule-text">Псиллиум уменьшает усвоение железа. Принимайте железо за 1 час до или через 4 часа после псиллиума.</p><p class="rule-source">Источник: <a href="https://medlineplus.gov/druginfo/natural/866.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Blond psyllium</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../tetracycline/">Тетрациклины (доксициклин и др.)&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 4 ч</span></span></div><p class="rule-text">Железо связывает антибиотик и ослабляет его. Принимайте антибиотик за 2 ч до или через 4–6 ч после.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4" target="_blank" rel="noopener noreferrer">Doxycycline prescribing information, FDA; spacing: NIH ODS, Magnesium and Zinc fact sheets</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../bisphosphonate/">Бисфосфонаты (алендронат и др.)&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Бисфосфонат принимают натощак отдельно от минералов: они блокируют его усвоение.</p><p class="rule-source">Источник: <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56" target="_blank" rel="noopener noreferrer">Alendronate (Fosamax) prescribing information, FDA; 2-hour gap: NIH ODS, Magnesium fact sheet</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../calcium/">Кальций&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Кальций может снижать усвоение железа, поэтому лучше принимать их в разное время.</p><p class="rule-source">Источник: <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH Office of Dietary Supplements, Iron fact sheet</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../quercetin/">Кверцетин&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Кверцетин связывает железо и снижает его усвоение.</p><p class="rule-source">Источник: <a href="https://pubmed.ncbi.nlm.nih.gov/29594477/" target="_blank" rel="noopener noreferrer">Lesjak et al., Eur J Nutr 2019 (PubMed 29594477)</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../curcumin/">Куркумин&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Куркумин связывает железо и может снижать его усвоение.</p><p class="rule-source">Источник: <a href="https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/curcumin" target="_blank" rel="noopener noreferrer">Linus Pauling Institute, Curcumin</a></p></div><div class="tile rule-tile rule-tile-separate" data-rule-type="separate"><div class="rule-head"><a class="rule-partner" href="../zinc/">Цинк&nbsp;→</a><span class="pill pill-warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Разнести минимум на 2 ч</span></span></div><p class="rule-text">Железо от 25 мг снижает усвоение цинка.</p><p class="rule-source">Источник: <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH Office of Dietary Supplements, Iron fact sheet</a></p></div><div class="tile rule-tile rule-tile-together" data-rule-type="together"><div class="rule-head"><a class="rule-partner" href="../vitamin_c/">Витамин C&nbsp;→</a><span class="pill pill-muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Часто принимают вместе</span></span></div><p class="rule-text">Витамин C улучшает усвоение железа.</p><p class="rule-source">Источник: <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH Office of Dietary Supplements, Iron fact sheet</a></p></div></div>
+          </section>
 
-      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
-        <h2 id="refund-heading" class="tile-kicker">Покупки и возврат средств (Google Play Refund)</h2>
-        <p class="prose">Разовая покупка полной версии Dose Pro (без подписки) обрабатывается платформой Google Play. Запросить возврат средств можно напрямую через официальную форму Google Play, а по вопросам восстановления покупки пишите в поддержку.</p>
-        <div class="btn-row" style="padding-top:4px;">
-          <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Запросить возврат в Google Play</a>
-          <a class="nav-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
-        </div>
-      </section>
-
-      <div class="bottom-grid">
-        <section class="card-compact" aria-labelledby="sources-heading">
-          <h2 id="sources-heading" class="tile-kicker">Источники</h2>
-          <ul class="sources-list"><li><a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: Iron</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174" target="_blank" rel="noopener noreferrer">Levothyroxine (Levoxyl) prescribing information, FDA</a></li><li><a href="https://medlineplus.gov/druginfo/natural/866.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Blond psyllium</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4" target="_blank" rel="noopener noreferrer">Doxycycline prescribing information, FDA; spacing: NIH ODS, Magnesium and Zinc fact sheets</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56" target="_blank" rel="noopener noreferrer">Alendronate (Fosamax) prescribing information, FDA; 2-hour gap: NIH ODS, Magnesium fact sheet</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/29594477/" target="_blank" rel="noopener noreferrer">Lesjak et al., Eur J Nutr 2019 (PubMed 29594477)</a></li><li><a href="https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/curcumin" target="_blank" rel="noopener noreferrer">Linus Pauling Institute, Curcumin</a></li></ul>
-        </section>
-        <aside class="cta-card">
-          <div class="stack-sm">
-            <h2 class="cta-title">Автоматическая проверка расписания офлайн</h2>
-            <p class="cta-body">Приложение Dose предупредит о возможном конфликте прямо при настройке времени приёма и напомнит без интернета и подписок. 14 дней бесплатно, далее разовая покупка навсегда.</p>
+          <div class="bottom-grid">
+            <section class="card-compact" aria-labelledby="sources-heading">
+              <h2 id="sources-heading" class="tile-kicker">Источники</h2>
+              <ul class="sources-list"><li><a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH ODS: Iron</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0" target="_blank" rel="noopener noreferrer">Ciprofloxacin (Cipro) prescribing information, FDA</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174" target="_blank" rel="noopener noreferrer">Levothyroxine (Levoxyl) prescribing information, FDA</a></li><li><a href="https://medlineplus.gov/druginfo/natural/866.html" target="_blank" rel="noopener noreferrer">MedlinePlus: Blond psyllium</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=861b71f3-37e8-4596-838c-c8dad8ed5ff4" target="_blank" rel="noopener noreferrer">Doxycycline prescribing information, FDA; spacing: NIH ODS, Magnesium and Zinc fact sheets</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e931fd-2c5f-4d90-b7db-5980706f4a56" target="_blank" rel="noopener noreferrer">Alendronate (Fosamax) prescribing information, FDA; 2-hour gap: NIH ODS, Magnesium fact sheet</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/29594477/" target="_blank" rel="noopener noreferrer">Lesjak et al., Eur J Nutr 2019 (PubMed 29594477)</a></li><li><a href="https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/curcumin" target="_blank" rel="noopener noreferrer">Linus Pauling Institute, Curcumin</a></li></ul>
+            </section>
+            <aside class="cta-card">
+              <div class="stack-sm">
+                <h2 class="cta-title">Не держите интервалы в голове</h2>
+                <p class="cta-body">Dose сам предупредит о конфликте «Железо» при настройке расписания и напомнит вовремя без интернета и подписок. 14 дней бесплатно, затем одна покупка навсегда.</p>
+              </div>
+              <div>
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Dru_substance" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Скачать Dose в Google Play</span>
+                </a>
+              </div>
+            </aside>
           </div>
-          <div>
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Dru_substance" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Скачать Dose в Google Play</span>
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 <footer class="site-footer">
   <div class="container">
@@ -126,6 +139,7 @@
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="../../guide/">Справочник</a>
         <a href="../../contact/">О нас и контакты</a>
         <a href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Dru_substance" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a>

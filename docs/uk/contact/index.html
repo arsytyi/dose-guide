@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="https://getdoseapp.com/assets/og-uk.png" />
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="apple-touch-icon" href="../../assets/icon-192.png" />
-  <script>(function(){try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('dose-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://getdoseapp.com/uk/"},{"@type":"ListItem","position":2,"name":"Контакти","item":"https://getdoseapp.com/uk/contact/"}]},{"@type":"Organization","name":"Dose","url":"https://getdoseapp.com/","email":"contact@getdoseapp.com","contactPoint":[{"@type":"ContactPoint","contactType":"business inquiries","email":"contact@getdoseapp.com","availableLanguage":["en","uk","ru","es"]},{"@type":"ContactPoint","contactType":"customer support","email":"arsytyisupport@gmail.com","availableLanguage":["en","uk","ru","es"]}]},{"@type":"ContactPage","name":"Про нас і контакти організації — Dose (getdoseapp.com)","url":"https://getdoseapp.com/uk/contact/","inLanguage":"uk","dateModified":"2026-12"}]}</script>
 </head>
@@ -38,97 +38,118 @@
       <img class="brand-icon" src="../../assets/icon-192.png" alt="Dose" width="36" height="36" />
       <span class="brand-text">
         <span class="brand-name">Dose</span>
-        <span class="brand-sub">Довідник сумісності</span>
+        <span class="brand-sub">Вітаміни, добавки і ліки</span>
       </span>
     </a>
-    <div class="header-actions">
-      <a class="nav-link" href="../#directory">Довідник (80)</a>
-      <a class="nav-link" href="./">Контакти</a>
+    <nav class="header-desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="../#how-it-works">Як працює</a>
+      <a class="nav-link" href="../guide/">Довідник</a>
+      <a class="nav-link" href="./" aria-current="page">Контакти</a>
+    </nav>
+    <div class="header-controls">
       <nav class="lang-switcher" aria-label="Мова"><a class="lang-pill" href="../../en/contact/" hreflang="en" aria-label="English">EN</a><a class="lang-pill" href="../../uk/contact/" hreflang="uk" aria-current="page" aria-label="Українська">UK</a><a class="lang-pill" href="../../ru/contact/" hreflang="ru" aria-label="Русский">RU</a><a class="lang-pill" href="../../es/contact/" hreflang="es" aria-label="Español">ES</a></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Перемкнути тему оформлення" aria-pressed="false">
+      <details class="lang-dropdown">
+        <summary aria-label="Мова"><span>UK</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></summary>
+        <div class="lang-dropdown-menu"><a class="lang-dropdown-item" href="../../en/contact/" hreflang="en"><span>English</span><span>EN</span></a><a class="lang-dropdown-item" href="../../uk/contact/" hreflang="uk" aria-current="page"><span>Українська</span><span>UK</span></a><a class="lang-dropdown-item" href="../../ru/contact/" hreflang="ru"><span>Русский</span><span>RU</span></a><a class="lang-dropdown-item" href="../../es/contact/" hreflang="es"><span>Español</span><span>ES</span></a></div>
+      </details>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Перемкнути тему оформлення" aria-pressed="false">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
       </button>
     </div>
   </div>
-</header>
-  <main id="main" class="container stack-lg">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../">Головна</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Контакти</span>
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a class="mobile-drawer-link" href="../#how-it-works"><span>Як працює</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="../guide/"><span>Довідник</span><span aria-hidden="true">→</span></a>
+      <a class="mobile-drawer-link" href="./" aria-current="page"><span>Контакти</span><span aria-hidden="true">→</span></a>
     </nav>
+  </div>
+</header>
+  <main id="main">
+    <div class="page-main">
+      <div class="container stack-lg">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">Головна</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Контакти</span>
+        </nav>
 
-    <article class="stack-lg">
-      <header class="card stack-sm">
-        <div class="sub-header-meta">
-          <span class="pill pill-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>getdoseapp.com</span></span>
-          <span class="pill pill-muted">Каталог звірено: 2026-12</span>
-        </div>
-        <h1 class="page-title">Про Dose та контакти організації</h1>
-        <p class="prose" style="color:var(--text-muted)">Офіційний сайт застосунку Dose (app.dose.reminder) — незалежного розробника ПЗ в Україні, що створює офлайн-інструменти для обліку прийому ліків, вітамінів і БАДів.</p>
-      </header>
+        <article class="stack-lg">
+          <header class="card stack-sm">
+            <div class="sub-header-meta">
+              <span class="pill pill-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>getdoseapp.com</span></span>
+              <span class="pill pill-muted">Каталог звірено: 2026-12</span>
+            </div>
+            <h1 class="page-title">Про Dose та контакти організації</h1>
+            <p class="prose" style="color:var(--text-muted)">Офіційний сайт застосунку Dose (app.dose.reminder) — незалежного розробника ПЗ в Україні, що створює офлайн-інструменти для обліку прийому ліків, вітамінів і БАДів.</p>
+          </header>
 
-      <section class="stack-md" aria-labelledby="org-heading">
-        <h2 id="org-heading" class="section-heading">Видавець і контакти</h2>
-        <div class="tile-group">
-          <div class="tile kv-row">
-            <span class="kv-label">Застосунок</span>
-            <span class="kv-value">Dose — офлайн-нагадування про ліки та БАДи (Android, пакет app.dose.reminder)</span>
-          </div>
-          <div class="tile kv-row">
-            <span class="kv-label">Офіційний сайт</span>
-            <span class="kv-value"><a href="https://getdoseapp.com/">https://getdoseapp.com</a></span>
-          </div>
-          <div class="tile kv-row">
-            <span class="kv-label">Контакти організації та ділові запити</span>
-            <span class="kv-value"><a href="mailto:contact@getdoseapp.com">contact@getdoseapp.com</a></span>
-          </div>
-          <div class="tile kv-row">
-            <span class="kv-label">Підтримка користувачів (Google Play)</span>
-            <span class="kv-value"><a href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a></span>
-          </div>
-          <div class="tile kv-row">
-            <span class="kv-label">Політика конфіденційності</span>
-            <span class="kv-value"><a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">https://arsytyi.github.io/dose-privacy/</a></span>
-          </div>
-          <div class="tile kv-row">
-            <span class="kv-label">Умови використання</span>
-            <span class="kv-value"><a href="../terms/">https://getdoseapp.com/uk/terms/</a></span>
-          </div>
-          <div class="tile kv-row">
-            <span class="kv-label">Країна</span>
-            <span class="kv-value">Україна (незалежний видавець ПЗ)</span>
-          </div>
-        </div>
-      </section>
+          <section class="stack-md" aria-labelledby="org-heading">
+            <h2 id="org-heading" class="section-heading">Видавець і контакти</h2>
+            <div class="tile-group">
+              <div class="tile kv-row">
+                <span class="kv-label">Застосунок</span>
+                <span class="kv-value">Dose — офлайн-нагадування про ліки та БАДи (Android, пакет app.dose.reminder)</span>
+              </div>
+              <div class="tile kv-row">
+                <span class="kv-label">Офіційний сайт</span>
+                <span class="kv-value"><a href="https://getdoseapp.com/">https://getdoseapp.com</a></span>
+              </div>
+              <div class="tile kv-row">
+                <span class="kv-label">Контакти організації та ділові запити</span>
+                <span class="kv-value"><a href="mailto:contact@getdoseapp.com">contact@getdoseapp.com</a></span>
+              </div>
+              <div class="tile kv-row">
+                <span class="kv-label">Підтримка користувачів (Google Play)</span>
+                <span class="kv-value"><a href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a></span>
+              </div>
+              <div class="tile kv-row">
+                <span class="kv-label">Політика конфіденційності</span>
+                <span class="kv-value"><a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">https://arsytyi.github.io/dose-privacy/</a></span>
+              </div>
+              <div class="tile kv-row">
+                <span class="kv-label">Умови використання</span>
+                <span class="kv-value"><a href="../terms/">https://getdoseapp.com/uk/terms/</a></span>
+              </div>
+              <div class="tile kv-row">
+                <span class="kv-label">Країна</span>
+                <span class="kv-value">Україна (незалежний видавець ПЗ)</span>
+              </div>
+            </div>
+          </section>
 
-      <section class="card-compact stack-sm" aria-labelledby="refund-heading">
-        <h2 id="refund-heading" class="tile-kicker">Покупки й повернення коштів (Google Play Refund)</h2>
-        <p class="prose">Разова покупка повної версії Dose Pro (без підписки) обробляється платформою Google Play. Повернення коштів можна оформити безпосередньо через офіційну форму Google Play, а з питань відновлення покупки звертайтеся в підтримку.</p>
-        <div class="btn-row" style="padding-top:4px;">
-          <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Оформити повернення в Google Play</a>
-          <a class="nav-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
-        </div>
-      </section>
+          <section class="card-compact stack-sm" aria-labelledby="refund-heading">
+            <h2 id="refund-heading" class="tile-kicker">Покупки й повернення коштів (Google Play Refund)</h2>
+            <p class="prose">Разова покупка повної версії Dose Pro (без підписки) обробляється платформою Google Play. Повернення коштів можна оформити безпосередньо через офіційну форму Google Play, а з питань відновлення покупки звертайтеся в підтримку.</p>
+            <div class="btn-row" style="padding-top:4px;">
+              <a class="btn btn-tonal" href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Оформити повернення в Google Play</a>
+              <a class="support-email-link" href="mailto:arsytyisupport@gmail.com">arsytyisupport@gmail.com</a>
+            </div>
+          </section>
 
-      <div class="bottom-grid">
-        <section class="card-compact stack-sm" aria-labelledby="policy-heading">
-          <h2 id="policy-heading" class="tile-kicker">Приватність і джерела довідника</h2>
-          <p class="prose">Збірка Dose для Google Play не запитує дозвіл INTERNET; дані зберігаються на телефоні користувача без наших серверів (Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена). Довідник (80 записів, 85 правил, звірено 2026-12) посилається на NIH ODS, MedlinePlus, NCCIH і DailyMed/FDA (та вторинні джерела LPI й MSKCC для окремих трав і нутрієнтів).</p>
-        </section>
-        <aside class="cta-card">
-          <div class="stack-sm">
-            <h2 class="cta-title">Автоматична перевірка розкладу офлайн</h2>
-            <p class="cta-body">Застосунок Dose попередить про можливий конфлікт просто під час налаштування часу прийому й нагадає вчасно без інтернету й підписок. 14 днів безкоштовно, далі 99 грн назавжди.</p>
+          <div class="bottom-grid">
+            <section class="card-compact stack-sm" aria-labelledby="policy-heading">
+              <h2 id="policy-heading" class="tile-kicker">Приватність і джерела довідника</h2>
+              <p class="prose">Збірка Dose для Google Play не запитує дозвіл INTERNET; дані зберігаються на телефоні користувача без наших серверів (Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена). Вбудований довідник сумісності (звірено 2026-12) посилається на NIH ODS, MedlinePlus, NCCIH і DailyMed/FDA (та вторинні джерела LPI й MSKCC для окремих трав і нутрієнтів).</p>
+            </section>
+            <aside class="cta-card">
+              <div class="stack-sm">
+                <h2 class="cta-title">Спробуйте Dose 14 днів безкоштовно</h2>
+                <p class="cta-body">Без акаунта, без підписки, без реклами. Спокійні офлайн-нагадування та перевірені джерела.</p>
+              </div>
+              <div>
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Duk_contact" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Завантажити Dose в Google Play</span>
+                </a>
+              </div>
+            </aside>
           </div>
-          <div>
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Duk_contact" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.868v16.264c0 .938 1.044 1.503 1.832.993l12.567-8.132a1.18 1.18 0 0 0 0-1.986L6.832 2.875C6.044 2.365 5 2.93 5 3.868Z"/></svg><span>Завантажити Dose в Google Play</span>
-            </a>
-          </div>
-        </aside>
+        </article>
       </div>
-    </article>
+    </div>
   </main>
 <footer class="site-footer">
   <div class="container">
@@ -136,6 +157,7 @@
     <div class="footer-row">
       <div class="footer-links">
         <strong>Dose</strong>
+        <a href="../guide/">Довідник</a>
         <a href="./">Про нас і контакти</a>
         <a href="https://play.google.com/store/apps/details?id=app.dose.reminder&amp;referrer=utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3Duk_contact" target="_blank" rel="noopener noreferrer">Google Play</a>
         <a href="https://arsytyi.github.io/dose-privacy/" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a>
