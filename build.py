@@ -34,6 +34,7 @@ PRIVACY_URL = "https://arsytyi.github.io/dose-privacy/"
 SUPPORT_EMAIL = "arsytyisupport@gmail.com"
 ORG_EMAIL = "contact@getdoseapp.com"
 PLAY_BASE = "https://play.google.com/store/apps/details?id=app.dose.reminder"
+PLAY_LIVE = False
 GOOGLE_REFUND_URL = "https://support.google.com/googleplay/workflow/9813244"
 
 LANGS = ("en", "uk", "ru", "es")
@@ -138,8 +139,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "landing_desc": "Stay consistent with daily vitamins, sports supplements, and regular medications — offline, no accounts, no subscriptions. Built-in compatibility guide backed by NIH & FDA sources.",
             "hero_title": "Order in\u00a0your vitamins, supplements &\u00a0meds.",
             "hero_title_accent": "Every day, offline.",
-            "hero_lead": "From daily vitamin D, magnesium, and creatine to regular prescriptions. Exact offline alarms, NIH & FDA compatibility checks, and stock alerts — with no accounts or subscriptions.",
+            "hero_lead": "From daily vitamin D, magnesium, and creatine to regular prescriptions. Offline reminders, NIH & FDA compatibility checks, and stock alerts — with no accounts or subscriptions.",
             "cta_play": "Get Dose on Google Play",
+            "cta_coming": "Coming soon on Google Play",
             "cta_how": "See how it works ↓",
             "hero_meta": "Android · v0.22.0 · 14-day free trial, then one-time purchase",
             "shot_today_alt": "Dose Doses timeline screen showing taken and scheduled reminders with a Now line",
@@ -185,9 +187,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "id": "meds",
                     "label": "Regular medications",
                     "badge": "Levothyroxine · Metformin · Blood pressure meds",
-                    "title": "Exact offline reminders and cited warnings",
+                    "title": "Offline reminders and cited warnings",
                     "bullets": [
-                        "Exact alarms work offline and reschedule automatically after a phone reboot",
+                        "Reminders work offline and reschedule automatically after a phone reboot",
                         "Warns about known conflicts between drugs and supplements (NIH & FDA sources)",
                         "Review missed doses by day and jump straight back into your timeline",
                         "Drug cards provide general guidance and cautions without dosing advice",
@@ -229,7 +231,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "trust1_t": "Offline, no accounts, no ads",
             "trust1_b": "The Google Play build does not declare the INTERNET permission. Your data stays on your phone with no accounts and no servers of ours. Android may include it in your personal Google backup if Auto Backup is enabled.",
             "trust2_t": "14 days free, then one purchase",
-            "trust2_b": "No subscription, no ads, no card required to start. After 14 days without buying, reminders and check-offs for already-added items keep working (stock alerts pause and custom sounds revert to default).",
+            "trust2_b": "No subscription, no ads, no card to start. After 14 days without buying, only reminders, dose check-offs, and pausing schedules for already-added items keep working (plus backups). Everything else — new items, editing doses and schedules, statistics and history, in-app guide, stock alerts, and custom sounds — unlocks with one purchase.",
             "teaser_eyebrow": "Built-in reference",
             "teaser_title": "What to space apart — and what not to combine",
             "teaser_sub": "Popular vitamins, sports supplements, and common medication classes citing NIH ODS, MedlinePlus, NCCIH, and FDA labels. Open an example below or search the full guide.",
@@ -238,7 +240,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "faqs": [
                 (
                     "What happens after the 14-day free trial?",
-                    "If you do not buy Dose Pro, reminders and marking doses for items you already added keep working. Adding new items, compatibility checks, stock alerts, and custom sounds unlock permanently with a single one-time purchase.",
+                    "After 14 days, reminders, marking doses, and pausing schedules for items you already added keep working forever for free (you can always save a backup too). Everything else — adding new items, editing doses and schedules, 30-day statistics and monthly history, the in-app guide, stock alerts, and custom sounds — unlocks permanently with a single one-time purchase.",
                 ),
                 (
                     "Why is there no internet access, and how does backup work?",
@@ -291,7 +293,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "source_label": "Source:",
             "sec_sources": "Reference sources",
             "sub_cta_t": "Stop keeping intervals in your head",
-            "sub_cta_b": "Dose checks {name} against your schedule automatically and sends exact offline reminders without subscriptions. 14 days free, then a one-time purchase.",
+            "sub_cta_b": "Dose checks {name} against your schedule automatically and sends offline reminders without subscriptions. 14 days free, then a one-time purchase.",
             # Contact & Terms
             "disclaimer": "Medical disclaimer: Dose and this guide do not replace a doctor's or pharmacist's consultation. Dose is a personal tracking and organizational tool — not a medical device — and does not diagnose, treat, cure, or prevent any medical condition. Reference notes do not account for your individual dosages, pregnancy, age, or health conditions.",
             "footer_privacy": "Privacy Policy",
@@ -339,8 +341,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "landing_desc": "Порядок у щоденних вітамінах, спортивних добавках і ліках — офлайн, без акаунтів і підписок. Вбудований довідник сумісності за джерелами NIH та FDA.",
             "hero_title": "Порядок у\u00a0вітамінах, добавках і\u00a0ліках.",
             "hero_title_accent": "Щодня й\u00a0офлайн.",
-            "hero_lead": "Від щоденного вітаміну D, магнію та креатину до регулярних схем за призначенням лікаря. Точні нагадування без інтернету, перевірка сумісності за NIH і FDA та контроль запасів.",
+            "hero_lead": "Від щоденного вітаміну D, магнію та креатину до регулярних схем за призначенням лікаря. Нагадування без інтернету, перевірка сумісності за NIH і FDA та контроль запасів.",
             "cta_play": "Завантажити Dose в Google Play",
+            "cta_coming": "Незабаром у Google Play",
             "cta_how": "Подивитися, як працює ↓",
             "hero_meta": "Android · v0.22.0 · 14 днів безкоштовно, без підписки та реклами",
             "shot_today_alt": "Екран Прийоми у Dose із позначеними та запланованими нагадуваннями й лінією Зараз",
@@ -386,9 +389,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "id": "meds",
                     "label": "Регулярні ліки",
                     "badge": "Левотироксин · Метформін · Препарати тиску",
-                    "title": "Точні офлайн-нагадування та застереження",
+                    "title": "Офлайн-нагадування та застереження",
                     "bullets": [
-                        "Точні будильники працюють без інтернету та відновлюються після перезавантаження",
+                        "Нагадування працюють без інтернету та відновлюються після перезавантаження телефона",
                         "Попереджає про відомі конфлікти ліків і добавок за джерелами NIH і FDA",
                         "Розбір пропусків за днями з переходом прямо до потрібної дати у «Прийомах»",
                         "Картки ліків містять загальні правила та застереження без рекомендацій щодо доз",
@@ -430,7 +433,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "trust1_t": "Офлайн, без акаунтів і реклами",
             "trust1_b": "Версія для Google Play не запитує дозвіл INTERNET. Дані зберігаються на телефоні без акаунтів і наших серверів. Android може зберегти їх у вашу резервну копію Google, якщо вона увімкнена.",
             "trust2_t": "14 днів безкоштовно, далі одна покупка",
-            "trust2_b": "Без підписки, реклами та картки на старті. Навіть без покупки після 14 днів нагадування та відмітка прийомів для вже доданих препаратів продовжують працювати (зупиняються лише нагадування про запас і власні звуки).",
+            "trust2_b": "Без підписки, реклами та картки на старті. Через 14 днів без покупки для вже доданих препаратів назавжди й безкоштовно працюють нагадування, відмітки прийомів і пауза розкладів (а також резервна копія). Усе інше — нові препарати, зміна доз і графіків, статистика й історія, довідник у застосунку, облік запасу та власні звуки — відкривається однією покупкою.",
             "teaser_eyebrow": "Вбудований довідник",
             "teaser_title": "Що рознести в часі, а що — не поєднувати",
             "teaser_sub": "Популярні вітаміни, спортивні добавки та основні групи ліків із посиланнями на NIH ODS, MedlinePlus, NCCIH та інструкції FDA. Відкрийте приклад або перейдіть до пошуку.",
@@ -439,7 +442,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "faqs": [
                 (
                     "Що буде після 14 днів пробного періоду?",
-                    "Якщо не купувати Dose Pro, нагадування та відмітки для вже доданих препаратів працюють і далі. Нові препарати, перевірка сумісності, облік запасу та власні звуки відкриваються назавжди однією покупкою.",
+                    "Через 14 днів нагадування, відмітки прийомів і пауза розкладів для вже доданих препаратів працюють завжди й безкоштовно (резервна копія також доступна завжди). Усе інше — нові препарати та зміна доз і графіка, статистика за 30 днів та історія за місяцями, довідник у застосунку, облік запасу і власні звуки — відкривається назавжди однією покупкою.",
                 ),
                 (
                     "Чому в застосунку немає інтернету і як працює резервна копія?",
@@ -540,8 +543,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "landing_desc": "Порядок в ежедневных витаминах, спортивных добавках и лекарствах — офлайн, без аккаунтов и подписок. Встроенный справочник совместимости по источникам NIH и FDA.",
             "hero_title": "Порядок в\u00a0витаминах, добавках и\u00a0лекарствах.",
             "hero_title_accent": "Каждый день и\u00a0офлайн.",
-            "hero_lead": "От ежедневного витамина D, магния и креатина до регулярных схем по назначению врача. Точные напоминания без интернета, проверка совместимости по NIH и FDA и контроль запасов.",
+            "hero_lead": "От ежедневного витамина D, магния и креатина до регулярных схем по назначению врача. Напоминания без интернета, проверка совместимости по NIH и FDA и контроль запасов.",
             "cta_play": "Скачать Dose в Google Play",
+            "cta_coming": "Скоро в Google Play",
             "cta_how": "Посмотреть, как работает ↓",
             "hero_meta": "Android · v0.22.0 · 14 дней бесплатно, без подписки и рекламы",
             "shot_today_alt": "Экран Приёмы в Dose с отмеченными и запланированными напоминаниями и линией Сейчас",
@@ -587,9 +591,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "id": "meds",
                     "label": "Регулярные лекарства",
                     "badge": "Левотироксин · Метформин · Препараты давления",
-                    "title": "Точные офлайн-напоминания и предупреждения",
+                    "title": "Офлайн-напоминания и предупреждения",
                     "bullets": [
-                        "Точные будильники работают без интернета и восстанавливаются после перезагрузки",
+                        "Напоминания работают без интернета и восстанавливаются после перезагрузки телефона",
                         "Предупреждает об известных конфликтах лекарств и добавок по NIH и FDA",
                         "Разбор пропусков по дням с переходом прямо к нужной дате в «Приёмах»",
                         "Карточки лекарств содержат общие правила и предостережения без доз",
@@ -631,7 +635,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "trust1_t": "Офлайн, без аккаунтов и рекламы",
             "trust1_b": "Сборка для Google Play не запрашивает разрешение INTERNET. Данные хранятся на телефоне без аккаунтов и наших серверов. Android может сохранить их в вашу резервную копию Google, если она включена.",
             "trust2_t": "14 дней бесплатно, затем одна покупка",
-            "trust2_b": "Без подписки, рекламы и карты на старте. Даже без покупки после 14 дней напоминания и отметки приёмов для уже добавленных препаратов продолжают работать (останавливаются только напоминания о запасе и свои звуки).",
+            "trust2_b": "Без подписки, рекламы и карты на старте. Через 14 дней без покупки для уже добавленных препаратов навсегда и бесплатно работают напоминания, отметки приёмов и пауза расписаний (а также резервная копия). Всё остальное — новые препараты, изменение доз и графиков, статистика и история, справочник в приложении, учёт запаса и свои звуки — открывается одной покупкой.",
             "teaser_eyebrow": "Встроенный справочник",
             "teaser_title": "Что разнести по времени, а что — не сочетать",
             "teaser_sub": "Популярные витамины, спортивные добавки и основные группы лекарств со ссылками на NIH ODS, MedlinePlus, NCCIH и инструкции FDA. Откройте пример или перейдите к поиску.",
@@ -640,7 +644,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "faqs": [
                 (
                     "Что будет после 14 дней пробного периода?",
-                    "Если не покупать Dose Pro, напоминания и отметки приёмов для уже добавленных препаратов продолжают работать. Новые препараты, проверка совместимости, учёт запаса и свои звуки открываются навсегда одной покупкой.",
+                    "Через 14 дней напоминания, отметки приёмов и пауза расписаний для уже добавленных препаратов работают всегда и бесплатно (резервная копия тоже доступна всегда). Всё остальное — новые препараты и изменение доз и графика, статистика за 30 дней и история по месяцам, справочник в приложении, учёт запаса и свои звуки — открывается навсегда одной покупкой.",
                 ),
                 (
                     "Почему в приложении нет интернета и как работает резервная копия?",
@@ -741,8 +745,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "landing_desc": "Organiza vitaminas diarias, suplementos deportivos y medicamentos sin conexión, sin cuentas ni suscripciones. Guía de compatibilidad basada en fuentes NIH y FDA.",
             "hero_title": "Orden en\u00a0tus vitaminas, suplementos y\u00a0fármacos.",
             "hero_title_accent": "Cada día y\u00a0sin\u00a0conexión.",
-            "hero_lead": "Desde vitamina D, magnesio y creatina hasta tratamientos regulares. Recordatorios exactos offline, avisos de compatibilidad NIH y FDA y control de stock — sin cuentas ni suscripciones.",
+            "hero_lead": "Desde vitamina D, magnesio y creatina hasta tratamientos regulares. Recordatorios offline, avisos de compatibilidad NIH y FDA y control de stock — sin cuentas ni suscripciones.",
             "cta_play": "Descargar Dose en Google Play",
+            "cta_coming": "Próximamente en Google Play",
             "cta_how": "Ver cómo funciona ↓",
             "hero_meta": "Android · v0.22.0 · 14 días gratis, sin suscripción ni anuncios",
             "shot_today_alt": "Pantalla Tomas de Dose con recordatorios completados, pendientes y línea Ahora",
@@ -788,9 +793,9 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "id": "meds",
                     "label": "Medicación regular",
                     "badge": "Levotiroxina · Metformina · Tensión arterial",
-                    "title": "Alarmas exactas offline y avisos con fuente",
+                    "title": "Recordatorios offline y avisos con fuente",
                     "bullets": [
-                        "Las alarmas exactas funcionan sin internet y se restauran tras reiniciar el móvil",
+                        "Los recordatorios funcionan sin internet y se restauran tras reiniciar el móvil",
                         "Avisa de posibles conflictos entre fármacos y suplementos (NIH y FDA)",
                         "Revisa omisiones por día y abre esa fecha directamente en «Tomas»",
                         "Las fichas de fármacos ofrecen pautas generales sin recomendaciones de dosis",
@@ -832,7 +837,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "trust1_t": "Sin conexión, sin cuentas ni anuncios",
             "trust1_b": "La versión de Google Play no solicita permiso de INTERNET. Tus datos se guardan en tu teléfono sin cuentas ni servidores nuestros. Android puede incluirlos en tu copia de seguridad de Google si la tienes activada.",
             "trust2_t": "14 días gratis, luego un pago único",
-            "trust2_b": "Sin suscripciones, anuncios ni tarjeta al empezar. Tras 14 días sin comprar, siguen funcionando los recordatorios y el registro de los productos ya añadidos (se pausan las alertas de stock y los sonidos propios vuelven al predeterminado).",
+            "trust2_b": "Sin suscripciones, anuncios ni tarjeta al empezar. Tras 14 días sin comprar, siguen funcionando siempre gratis los recordatorios, el registro de tomas y pausar horarios de los productos ya añadidos (además de copias de seguridad). Todo lo demás — añadir productos, editar dosis y horarios, estadísticas e historial, guía en la app, stock y sonidos propios — se desbloquea con un solo pago.",
             "teaser_eyebrow": "Guía integrada",
             "teaser_title": "Qué separar en el tiempo y qué no combinar",
             "teaser_sub": "Vitaminas populares, suplementos deportivos y principales grupos de medicamentos con fuentes NIH ODS, MedlinePlus, NCCIH y FDA. Abre un ejemplo o busca en la guía.",
@@ -841,7 +846,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "faqs": [
                 (
                     "¿Qué pasa después de los 14 días de prueba?",
-                    "Si no compras Dose Pro, los recordatorios y el registro de los productos ya añadidos siguen funcionando. Añadir nuevos, comprobar compatibilidad, alertas de stock y sonidos propios se desbloquean para siempre con un solo pago.",
+                    "Tras 14 días, los recordatorios, el registro de tomas y pausar horarios de los productos ya añadidos siguen funcionando siempre gratis (y siempre puedes guardar copias de seguridad). Todo lo demás — añadir productos nuevos, cambiar dosis y horarios, estadísticas de 30 días e historial mensual, la guía en la app, alertas de stock y sonidos propios — se desbloquea para siempre con un solo pago.",
                 ),
                 (
                     "¿Por qué no usa internet y cómo funciona la copia de seguridad?",
@@ -946,6 +951,20 @@ def play_url(lang: str, page_type: str) -> str:
     return (
         f"{PLAY_BASE}&referrer="
         f"utm_source%3Dweb_guide%26utm_medium%3Dseo%26utm_campaign%3D{lang}_{page_type}"
+    )
+
+
+def render_play_cta(lang: str, t: dict[str, Any], page_type: str) -> str:
+    if PLAY_LIVE:
+        return (
+            f'<a class="btn btn-primary" href="{esc(play_url(lang, page_type))}" target="_blank" rel="noopener noreferrer">'
+            f'{SVG_ICONS["play"]}<span>{esc(t["cta_play"])}</span>'
+            f'</a>'
+        )
+    return (
+        f'<span class="btn btn-coming" role="status">'
+        f'{SVG_ICONS["play"]}<span>{esc(t["cta_coming"])}</span>'
+        f'</span>'
     )
 
 
@@ -1078,6 +1097,11 @@ def render_header(
 
 
 def render_footer(lang: str, t: dict[str, Any], page_type: str, guide_href: str, contact_href: str, terms_href: str) -> str:
+    play_link = (
+        f'\n        <a href="{esc(play_url(lang, page_type))}" target="_blank" rel="noopener noreferrer">{esc(t["footer_play"])}</a>'
+        if PLAY_LIVE
+        else ""
+    )
     return f"""<footer class="site-footer">
   <div class="container">
     <div class="disclaimer-box" role="note">{esc(t['disclaimer'])}</div>
@@ -1085,8 +1109,7 @@ def render_footer(lang: str, t: dict[str, Any], page_type: str, guide_href: str,
       <div class="footer-links">
         <strong>Dose</strong>
         <a href="{esc(guide_href)}">{esc(t['footer_guide'])}</a>
-        <a href="{esc(contact_href)}">{esc(t['footer_contact'])}</a>
-        <a href="{esc(play_url(lang, page_type))}" target="_blank" rel="noopener noreferrer">{esc(t['footer_play'])}</a>
+        <a href="{esc(contact_href)}">{esc(t['footer_contact'])}</a>{play_link}
         <a href="{esc(PRIVACY_URL)}" target="_blank" rel="noopener noreferrer">{esc(t['footer_privacy'])}</a>
         <a href="{esc(terms_href)}">{esc(t['footer_terms'])}</a>
         <a href="mailto:{ORG_EMAIL}">{ORG_EMAIL}</a>
@@ -1242,9 +1265,7 @@ def build_landing(
           <h1 class="hero-title">{esc(t['hero_title'])} <span class="hero-title-accent">{esc(t['hero_title_accent'])}</span></h1>
           <p class="hero-lead">{esc(t['hero_lead'])}</p>
           <div class="hero-cta-row">
-            <a class="btn btn-primary" href="{esc(play_href)}" target="_blank" rel="noopener noreferrer">
-              {SVG_ICONS['play']}<span>{esc(t['cta_play'])}</span>
-            </a>
+            {render_play_cta(lang, t, "landing")}
             <a class="btn btn-ghost" href="#how-it-works">{esc(t['cta_how'])}</a>
           </div>
           <p class="hero-meta tabular">{esc(t['hero_meta'])}</p>
@@ -1353,9 +1374,7 @@ def build_landing(
         <div class="final-cta reveal">
           <h2 class="final-cta-title">{esc(t['final_title'])}</h2>
           <p class="final-cta-sub">{esc(t['final_sub'])}</p>
-          <a class="btn btn-primary" href="{esc(play_href)}" target="_blank" rel="noopener noreferrer">
-            {SVG_ICONS['play']}<span>{esc(t['cta_play'])}</span>
-          </a>
+          {render_play_cta(lang, t, "landing")}
         </div>
       </div>
     </section>"""
@@ -1363,6 +1382,23 @@ def build_landing(
     rel_paths = {lg: f"{lg}/" for lg in LANGS}
     lang_hrefs = {lg: f"../{lg}/" for lg in LANGS}
     canonical = f"{BASE_URL}/{lang}/"
+    app_ld: dict[str, Any] = {
+        "@type": "SoftwareApplication",
+        "name": "Dose",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Android",
+        "url": canonical,
+        "inLanguage": list(LANGS),
+        "dateModified": reviewed,
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free to download with a 14-day full free trial, then optional one-time lifetime unlock (no subscription).",
+        },
+    }
+    if PLAY_LIVE:
+        app_ld["downloadUrl"] = play_href
     json_ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -1372,22 +1408,7 @@ def build_landing(
                 "url": f"{BASE_URL}/",
                 "inLanguage": list(LANGS),
             },
-            {
-                "@type": "SoftwareApplication",
-                "name": "Dose",
-                "applicationCategory": "HealthApplication",
-                "operatingSystem": "Android",
-                "url": canonical,
-                "downloadUrl": play_href,
-                "inLanguage": list(LANGS),
-                "dateModified": reviewed,
-                "offers": {
-                    "@type": "Offer",
-                    "price": "0",
-                    "priceCurrency": "USD",
-                    "description": "Free to download with a 14-day full free trial, then optional one-time lifetime unlock (no subscription).",
-                },
-            },
+            app_ld,
         ],
     }
 
@@ -1722,9 +1743,7 @@ def build_substance(
                 <p class="cta-body">{esc(t['sub_cta_b'].format(name=name))}</p>
               </div>
               <div>
-                <a class="btn btn-primary" href="{esc(play_href)}" target="_blank" rel="noopener noreferrer">
-                  {SVG_ICONS['play']}<span>{esc(t['cta_play'])}</span>
-                </a>
+                {render_play_cta(lang, t, "substance")}
               </div>
             </aside>
           </div>
@@ -1852,9 +1871,7 @@ def build_contact(lang: str, t: dict[str, Any], reviewed: str) -> str:
                 <p class="cta-body">{esc(t['final_sub'])}</p>
               </div>
               <div>
-                <a class="btn btn-primary" href="{esc(play_href)}" target="_blank" rel="noopener noreferrer">
-                  {SVG_ICONS['play']}<span>{esc(t['cta_play'])}</span>
-                </a>
+                {render_play_cta(lang, t, "contact")}
               </div>
             </aside>
           </div>

@@ -454,6 +454,19 @@ main { flex: 1; }
   min-height: 44px;
 }
 .btn-ghost:hover { color: var(--primary-hover); }
+.btn-coming {
+  background: var(--primary-soft);
+  color: var(--primary-soft-text);
+  border: 1px solid color-mix(in srgb, var(--primary) 24%, transparent);
+  cursor: default;
+}
+.btn-coming:active { transform: none; }
+.final-cta .btn-coming,
+.cta-card .btn-coming {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-subtle);
+}
 .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
 
 /* Pills & Badges */
@@ -551,7 +564,8 @@ main { flex: 1; }
 
 .hero-cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 28px; padding-top: 0; }
 @media (max-width: 520px) {
-  .hero-cta-row .btn-primary { width: 100%; }
+  .hero-cta-row .btn-primary,
+  .hero-cta-row .btn-coming { width: 100%; }
   .hero-cta-row .btn-ghost { width: 100%; }
 }
 
