@@ -244,7 +244,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                 ),
                 (
                     "Why is there no internet access, and how does backup work?",
-                    "The Google Play build intentionally omits the INTERNET permission so your health schedule never leaves the app to our servers. There are no accounts or tracking SDKs. Android Auto Backup may still save app data into your personal Google account backup if you keep it enabled in system settings.",
+                    "The Google Play build omits the INTERNET permission, so your health schedule does not leave the app to our servers. There are no accounts or tracking SDKs. Android Auto Backup may still save app data into your personal Google account backup if you keep it enabled in system settings.",
                 ),
                 (
                     "Where do the compatibility rules come from?",

@@ -5133,7 +5133,7 @@
       ],
       "form": "capsule",
       "shape": "capsule",
-      "color": "0xFFF2E8D5",
+      "color": "0xFFD4A373",
       "color2": "0xFF8D6E63",
       "meal": "during",
       "url": "https://ua.iherb.com/pr/swanson-vitamins-full-spectrum-ashwagandha-450-mg-100-vegan-capsules/109031"
@@ -5174,7 +5174,7 @@
       ],
       "form": "capsule",
       "shape": "capsule",
-      "color": "0xFFFFFFFF",
+      "color": "0xFFD4A373",
       "color2": "0xFFF39C3D",
       "meal": "during",
       "url": "https://ua.iherb.com/pr/california-gold-nutrition-gold-c-usp-grade-vitamin-c-1-000-mg-240-veggie-capsules/61865"
@@ -5194,8 +5194,8 @@
       ],
       "form": "capsule",
       "shape": "capsule",
-      "color": "0xFFFFFFFF",
-      "color2": "0xFFF2E8D5",
+      "color": "0xFFD4A373",
+      "color2": "0xFFD4A373",
       "meal": "during",
       "url": "https://ua.iherb.com/pr/life-extension-magnesium-caps-500-mg-100-vegetarian-capsules/48803"
     },
@@ -5214,7 +5214,7 @@
       ],
       "form": "capsule",
       "shape": "capsule",
-      "color": "0xFFFFFFFF",
+      "color": "0xFFD4A373",
       "color2": "0xFF9E9E9E",
       "meal": "during",
       "url": "https://ua.iherb.com/pr/life-extension-zinc-caps-high-potency-50-mg-90-vegetarian-capsules/57009"
@@ -5274,7 +5274,7 @@
       ],
       "form": "capsule",
       "shape": "capsule",
-      "color": "0xFFFFFFFF",
+      "color": "0xFFD4A373",
       "color2": "0xFFFFFFFF",
       "meal": "any",
       "url": "https://ua.iherb.com/pr/now-foods-l-glutamine-500-mg-120-veg-capsules/622"
@@ -5295,7 +5295,7 @@
       "form": "capsule",
       "shape": "capsule",
       "color": "0xFFF6C744",
-      "color2": "0xFFF2E8D5",
+      "color2": "0xFFD4A373",
       "meal": "emptyStomach",
       "url": "https://ua.iherb.com/pr/doctor-s-best-alpha-lipoic-acid-150-150-mg-120-veggie-caps/2"
     }
