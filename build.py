@@ -35,6 +35,7 @@ SUPPORT_EMAIL = "arsytyisupport@gmail.com"
 ORG_EMAIL = "contact@getdoseapp.com"
 PLAY_BASE = "https://play.google.com/store/apps/details?id=app.dose.reminder"
 PLAY_LIVE = False
+APP_VERSION = "v0.23.0"
 GOOGLE_REFUND_URL = "https://support.google.com/googleplay/workflow/9813244"
 
 LANGS = ("en", "uk", "ru", "es")
@@ -143,7 +144,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "cta_play": "Get Dose on Google Play",
             "cta_coming": "Coming soon on Google Play",
             "cta_how": "See how it works ↓",
-            "hero_meta": "Android · v0.22.0 · 14-day free trial, then one-time purchase",
+            "hero_meta": f"Android · {APP_VERSION} · 14-day free trial, then one-time purchase",
             "shot_today_alt": "Dose Doses timeline screen showing taken and scheduled reminders with a Now line",
             "shot_schedule_alt": "Dose Schedule editor with daily, weekday, cycle, and duration options",
             "shot_stock_alt": "Dose Omega-3 stock tracking screen showing days left and Purchased button",
@@ -197,7 +198,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "shot": "today",
                 },
             ],
-            "how_eyebrow": "Inside Dose v0.22.0",
+            "how_eyebrow": f"Inside Dose {APP_VERSION}",
             "how_title": "How Dose works",
             "how_sub": "Four focused screens designed to stay out of your way until it is time for a dose.",
             "how_steps": [
@@ -345,7 +346,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "cta_play": "Завантажити Dose в Google Play",
             "cta_coming": "Незабаром у Google Play",
             "cta_how": "Подивитися, як працює ↓",
-            "hero_meta": "Android · v0.22.0 · 14 днів безкоштовно, без підписки та реклами",
+            "hero_meta": f"Android · {APP_VERSION} · 14 днів безкоштовно, без підписки та реклами",
             "shot_today_alt": "Екран Прийоми у Dose із позначеними та запланованими нагадуваннями й лінією Зараз",
             "shot_schedule_alt": "Редактор розкладу Dose: щодня, дні тижня, цикл і тривалість курсу",
             "shot_stock_alt": "Екран обліку запасу Омега-3 у Dose із залишком днів і кнопкою Купив",
@@ -399,7 +400,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "shot": "today",
                 },
             ],
-            "how_eyebrow": "Усередині Dose v0.22.0",
+            "how_eyebrow": f"Усередині Dose {APP_VERSION}",
             "how_title": "Як працює Dose",
             "how_sub": "Чотири продумані екрани, які не відволікають, доки не настане час прийому.",
             "how_steps": [
@@ -547,7 +548,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "cta_play": "Скачать Dose в Google Play",
             "cta_coming": "Скоро в Google Play",
             "cta_how": "Посмотреть, как работает ↓",
-            "hero_meta": "Android · v0.22.0 · 14 дней бесплатно, без подписки и рекламы",
+            "hero_meta": f"Android · {APP_VERSION} · 14 дней бесплатно, без подписки и рекламы",
             "shot_today_alt": "Экран Приёмы в Dose с отмеченными и запланированными напоминаниями и линией Сейчас",
             "shot_schedule_alt": "Редактор расписания Dose: каждый день, дни недели, цикл и длительность курса",
             "shot_stock_alt": "Экран учёта запаса Омега-3 в Dose с остатком дней и кнопкой Купил",
@@ -601,7 +602,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "shot": "today",
                 },
             ],
-            "how_eyebrow": "Внутри Dose v0.22.0",
+            "how_eyebrow": f"Внутри Dose {APP_VERSION}",
             "how_title": "Как работает Dose",
             "how_sub": "Четыре продуманных экрана, которые не мешают, пока не настанет время приёма.",
             "how_steps": [
@@ -749,7 +750,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
             "cta_play": "Descargar Dose en Google Play",
             "cta_coming": "Próximamente en Google Play",
             "cta_how": "Ver cómo funciona ↓",
-            "hero_meta": "Android · v0.22.0 · 14 días gratis, sin suscripción ni anuncios",
+            "hero_meta": f"Android · {APP_VERSION} · 14 días gratis, sin suscripción ni anuncios",
             "shot_today_alt": "Pantalla Tomas de Dose con recordatorios completados, pendientes y línea Ahora",
             "shot_schedule_alt": "Editor de horarios de Dose con opciones diarias, por días de la semana, ciclo y duración",
             "shot_stock_alt": "Pantalla de stock de Omega-3 en Dose con días restantes y botón Comprado",
@@ -803,7 +804,7 @@ def ui_strings(reviewed: str) -> dict[str, dict[str, Any]]:
                     "shot": "today",
                 },
             ],
-            "how_eyebrow": "Dentro de Dose v0.22.0",
+            "how_eyebrow": f"Dentro de Dose {APP_VERSION}",
             "how_title": "Cómo funciona Dose",
             "how_sub": "Cuatro pantallas claras diseñadas para no molestar hasta que toque tu toma.",
             "how_steps": [
